@@ -65,9 +65,11 @@ You can stop using the service at any time, and delete your account once your sh
 
 If you break these terms or the content rules, or if the law requires it, we can take content down, disable a space, or disable an account. The content rules describe these actions and how to object. Where circumstances allow, we give the reason.
 
-If we decide to close the official server, we give at least [to be confirmed: 60] days’ notice so that you can export your content.
+If we decide to close the official server, we give at least 60 days’ notice so that you can export your content.
 
-## 8. Changes and availability
+## 8. Cost, limits, and availability
+
+The official server is currently free to use and has usage limits. If you need more, contact us, and we decide case by case. We may change the limits, and give notice before lowering them.
 
 We change the service over time, and may add or remove features. We work to keep it available, but we do not promise that it will be uninterrupted or free of errors, or that content will never be lost. Export important content regularly.
 
@@ -77,17 +79,17 @@ To the extent the law allows, the service is provided “as is” and “as avai
 
 ## 10. Limit of liability
 
-To the extent the law allows, we are not liable for indirect, incidental, special, or consequential damages, or for loss of profits, data, or goodwill. Our total liability for all claims related to the service is limited to [to be confirmed: US$100].
+To the extent the law allows, we are not liable for indirect, incidental, special, or consequential damages, or for loss of profits, data, or goodwill. Our total liability for all claims related to the service is limited to US$100.
 
 Some places do not allow these limits. There, they apply only as far as the local law allows.
 
 ## 11. Governing law
 
-These terms are governed by the law of the State of California, United States, without regard to its conflict of laws rules. Disputes are brought in the courts of [to be filled in: county], California. Consumer rights that you cannot waive under the law where you live are not affected.
+These terms are governed by the law of the State of California, United States, without regard to its conflict of laws rules. Disputes are brought in the courts of California. Consumer rights that you cannot waive under the law where you live are not affected.
 
 ## 12. Changes to these terms
 
-We may change these terms. We give at least [to be confirmed: 30] days’ notice before a material change takes effect. By continuing to use the service after that, you accept the changed terms. If you do not accept them, stop using the service and delete your account.
+We may change these terms. We give at least 30 days’ notice before a material change takes effect. By continuing to use the service after that, you accept the changed terms. If you do not accept them, stop using the service and delete your account.
 
 ## 13. Other terms
 

@@ -160,7 +160,7 @@ Wherever you live, you can:
 - ask us to restrict processing, or object to processing based on legitimate interests;
 - ask for your information in a common format, so that you can move it to another service.
 
-We answer within [to be confirmed: 30 days] and may first need to confirm who you are. People without an account can ask too. If we cannot do what you ask, we explain why. There is no charge for asking. You can also complain to the data protection authority where you live.
+We answer within 30 days and may first need to confirm who you are. People without an account can ask too. If we cannot do what you ask, we explain why. There is no charge for asking. You can also complain to the data protection authority where you live.
 
 If you use PetalBook through an organization, the organization decides how the content in its spaces is used, and we process that content on its behalf. Send requests about it to the administrators of the organization first.
 
@@ -180,7 +180,7 @@ We do not sell personal information or share it for cross-site advertising.
 
 ## Changes to this policy
 
-We give at least [to be confirmed: 30] days’ notice before a material change takes effect, and update the date on this page.
+We give at least 30 days’ notice before a material change takes effect, and update the date on this page.
 
 ## Contact
 
