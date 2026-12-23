@@ -6,7 +6,7 @@ title: Privacy policy
 
 > **Draft**: not reviewed by a lawyer and not in effect. Text in [brackets] has to be filled in or confirmed before launch.
 
-This policy explains what personal information the official server collects, what it is used for, how long it is kept, and what you can do about it. The official server is run by [to be filled in: legal name of the operator] (“we”) in [to be filled in: country and region].
+This policy explains what personal information the official server collects, what it is used for, how long it is kept, and what you can do about it. The official server is run by [to be filled in: names of the two operators] (“we”) in California, United States.
 
 Other PetalBook servers are run by their own operators, and this policy does not apply to them.
 
@@ -170,7 +170,7 @@ The official server is not meant for children under [to be confirmed: 14], and w
 
 ## Use from other countries
 
-We process information in [to be filled in: country and region]. If you use the service from elsewhere, your information is transferred there, where the law may differ from the law where you live.
+We process information in the United States [to be confirmed: where the servers are]. If you use the service from elsewhere, your information is transferred there, where the law may differ from the law where you live.
 
 The official server is not currently directed at people in the European Economic Area, the United Kingdom, or mainland China. We do not block access from these places, and the rights above apply to people there as well. The Simplified Chinese version is for people who use Chinese anywhere.
 

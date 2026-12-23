@@ -6,7 +6,7 @@ title: Terms of service
 
 > **Draft**: not reviewed by a lawyer and not in effect. Text in [brackets] has to be filled in or confirmed before launch.
 
-These terms are an agreement between you and [to be filled in: legal name of the operator] (“we”). They apply to the official server, which we run. By using the official server, you agree to them.
+These terms are an agreement between you and [to be filled in: names of the two operators] (“we”). They apply to the official server, which we run. By using the official server, you agree to them.
 
 Other PetalBook servers are run by their own operators, and these terms do not apply to them.
 
@@ -82,7 +82,7 @@ Some places do not allow these limits. There, they apply only as far as the loca
 
 ## 11. Governing law
 
-These terms are governed by the law of [to be filled in: state], without regard to its conflict of laws rules. Disputes are brought in the courts of [to be filled in: county and state]. Consumer rights that you cannot waive under the law where you live are not affected.
+These terms are governed by the law of the State of California, United States, without regard to its conflict of laws rules. Disputes are brought in the courts of [to be filled in: county], California. Consumer rights that you cannot waive under the law where you live are not affected.
 
 ## 12. Changes to these terms
 
