@@ -4,8 +4,9 @@
 
 PetalBook 的用户文档：如何使用、如何管理组织、如何运行服务器，以及内容规则。
 
-**状态：正在编写。** 从[首页](zh-CN/index.md)开始阅读。
+**状态：正在编写。** 头部有 `draft: true` 的页面只有计划的小标题，不会出现在网站上。从[首页](zh-CN/index.md)开始阅读。
 
 - 每个页面是一个 Markdown 文件，每个文件只用一种语言：`en-US/` 存放英文页面，`zh-CN/` 存放简体中文页面，文件名相同，两者同时修改。
+- `navigation.json` 列出栏目及其中的页面，网站的侧栏由它生成。
 - 只写现在能用的功能，用词与界面一致。
 - HTTP API 和设计文档与代码放在一起，见 [PetalBook Core](https://github.com/PetalBook-Official/PetalBook-Core/tree/main/docs)。
