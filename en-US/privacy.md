@@ -120,11 +120,11 @@ Deleted pages and attachments are removed from the space but stay in its version
 
 You can delete your account in Settings. This happens after 7 days by default, and signing in during that time cancels it. You can also choose to delete it at once.
 
-Your personal space and spaces where you are the only member are deleted with it. Shared spaces that only you own pass to the member who has been an editor longest. If there is no editor, or you are the only administrator of an organization that has other members, you have to choose a successor or remove the other members first.
+Your personal space and spaces where you are the only member are deleted with it. So are all your drafts that are not yet saved as a version (including those in shared spaces), your to-dos, and your items in the drop area. Shared spaces that only you own pass to the editor who joined earliest. If there is no editor, or you are the only administrator of an organization that has other members, you have to choose a successor or remove the other members first.
 
 The following remains:
 
-- what you wrote in shared spaces, and your name and email address in the version history;
+- what you saved in shared spaces, and your name and email address in the version history;
 - your former username, in a list of used names; [to be confirmed: set to never be reused, so that nobody else can take it]
 - security records and reports whose period has not ended;
 - content already pushed to an external Git repository, which you have to delete there.
