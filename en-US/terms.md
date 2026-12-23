@@ -10,6 +10,8 @@ These terms are an agreement between you and [to be filled in: legal name of the
 
 Other PetalBook servers are run by their own operators, and these terms do not apply to them.
 
+The official server is run from the United States and is not currently directed at people in the European Economic Area, the United Kingdom, or mainland China. We do not block access from these places; if you use it there, make sure that you may do so under the local law.
+
 ## 1. Your account
 
 - You must be at least [to be confirmed: 14] years old. If the law where you live requires a higher age, that age applies.

@@ -160,7 +160,7 @@ Wherever you live, you can:
 - ask us to restrict processing, or object to processing based on legitimate interests;
 - ask for your information in a common format, so that you can move it to another service.
 
-We answer within [to be confirmed: 30 days] and may first need to confirm who you are. People without an account can ask too. If we cannot do what you ask, we explain why. There is no charge for asking.
+We answer within [to be confirmed: 30 days] and may first need to confirm who you are. People without an account can ask too. If we cannot do what you ask, we explain why. There is no charge for asking. You can also complain to the data protection authority where you live.
 
 If you use PetalBook through an organization, the organization decides how the content in its spaces is used, and we process that content on its behalf. Send requests about it to the administrators of the organization first.
 
@@ -172,18 +172,7 @@ The official server is not meant for children under [to be confirmed: 14], and w
 
 We process information in [to be filled in: country and region]. If you use the service from elsewhere, your information is transferred there, where the law may differ from the law where you live.
 
-### European Economic Area, United Kingdom, and Switzerland
-
-- For transfers to the United States we rely on [to be filled in: standard contractual clauses or another mechanism]. You can ask us for a copy.
-- Our representative in the EU: [to be filled in: name, address, and email]
-- Our representative in the UK: [to be filled in: name, address, and email]
-- You have the right to complain to the data protection authority where you live.
-
-### Mainland China
-
-- We process your personal information outside China. The recipient is [to be filled in: legal name of the operator]; its contact details are at the end of this page. The purposes, methods, kinds of information, and periods are described in the sections above.
-- When you create an account, we ask for your separate consent to providing personal information outside China. [to be confirmed: the app does not have this step yet]
-- Our representative in China: [to be filled in: name and contact details]
+The official server is not currently directed at people in the European Economic Area, the United Kingdom, or mainland China. We do not block access from these places, and the rights above apply to people there as well. The Simplified Chinese version is for people who use Chinese anywhere.
 
 ### California
 
