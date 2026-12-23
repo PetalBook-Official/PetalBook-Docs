@@ -116,10 +116,11 @@
 | 文件 | 内容 |
 | --- | --- |
 | `content-rules` | 内容规则：不允许什么、如何举报、之后会发生什么、多久答复、如何申诉 |
-| `terms` | 服务条款，草稿：上线前须由律师审阅 |
-| `privacy` | 隐私政策，草稿：上线前须由律师审阅 |
+| `copyright` | 版权投诉：如何提出、当事人如何反对、多次侵权的后果，只适用于官方服务器，草稿 |
+| `terms` | 服务条款，草稿：注明尚未经律师审阅 |
+| `privacy` | 隐私政策，草稿：注明尚未经律师审阅 |
 
-共 37 页，每页两种语言。其中 `desktop-app` 和 `mobile-apps` 最后写，等应用完成、可以逐项核对时再动笔；在此之前，已写好的页面不提及它们。
+共 38 页，每页两种语言。其中 `desktop-app` 和 `mobile-apps` 最后写，等应用完成、可以逐项核对时再动笔；在此之前，已写好的页面不提及它们。
 
 ## 4. 暂时不写
 
@@ -138,7 +139,7 @@
 | 步骤 | 页面 | 原因 |
 | --- | --- | --- |
 | 1 | `content-rules` | 已决定最先写，应用内的 `/rules` 之后会链接到它 |
-| 2 | `terms`、`privacy` | 律师审阅需要时间，尽早准备好草稿 |
+| 2 | `copyright`、`terms`、`privacy` | 上线前必须准备好。参考 GitHub 以 CC0 许可公开的条款改写 |
 | 3 | `index`、`getting-started`、`accounts`、`spaces` | 所有新用户都会读 |
 | 4 | `editor`、`markdown`、`attachments`、`links` | 使用最多的功能 |
 | 5 | `organize`、`search`、`views`、`types-and-templates` | |
