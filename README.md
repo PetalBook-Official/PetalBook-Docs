@@ -5,11 +5,14 @@ English | [简体中文](README.zh-CN.md)
 The user documentation of PetalBook: using it, administering an organization,
 running a server, and the content rules.
 
-**Status: being written.** Start at [the first page](en-US/index.md).
+**Status: being written.** Pages marked `draft: true` hold only their planned
+headings and stay hidden on the site. Start at [the first page](en-US/index.md).
 
 - Every page is a Markdown file, one language per file: `en-US/` holds the
   English pages and `zh-CN/` the Simplified Chinese ones, under the same file
   names. Both change together.
+- `navigation.json` lists the sections and their pages; the sidebar of the site is
+  made from it.
 - The pages describe what works now, in the words the interface shows.
 - The HTTP API and the design documents stay with the code, in
   [PetalBook Core](https://github.com/PetalBook-Official/PetalBook-Core/tree/main/docs).

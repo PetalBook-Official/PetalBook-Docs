@@ -6,10 +6,10 @@
 
 | 读者 | 他们要做的事 | 对应部分 |
 | --- | --- | --- |
-| 刚开始使用的人 | 登录、写第一页、之后找得到 | 开始使用、写作、查找 |
-| 日常使用的人 | 整理、协作、公开页面、备份、设置 | 查找、协作、日常工具、数据、设置和设备 |
-| 组织管理员 | 管理成员、组、空间和登录，处理举报 | 组织和管理 |
-| 自己运行服务器的人 | 安装、配置、备份 | 运行服务器 |
+| 刚开始使用的人 | 登录、写第一页、之后找得到 | 开始使用、写作、整理和查找、场景教程 |
+| 日常使用的人 | 整理、协作、公开页面、备份、设置 | 整理和查找、协作和公开、日常工具、数据、设置和设备、参考和帮助 |
+| 组织管理员 | 管理成员、组、空间和登录，处理举报 | 管理 |
+| 自己运行服务器的人 | 安装、配置、备份 | 运行服务器、管理 |
 | 任何人，包括未登录的访客 | 查看规则，了解如何举报和申诉，查看条款和隐私政策 | 规则与法律 |
 
 前两类读者不需要了解 Git 和 Markdown。这些词只在用得到的页面出现，并在首次出现时解释。
@@ -28,99 +28,143 @@
 - 先只写文字。只有文字说不清楚时才加图片，因为界面改动后每张图片都要重做，而且中英文各一份。
 - 应用内的欢迎页面用来动手练习，本文档用来查阅。两者内容有重叠，但不互相代替。
 
+### 一页的固定结构
+
+| 顺序 | 部分 | 要求 |
+| --- | --- | --- |
+| 1 | 标题 | 简短，写明要做的事或对象 |
+| 2 | 一两句介绍 | 这一页能帮你做什么 |
+| 3 | 谁可以操作 | 只在需要特定角色、设置或服务器类型时写 |
+| 4 | 各项任务 | 每个小标题是一件事，先写常用的；步骤编号 |
+| 5 | 提醒 | 只用于无法恢复或他人会看到的操作，写在操作之前 |
+| 6 | 常见问题 | 可选，最多 5 个，用读者自己会问的话。答案属于正文时，写进正文 |
+| 7 | 相关页面 | 最多 3 个 |
+
+最后更新日期由网站根据 Git 记录自动显示，不在页面里手写。
+
+角色能做什么，统一写在 `permissions` 的表格里；其他页面只写本页需要的角色，并链接过去。
+
+### 尚未编写的页面
+
+- 框架先建好：每个页面的文件已经存在，头部有 `draft: true`，正文只有小标题。Starlight 不会把这样的页面放到正式网站上。
+- 写完并核对后，删除 `draft: true`，页面即会出现。已写好的页面不链接到仍是草稿的页面。
+- 小标题是计划，编写时按应用的实际情况修改，两种语言一起改。
+- 还不能用的功能不建文件，只记在第 4 节。
+- 栏目的名称、顺序和其中的页面记在 `navigation.json`，网站的侧栏由它生成。生成时须跳过带 `draft: true` 的页面和因此变空的栏目，否则 Starlight 构建会失败（已试过）。
+
 ## 3. 页面
 
-两种语言的文件夹中各有一份，不再分子文件夹。下表省略 `.md`。
+两种语言的文件夹中各有一份，不再分子文件夹，因此调整栏目时地址不变。各页的小标题见文件本身。
 
 ### 开始使用
 
-| 文件 | 内容 |
-| --- | --- |
-| `index` | 文档首页：PetalBook 是什么，各部分的入口 |
-| `getting-started` | 从登录到写完第一页：新手引导、首页、侧栏、快速记录和收件箱 |
-| `accounts` | 账号：注册、邀请、密码、邮件验证码、通行密钥、单点登录、找回密码、已连接的账号 |
-| `spaces` | 空间：个人空间和共享空间、新建、切换、置顶，以及空间与组织的关系 |
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `index` | PetalBook 文档 | 已写 |
+| `getting-started` | 写第一页 | 已写 |
+| `concepts` | 基本概念 | 待写 |
+| `accounts` | 账号 | 已写 |
+| `spaces` | 空间 | 已写 |
 
 ### 写作
 
-| 文件 | 内容 |
-| --- | --- |
-| `editor` | 编辑页面：`/` 菜单、格式、块、三种编辑模式、侧边预览、草稿和版本、冲突 |
-| `markdown` | 支持的 Markdown 写法：表格、代码、公式、图表、脚注 |
-| `attachments` | 图片、附件和封面：添加、大小上限、清理不再使用的附件 |
-| `links` | 页面之间的链接、标题链接和反向链接 |
-| `types-and-templates` | 页面类型、属性和模板 |
-| `views` | 列表、卡片、表格、看板、连读、日历、时间线，以及保存的视图 |
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `editor` | 编辑页面 | 待写 |
+| `markdown` | Markdown 写法 | 待写 |
+| `attachments` | 图片和附件 | 待写 |
+| `links` | 页面链接 | 待写 |
+| `types-and-templates` | 页面类型和模板 | 待写 |
 
-### 查找
+### 整理和查找
 
-| 文件 | 内容 |
-| --- | --- |
-| `organize` | 文件夹、标签、来源、收藏、置顶、图标和颜色 |
-| `search` | 搜索：当前空间和所有空间、筛选、排序 |
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `organize` | 整理页面 | 待写 |
+| `views` | 视图 | 待写 |
+| `search` | 搜索页面 | 待写 |
 
-### 协作
+### 协作和公开
 
-| 文件 | 内容 |
-| --- | --- |
-| `sharing` | 成员、角色和组：每种角色能做什么，添加、移除和退出 |
-| `public-pages` | 公开页面：公开什么、不公开什么、地址、搜索引擎、GitHub Pages、取消公开 |
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `sharing` | 共享与成员 | 待写 |
+| `organizations` | 组织 | 待写 |
+| `public-pages` | 公开页面 | 待写 |
 
 ### 日常工具
 
-| 文件 | 内容 |
-| --- | --- |
-| `todos` | 待办和提醒 |
-| `drop-area` | 中转站：在自己的设备之间传递文字、链接和文件 |
-| `notifications` | 通知：有哪些，保留多久，浏览器通知 |
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `todos` | 待办和提醒 | 待写 |
+| `drop-area` | 中转站 | 待写 |
+| `notifications` | 通知 | 待写 |
 
 ### 数据
 
-| 文件 | 内容 |
-| --- | --- |
-| `history` | 历史版本：查看、对比、恢复；删除页面和删除空间分别会怎样 |
-| `import-export` | 导入 Markdown；导出页面、文件夹和空间；打印；下载账号数据 |
-| `git-sync` | 与自己的 Git 仓库同步：连接、状态、出现问题时怎么办 |
-| `api-and-mcp` | API 令牌和 MCP 客户端：让其他程序读写指定的空间 |
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `history` | 历史版本和找回内容 | 待写 |
+| `import` | 导入 Markdown | 待写 |
+| `export` | 导出和打印 | 待写 |
+| `git-sync` | 与 Git 仓库同步 | 待写 |
+| `api-and-mcp` | API 令牌和 MCP | 待写 |
 
 ### 设置和设备
 
-| 文件 | 内容 |
-| --- | --- |
-| `settings` | 各项设置的位置：外观、语言、编辑器、首页和每日文案、用量、删除账号 |
-| `shortcuts` | 键盘快捷键一览，分 Mac 和其他系统 |
-| `devices` | 在手机、平板和电脑的浏览器中使用；添加到主屏幕；需要联网 |
-| `desktop-app` | 桌面应用：安装、登录、与浏览器中使用的区别。等待应用完成 |
-| `mobile-apps` | iPhone、iPad 和 Android 应用：安装、登录、与浏览器中使用的区别。等待应用完成 |
-| `troubleshooting` | 常见问题：无法登录、看不到选项、保存失败、有冲突、同步出错，各自链接到详细页面；空间的「问题」页；发送反馈 |
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `settings` | 设置 | 待写 |
+| `usage` | 用量和上限 | 待写 |
+| `devices` | 在手机、平板和电脑上使用 | 待写 |
 
-### 组织和管理
+### 场景教程
 
-| 文件 | 内容 |
-| --- | --- |
-| `organizations` | 写给成员：加入、切换、创建和离开组织 |
-| `admin-organization` | 写给组织管理员：用户、邀请、审批、组、角色、空间和回收站、存储、导出、每日文案、欢迎页面、反馈、以他人身份查看 |
-| `admin-sign-in` | 单点登录、邮箱域名、组织自己的地址、SCIM 自动同步、应急账号 |
-| `admin-reports` | 处理举报：查看副本、采取措施、撤销决定、保留时间 |
-| `admin-site` | 写给站点管理员：组织和套餐、加入申请、已删除的用户、设置如何逐级生效、发信、审计日志、服务器状态 |
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `guide-personal-notes` | 整理个人笔记 | 待写 |
+| `guide-team-wiki` | 建立团队知识库 | 待写 |
+| `guide-public-site` | 把一组页面发布为网站 | 待写 |
+
+### 管理
+
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `admin-organization` | 管理组织 | 待写 |
+| `admin-sign-in` | 组织的登录、访问地址和发信 | 待写 |
+| `admin-approvals-and-audit` | 查看他人内容、审批与审计日志 | 待写 |
+| `admin-reports` | 处理举报 | 待写 |
+| `admin-site` | 管理站点 | 待写 |
+| `admin-storage` | 管理存储 | 待写 |
 
 ### 运行服务器
 
-| 文件 | 内容 |
-| --- | --- |
-| `self-hosting` | 安装和首次启动：单人模式和账号模式、公开地址、反向代理、容器 |
-| `self-hosting-maintenance` | 备份和恢复、SQLite 和 PostgreSQL、命令行工具 |
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `self-hosting` | 安装服务器 | 待写 |
+| `self-hosting-configuration` | 配置服务器 | 待写 |
+| `self-hosting-maintenance` | 备份和检查服务器 | 待写 |
+| `command-line` | 命令行 | 待写 |
+
+### 参考和帮助
+
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `permissions` | 角色与权限 | 待写 |
+| `shortcuts` | 键盘快捷键 | 待写 |
+| `troubleshooting` | 疑难解答 | 待写 |
+| `support` | 反馈和举报 | 待写 |
 
 ### 规则与法律
 
-| 文件 | 内容 |
-| --- | --- |
-| `content-rules` | 内容规则：不允许什么、如何举报、之后会发生什么、多久答复、如何申诉 |
-| `copyright` | 版权投诉：如何提出、当事人如何反对、多次侵权的后果，只适用于官方服务器，草稿 |
-| `terms` | 服务条款，草稿：注明尚未经律师审阅 |
-| `privacy` | 隐私政策，草稿：注明尚未经律师审阅 |
+| 文件 | 标题 | 状态 |
+| --- | --- | --- |
+| `content-rules` | 内容规则 | 已写 |
+| `copyright` | 版权投诉 | 草稿，尚未生效 |
+| `terms` | 服务条款 | 草稿，尚未生效 |
+| `privacy` | 隐私政策 | 草稿，尚未生效 |
 
-共 38 页，每页两种语言。其中 `desktop-app` 和 `mobile-apps` 最后写，等应用完成、可以逐项核对时再动笔；在此之前，已写好的页面不提及它们。
+共 48 页，每页两种语言。另有两页等桌面应用和手机应用完成后再建：`desktop-app` 和 `mobile-apps`，内容是安装、登录、与浏览器中使用的区别，放在「设置和设备」。在此之前，已写好的页面不提及它们。
 
 ## 4. 暂时不写
 
@@ -131,6 +175,7 @@
 | 加入空间须由本人接受邀请、限制搜索用户的范围 | 已设计，尚未开发 | 功能合并后，写入 `sharing` |
 | 升级服务器 | 第一个正式版本之前，数据库结构变动后须重新建立数据库 | 发布第一个正式版本时，写入 `self-hosting-maintenance` |
 | 公开页面的流量 | 正在开发 | 功能合并后，写入 `public-pages` 和 `admin-site` |
+| 更新日志 | 还没有正式版本 | 发布第一个正式版本时，新建 `whats-new`，放在「参考和帮助」 |
 
 ## 5. 顺序
 
@@ -142,16 +187,18 @@
 | 2 | `copyright`、`terms`、`privacy` | 上线前必须准备好。参考 GitHub 以 CC0 许可公开的条款改写 |
 | 3 | `index`、`getting-started`、`accounts`、`spaces` | 所有新用户都会读 |
 | 4 | `editor`、`markdown`、`attachments`、`links` | 使用最多的功能 |
-| 5 | `organize`、`search`、`views`、`types-and-templates` | |
-| 6 | `history`、`import-export` | 关系到内容能否找回 |
+| 5 | `concepts`、`organize`、`search`、`views`、`types-and-templates` | |
+| 6 | `history`、`import`、`export` | 关系到内容能否找回 |
 | 7 | `todos`、`drop-area`、`notifications` | |
-| 8 | `settings`、`shortcuts`、`devices` | |
-| 9 | `sharing`、`public-pages` | 放在后面，等按组织和通过链接共享完成，以免重写 |
+| 8 | `settings`、`usage`、`devices`、`shortcuts` | |
+| 9 | `sharing`、`organizations`、`permissions`、`public-pages` | 放在后面，等按组织和通过链接共享完成，以免重写 |
 | 10 | `git-sync`、`api-and-mcp` | |
-| 11 | `organizations`、`admin-organization`、`admin-sign-in`、`admin-reports`、`admin-site` | |
-| 12 | `self-hosting`、`self-hosting-maintenance` | |
-| 13 | `troubleshooting` | 其他页面写完后，才知道哪些问题需要汇总 |
+| 11 | `admin-organization`、`admin-sign-in`、`admin-approvals-and-audit`、`admin-reports`、`admin-site`、`admin-storage` | |
+| 12 | `self-hosting`、`self-hosting-configuration`、`self-hosting-maintenance`、`command-line` | |
+| 13 | `troubleshooting`、`support`、三篇场景教程 | 其他页面写完后，才知道哪些问题需要汇总；教程链接到已写好的页面 |
 | 14 | `desktop-app`、`mobile-apps` | 等待桌面应用和手机应用完成；写完后，在 `index`、`devices` 和 `troubleshooting` 中补上链接 |
+
+步骤 1 至 3 已完成。应用全部完成后，再逐页核对一遍。
 
 ### 规则与法律部分的处理方式
 
@@ -183,7 +230,7 @@
 
 网站另行制作，不属于本计划。仓库中只放文档，这样可以把它连接到一个 PetalBook 空间，用 PetalBook 编辑。
 
-与 Starlight 有关、制作网站时需要处理的两点，都还没有试过：
+与 Starlight 有关、制作网站时需要处理的两点，都已在内部预览中试过：
 
 - 它按文件夹区分语言，与本仓库的结构一致，但要求每个页面的头部有 `title`。
 - 页面顶部的语言链接供在 GitHub 上阅读时使用，网站有自己的语言切换，生成时可以去掉。
@@ -194,16 +241,20 @@
 
 | 来源 | 采用的做法 |
 | --- | --- |
-| [Notion](https://www.notion.com/help) | 解释为什么看不到某个选项；写清删除之后的各个阶段；设常见问题部分 |
+| [Notion](https://www.notion.com/help) | 解释为什么看不到某个选项；写清删除之后的各个阶段；设常见问题部分；按读者要做的事分栏目；查阅资料与场景教程分开 |
 | [Outline](https://docs.getoutline.com/s/guide) | 自己运行服务器的内容单独成一部分；开头写明谁能看到 |
+| [飞书](https://www.feishu.cn/hc/zh-CN) | 首页按身份分入口（新用户、管理员）；每个栏目附一行说明；开头写明适用范围 |
+| 语雀 | 故障页用读者看到的现象作标题，先判断属于哪种情况 |
+| [Nuclino](https://help.nuclino.com/)、[Slab](https://help.slab.com/) | 角色和权限用一张表说明；开头写明谁可以使用 |
+| [GitBook](https://gitbook.com/docs) | 设参考部分：快捷键、概念；场景教程单独成一部分 |
 | [Obsidian](https://obsidian.md/help/) | 页面短，步骤编号；两种语言的页面一一对应 |
 | [GitHub Docs](https://docs.github.com/en/contributing/style-guide-and-content-model/about-the-content-model)、[Diátaxis](https://diataxis.fr/) | 标题写明任务；步骤、说明和查阅资料分开写 |
 | [GitHub](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies)、[Bluesky](https://bsky.social/about/support/community-guidelines)、[WordPress.com](https://wordpress.com/support/user-guidelines/) 的规则 | 每条附简短解释；说明什么不算违反 |
 | Discord 的[规则](https://discord.com/guidelines)和[举报说明](https://discord.com/safety/360044103651-reporting-abusive-behavior-to-discord) | 写明可能采取的措施和答复时间 |
 
-不采用的做法：把基础操作、特殊情况和企业设置写在同一长页（Notion），以及把规则、后果和申诉分散在多页（GitHub）。
+不采用的做法：把基础操作、特殊情况和企业设置写在同一长页（Notion）；把规则、后果和申诉分散在多页（GitHub）；为每个小操作单建一页；用视频和装饰图片；让读者看到空的占位页。
 
-没有读到语雀和飞书帮助中心的内容，因此没有参考中文产品的帮助文档；中文部分只看了知乎的服务条款。
+飞书和语雀的帮助中心各读了首页和少数几篇，没有通读。
 
 ## 8. 已决定（2026-12-22）
 

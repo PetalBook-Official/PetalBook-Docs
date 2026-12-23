@@ -1,0 +1,28 @@
+{
+  "groups": [
+    { "id": "start", "zh-CN": "开始使用", "en-US": "Get started",
+      "pages": ["index", "getting-started", "concepts", "accounts", "spaces"] },
+    { "id": "write", "zh-CN": "写作", "en-US": "Write",
+      "pages": ["editor", "markdown", "attachments", "links", "types-and-templates"] },
+    { "id": "organize", "zh-CN": "整理和查找", "en-US": "Organize and find",
+      "pages": ["organize", "views", "search"] },
+    { "id": "share", "zh-CN": "协作和公开", "en-US": "Share and publish",
+      "pages": ["sharing", "organizations", "public-pages"] },
+    { "id": "tools", "zh-CN": "日常工具", "en-US": "Everyday tools",
+      "pages": ["todos", "drop-area", "notifications"] },
+    { "id": "data", "zh-CN": "数据", "en-US": "Your data",
+      "pages": ["history", "import", "export", "git-sync", "api-and-mcp"] },
+    { "id": "settings", "zh-CN": "设置和设备", "en-US": "Settings and devices",
+      "pages": ["settings", "usage", "devices"] },
+    { "id": "guides", "zh-CN": "场景教程", "en-US": "Guides",
+      "pages": ["guide-personal-notes", "guide-team-wiki", "guide-public-site"] },
+    { "id": "admin", "zh-CN": "管理", "en-US": "Administration",
+      "pages": ["admin-organization", "admin-sign-in", "admin-approvals-and-audit", "admin-reports", "admin-site", "admin-storage"] },
+    { "id": "hosting", "zh-CN": "运行服务器", "en-US": "Run a server",
+      "pages": ["self-hosting", "self-hosting-configuration", "self-hosting-maintenance", "command-line"] },
+    { "id": "help", "zh-CN": "参考和帮助", "en-US": "Reference and help",
+      "pages": ["permissions", "shortcuts", "troubleshooting", "support"] },
+    { "id": "rules", "zh-CN": "规则与法律", "en-US": "Rules and legal",
+      "pages": ["content-rules", "copyright", "terms", "privacy"] }
+  ]
+}
