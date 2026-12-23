@@ -52,15 +52,15 @@ A page you create with “New” from “Recent” goes to the top level.
 
 ## Saving
 
-You do not need to save by hand. The top of the page shows the current state; on a phone, only its icon:
+You do not need to save by hand. The top of the page shows the current state; on a phone, only the icon named in parentheses:
 
-| State | Icon on a phone | Meaning |
-| --- | --- | --- |
-| “Draft saved” | Dashed circle | The text is on the server, and you can close the page. Other members of the space cannot see it yet |
-| “Version saved” | Check mark | The text is now a version of the page, and everyone who can read the space sees it |
-| “Offline, not saved”, “Could not save” | Crossed-out cloud, circular arrow | For now the text is only in this browser. Reconnect, then press “Try again”, or the icon on a phone |
-| “Sign in again” | Door with an arrow | Your sign-in has ended. Saving continues after you sign in |
-| “Conflict, not saved” | Triangle with an exclamation mark | The page was changed elsewhere at the same time. Press it to compare both copies and choose which to keep. A draft you do not choose is deleted at once and cannot be restored, so copy anything you need from it first |
+| State | Meaning |
+| --- | --- |
+| “Draft saved” (dashed circle) | The text is on the server, and you can close the page. Other members of the space cannot see it yet |
+| “Version saved” (check mark) | The text is now a version of the page, and everyone who can read the space sees it |
+| “Offline, not saved” (crossed-out cloud), “Could not save” (circular arrow) | For now the text is only in this browser. Reconnect, then press “Try again”, or the icon on a phone |
+| “Sign in again” (door with an arrow) | Your sign-in has ended. Saving continues after you sign in |
+| “Conflict, not saved” (triangle with an exclamation mark) | The page was changed elsewhere at the same time. Press it to compare both copies and choose which to keep. A draft you do not choose is deleted at once and cannot be restored, so copy anything you need from it first |
 
 A draft is saved shortly after you stop typing. It is saved as a version when:
 
