@@ -30,11 +30,15 @@ Do not make sexual approaches to minors or threaten them for sexual purposes.
 
 **There is no exception to this rule.** Accounts of abuse, prevention, and health education that do not sexualize minors are not such content.
 
+When such content is found on the official server, it is reported to the National Center for Missing & Exploited Children (NCMEC) in the United States, and the records are kept as the law requires.
+
 ### Pornography
 
-Do not publish or share explicit content that is meant to arouse. Intimate images of a person published without their consent are never allowed, whatever the purpose.
+Do not publish or share explicit images or videos that are meant to arouse, including drawings and generated images. Intimate images of a person published without their consent are never allowed, whatever the purpose.
 
-Nudity or descriptions of sex in medicine, sex education, and art are not pornography. Fiction may contain descriptions of sex, but explicit descriptions must not be its main content.
+Nudity or descriptions of sex in medicine, sex education, and art are not pornography.
+
+Sex between adults may be described in writing, for example in adult fiction. If you make such a page public, say at the beginning that it has adult content.
 
 ### Threats, harassment, or bullying
 
@@ -58,7 +62,9 @@ Telling your own story or that of someone close to you, and asking for or offeri
 
 Do not publish someone’s private information without their consent, such as their home address, phone number, identity document numbers, or financial or health information. Do not collect or share it to harass or harm them. Keeping details that members need for work or everyday life in a shared space, such as a contact list, does not break this rule.
 
-Photos of someone published without their consent, and false statements of fact about someone, can also be reported. The administrators decide case by case.
+Do not publish photos or videos of someone without their consent. Crowds at public events and the public activities of public figures do not break this rule.
+
+Do not make up or knowingly spread false statements of fact that damage someone’s reputation.
 
 Do not impersonate another person or an organization. Content that is clearly parody is not impersonation.
 
@@ -93,6 +99,14 @@ This section does not apply to sexual content involving minors or to intimate im
 If someone is in danger, contact your local emergency services first. Administrators cannot take their place.
 
 If you find sexual content involving minors, report it. Do not save it or pass it on.
+
+**If an intimate image of you has been made public**, you can ask for its removal without an account. Write to the contact address at the bottom of the “Content rules” page and give:
+
+- the address of the page the image is on;
+- a statement that it was published without your consent;
+- how to contact you, and your signature; typing your name is enough. If you write for someone else, say that they have authorized you.
+
+The official server removes the image within **48 hours** of receiving a complete request and makes reasonable efforts to remove known identical copies.
 
 When you are signed in, you can report from these places:
 
@@ -130,7 +144,7 @@ Administrators cannot handle a report about themselves or about a space they own
 
 ### How long it takes
 
-Reports are expected to be reviewed within **72 hours**. This is the default, and the site administrators of the official server use it too. Administrators of other servers and of organizations can change it. The time that applies is shown after you send a report.
+Reports are expected to be reviewed within **72 hours**. This is the default, and the site administrators of the official server use it too. Administrators of other servers and of organizations can change it. The time that applies is shown after you send a report. Complex cases can take longer.
 
 ### What each side is told
 
