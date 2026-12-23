@@ -6,7 +6,7 @@ title: Terms of service
 
 > **Draft**: not reviewed by a lawyer and not in effect. Text in [brackets] has to be filled in or confirmed before launch.
 
-These terms are an agreement between you and [to be filled in: names of the two operators] (“we”). They apply to the official server, which we run. By using the official server, you agree to them.
+These terms are an agreement between you and the operators of the official PetalBook server (“we”). They apply to the official server. By using the official server, you agree to them.
 
 Other PetalBook servers are run by their own operators, and these terms do not apply to them.
 
@@ -97,8 +97,6 @@ We may change these terms. We give at least [to be confirmed: 30] days’ notice
 
 ## 14. Contact
 
-- Operator: [to be filled in]
-- Address: [to be filled in]
 - Email: [to be filled in]
 - You can write to us in English or Chinese. Authorities can use the same contact details.
 

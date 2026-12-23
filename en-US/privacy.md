@@ -6,7 +6,7 @@ title: Privacy policy
 
 > **Draft**: not reviewed by a lawyer and not in effect. Text in [brackets] has to be filled in or confirmed before launch.
 
-This policy explains what personal information the official server collects, what it is used for, how long it is kept, and what you can do about it. The official server is run by [to be filled in: names of the two operators] (“we”) in California, United States.
+This policy explains what personal information the official server collects, what it is used for, how long it is kept, and what you can do about it. “We” means the operators of the official PetalBook server.
 
 Other PetalBook servers are run by their own operators, and this policy does not apply to them.
 
@@ -184,8 +184,6 @@ We give at least [to be confirmed: 30] days’ notice before a material change t
 
 ## Contact
 
-- Operator: [to be filled in]
-- Address: [to be filled in]
 - Email: [to be filled in]
 
 If the English and Chinese versions differ, the English version applies.
