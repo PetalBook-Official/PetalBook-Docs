@@ -166,7 +166,7 @@ If you use PetalBook through an organization, the organization decides how the c
 
 ## Children
 
-The official server is not meant for children under [to be confirmed: 14], and we do not knowingly collect their information. If you find such an account, tell us and we will delete it.
+The official server is not meant for children under 13, and we do not knowingly collect their information. If you find such an account, tell us and we will delete it.
 
 ## Use from other countries
 

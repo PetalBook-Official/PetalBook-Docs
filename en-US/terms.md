@@ -14,7 +14,8 @@ The official server is run from the United States and is not currently directed 
 
 ## 1. Your account
 
-- You must be at least [to be confirmed: 14] years old. If the law where you live requires a higher age, that age applies.
+- You must be at least 13 years old. If the law where you live requires a higher age, that age applies.
+- If you are not yet an adult where you live, a parent or guardian must read these terms and agree to them for you.
 - The information you sign up with must be true, and the email address must work.
 - Keep your password, passkeys, and API tokens safe. You are responsible for what is done through your account. If someone else is using it, contact us at once.
 - If you use the service for an organization, you confirm that you may accept these terms on its behalf.
