@@ -5,7 +5,7 @@ English | [简体中文](README.zh-CN.md)
 The user documentation of PetalBook: using it, administering an organization,
 running a server, and the content rules.
 
-**Status: being planned.** No page is written yet.
+**Status: being written.** Start at [the first page](en-US/index.md).
 
 - Every page is a Markdown file, one language per file: `en-US/` holds the
   English pages and `zh-CN/` the Simplified Chinese ones, under the same file
