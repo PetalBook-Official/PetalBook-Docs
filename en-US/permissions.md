@@ -12,7 +12,7 @@ A space role applies to one space; an organization role applies to the whole org
 
 See and change them under “Space settings” > “Members”; the steps are in [Sharing and members](sharing.md#change-a-role).
 
-| Action | “Owner” | “Editor” | “Viewer” |
+| Action | Owner | Editor | Viewer |
 | --- | --- | --- | --- |
 | Read, search, see history, download attachments | ✓ | ✓ | ✓ |
 | Add favorites | ✓ | ✓ | ✓ |
@@ -30,7 +30,7 @@ You are the only person in your personal space: you own it, and it cannot have m
 
 “Settings” > “Organizations” shows your role in each organization.
 
-| Action | “Administrator” | “Member” | “Viewer” |
+| Action | Admini&shy;strator | Member | Viewer |
 | --- | --- | --- | --- |
 | Read the spaces you belong to | ✓ | ✓ | ✓ |
 | Edit and manage those spaces as your space role allows | ✓ | ✓ | — |

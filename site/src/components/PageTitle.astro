@@ -1,0 +1,7 @@
+---
+import { areasOf } from '../areas'
+const { entry } = Astro.locals.starlightRoute
+const section = areasOf(Astro.locals.starlightRoute).flatMap((a) => a.sections).find((s) => s.links.some((l) => l.isCurrent))
+---
+{section && <p class="pb-section">{section.label}</p>}
+<h1 id="_top">{entry.data.title}</h1>
