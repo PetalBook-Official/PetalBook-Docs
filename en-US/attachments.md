@@ -1,18 +1,87 @@
 ---
 title: Images and attachments
-draft: true
 ---
 
 [简体中文](../zh-CN/attachments.md)
 
+You can put pictures and other files in a page. Adding, changing, and removing them requires permission to edit the page. Setting a cover requires permission to edit the space. If you can only read, you can still open and download them. For use without a connection, see [Use PetalBook without a connection](devices.md).
+
 ## Add images and attachments
+
+Place the cursor where the file belongs, then use one of these ways:
+
+- **Computer**: drag files into the text, or paste a screenshot. You can also press “Image” or “File” in the toolbar. If a narrow window does not show them, press “Insert” (+).
+- **Phone**: tap the text, and in the bar above the keyboard press “Insert” (+), then choose “Image…” or “File…”.
+
+On any device, you can also type / on an empty line and choose “Image…” or “File…”. You can select several files at once.
+
+A file added with “File…”, even a picture, appears as a link named after the file and is uploaded as it is. When added any other way, a picture that browsers can show (such as PNG, JPEG, GIF, WebP, or SVG) appears in the page, and any other file appears as a link. HEIC and TIFF photos appear as links, and cannot be used as a cover.
+
+During an upload, “Uploading …” is shown where the file will go. **Do not leave the page before the upload is done**, or files that are not finished will not appear in it.
+
+“Quick note” takes pictures only: press “Add images”, paste, or drop them. They are uploaded after you press “Save to inbox”. If a picture cannot be uploaded, the text and the other pictures are still saved.
+
+## Download an attachment
+
+- **When you can edit the page**: press the link, then press “Open link” in the small box that appears. On a computer, you can also hold Ctrl (⌘ on a Mac) and click the link.
+- **When you can only read**: press the link.
+
+In a browser, pictures, PDF files, plain text, and common audio and video files open in a new tab. Other files are downloaded under the name they had when uploaded. In the computer and phone apps, a file may be saved to your device directly.
+
+A picture shown in the page has no download button. In a browser on a computer, you can right-click the picture and save it.
 
 ## Describe or remove an image
 
+Select a picture to show a small box:
+
+- **“Description”**: the file name without its extension by default. Screen readers read it. It is not shown as a caption under the picture.
+- **Remove**: press “Remove image” (the trash can) in the box.
+
+To remove the link to an attachment, delete it like any text. Removing a picture or a link from a page does not delete the file: see [Clean up unused attachments](#clean-up-unused-attachments).
+
 ## Set a cover
+
+A cover appears across the top of the page and on its card.
+
+1. Press “Add cover” above the title (on a computer, it appears when the pointer is near the title), or choose “Add cover…” in the “⋯” menu of the page.
+2. Press “Upload an image”, or pick one under “Images in this page”. The cover is saved at once, and everyone who can read the page sees it.
+
+To change or remove it, use “Change cover” and “Remove” on the cover, or “Change cover…” and “Remove cover” in the page menu.
 
 ## Upload original images
 
+When you add a picture or a cover, a large PNG or JPEG (over 300 KB, or with a side over 2560 pixels) is by default compressed to the WebP format, with no side over 2560 pixels. If this does not make it clearly smaller, your original file is uploaded. GIF (and animated PNG), SVG, WebP, and other files stay as they are.
+
+To always keep the original: open “Settings” > “Preferences” and, under “Editor”, turn on “Upload original pictures”. Open “Settings” from the account menu at the bottom of the sidebar, or on a phone from “Me” in the bottom bar. The choice applies to this device only.
+
+**Note**: a photo uploaded as it is can carry information such as where and when it was taken, and anyone who can open it can read that. This includes pictures that were not compressed and files added with “File…”.
+
 ## A file cannot be uploaded
 
+| Reason | What you can do |
+| --- | --- |
+| The file is over the limit for one file, 10 MB by default. Administrators can set another value for the site, an organization, or a person | Make the file smaller or split it, or ask an administrator. The limit is checked against your original file, even for a picture that would be compressed |
+| The space is read-only because it is over a usage limit | See [A space cannot be edited](spaces.md#a-space-cannot-be-edited) |
+| The space has reached its storage limit on the server | Contact an administrator |
+| You can only read the space | Ask an owner of the space to change your role |
+
+When an upload fails, a message names the file and the reason, and nothing is inserted in the page.
+
 ## Clean up unused attachments
+
+A file that no page or draft refers to stays in the space until it is cleaned up. This includes the attachments of deleted pages. Only those who manage the space, usually its owners, can clean up. A file is listed once it has been in the space for 7 days.
+
+**Note**: the cleanup looks only at the current pages and drafts, not at earlier versions. After it, earlier versions that used these files can no longer show them. A removal can be undone for 30 days. After that, the app cannot restore the files.
+
+1. Open “Space settings” (“Space settings…” on a Mac). To find it on a computer, press the name of the space at the top of the sidebar. On a phone, press “Me” in the bottom bar, then “⋯” beside the current space.
+2. Under “General” > “Problems”, press “See the problems”.
+3. In the group “Attachments no page refers to”, press “Review and remove”. If the group is not there, there is nothing to clean up.
+4. Select the files, press “Preview”, check the list, press “Remove … files”, then confirm with “Remove”.
+
+To restore files, press “Recently removed” on the “Problems” page, select them, and press “Restore … files”.
+
+A cleanup usually does not reduce the disk usage of the space, because its history keeps the files.
+
+To clean up automatically, those who manage the space can turn on “Clean up every day” under “Clean up attachments automatically” in “Space settings” > “General”. It is off by default. When it is on, unused attachments that have been in the space long enough (30 days by default) are removed, and the owners of the space are notified. These removals can also be undone for 30 days. If organization or site administrators have set this for everyone, you cannot change it here.
+
+Related pages: [Spaces](spaces.md), [Edit a page](editor.md), [Use PetalBook without a connection](devices.md).
