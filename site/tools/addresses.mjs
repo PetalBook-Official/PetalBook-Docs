@@ -2,7 +2,9 @@
 import site from '../site.json' with { type: 'json' }
 
 export { site }
-export const isElsewhere = (name) => site.elsewhere.includes(name)
+export const isElsewhere = (name) => name in site.elsewhere
+/** Switched on in site.json when the official site has the page. Until then nothing links to it. */
+export const isMissing = (name) => site.elsewhere[name] === false
 
 /** The address of a page: in the documentation, or on the official site for the rules and the legal pages. */
 export const addressOf = (language, name) => isElsewhere(name)

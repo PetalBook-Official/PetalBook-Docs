@@ -29,16 +29,23 @@ npm run preview
 
 ## 放在官网的页面
 
-内容规则、版权投诉、服务条款和隐私政策由官网发布在各语言的文件夹中，例如 `https://petalbook.app/zh-CN/terms/`；四个文件夹是 `content-rules/`、`copyright/`、`terms/` 和 `privacy/`。文档中的链接指向那里，正文仍保存在本仓库。有些链接指向某一节，所以官网生成的标题锚点必须与这里相同（`github-slugger`）。
+内容规则、版权投诉、服务条款和隐私政策由官网发布在各语言的文件夹中，例如 `https://petalbook.app/zh-CN/terms/`；四个文件夹是 `content-rules/`、`copyright/`、`terms/` 和 `privacy/`。在 `site.json` 的 `elsewhere` 中打开某一页后，文档中的链接才会指向那里；没有打开时，构建会去掉这个链接所在的句子或列表项，以及因此变空的一节。正文仍保存在本仓库。有些链接指向某一节，所以官网生成的标题锚点必须与这里相同（`github-slugger`）。
 
 ## 发布
 
-首页和文档在同一次上传中一起上线：把 `dist/docs/` 并入官网的发布文件夹，官网中没有别的内容使用 `docs` 这个名称。
+首页和文档在同一次上传中一起上线，发布到 Cloudflare（Workers 静态资源，不含脚本）。推送代码不会发布任何内容。官网完成发布构建后运行：
 
-- 把 `dist/_headers` 与官网的响应头合并。其中的规则只用于 `/docs/*`。主机会叠加所有相符的规则，两份内容安全策略会同时生效，所以官网不能给 `/*` 设置内容安全策略。
-- 在官网的 `robots.txt` 中写上 `https://petalbook.app/docs/sitemap-index.xml`。
-- `/docs/` 下不存在的地址显示 `/docs/404.html`。
-- 在菜单中选择的语言存入 `localStorage` 的 `language`，写法见官网的说明。
+```sh
+npm run build
+node tools/join.mjs <官网的 dist> publish
+npx wrangler@4.177.0 deploy --config wrangler.jsonc
+```
+
+- `tools/join.mjs` 把 `dist/docs/` 放到首页旁边，合并 `_headers` 和 `_redirects`，并在 `robots.txt` 中写上文档的网站地图。如果官网有 `docs` 文件夹，或给 `/*` 设置了内容安全策略（会同时作用于文档），它会停止。
+- `wrangler.jsonc` 中写有域名。第一次发布时会自动建立 DNS 记录和证书。需要 `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID`。
+- 不用账号也可以试运行：`npx wrangler@4.177.0 dev --config wrangler.jsonc`。
+
+地址的规则：主机区分大小写，所以 `/docs/en/…`、`/docs/en-us/…`、`/docs/zh/…` 和 `/docs/zh-cn/…` 会跳转到正确的地址（`_redirects`）。不带语言的地址，例如 `/docs/search/`，会转到该页面的读者语言版本；没有 JavaScript 时，显示两种语言的链接。在菜单中选择的语言存入 `localStorage` 的 `language`，写法见官网的说明。
 
 ## 字体
 

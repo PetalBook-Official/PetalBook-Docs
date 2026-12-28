@@ -1,4 +1,4 @@
-// After the build: the address without a language, one page for addresses that do not exist, the Chinese fonts cut to
+// After the build: addresses without a language, one page for addresses that do not exist, the Chinese fonts cut to
 // the characters of the pages, and the headers for the host.
 import { createHash } from 'node:crypto'
 import { globSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -13,10 +13,10 @@ for (const f of globSync(`${dist}/*/404`)) rmSync(f, { recursive: true })
 writeFileSync(`${dist}/404.html`, readFileSync(`${dist}/404.html`, 'utf8').replace(/<link rel="(?:canonical|alternate)"[^>]*>/g, ''))
 for (const f of globSync(`${dist}/sitemap-*.xml`)) writeFileSync(f, readFileSync(f, 'utf8').replace(/<url><loc>[^<]*\/404\/<\/loc>.*?<\/url>/g, ''))
 
-// The address without a language leads to the reader's: the one chosen before, else the browser's, else the first one.
+// An address without a language leads to the reader's: the one chosen before, else the browser's, else the first one.
 // The official site does the same at its root, with the same entry in localStorage.
 const [main] = site.languages
-writeFileSync(`${dist}/index.html`, `<!DOCTYPE html>
+const chooser = (name) => `<!DOCTYPE html>
 <html lang="${main.code}">
 <head>
 <meta charset="utf-8">
@@ -29,20 +29,32 @@ writeFileSync(`${dist}/index.html`, `<!DOCTYPE html>
   const find = (wanted) => codes.find((c) => c.toLowerCase() === wanted.toLowerCase()) ?? codes.find((c) => main(c) === main(wanted));
   const to = codes.includes(chosen) ? chosen : (navigator.languages ?? []).map(find).find(Boolean) ?? codes[0];
   document.documentElement.className = 'going';
-  location.replace('${site.base}/' + to + '/' + location.search + location.hash);
+  location.replace('${site.base}/' + to + location.pathname.slice(${site.base.length}) + location.search + location.hash);
 })();</script>
 <title>${main.title}</title>
 <meta name="color-scheme" content="light dark">
-<link rel="canonical" href="${site.address + addressOf(main, 'index')}">
-${site.languages.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${site.address + addressOf(l, 'index')}">`).join('\n')}
+<link rel="canonical" href="${site.address + addressOf(main, name)}">
+${site.languages.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${site.address + addressOf(l, name)}">`).join('\n')}
 <link rel="icon" type="image/svg+xml" href="${site.base}/icon-18568ecc.svg">
 <style>.going body { visibility: hidden; } body { display: grid; gap: 1rem; place-content: center; min-height: 90vh; font: 1.125rem system-ui, sans-serif; }</style>
 </head>
 <body>
-${site.languages.map((l) => `<a href="${addressOf(l, 'index')}" lang="${l.code}">${l.title}</a>`).join('\n')}
+${site.languages.map((l) => `<a href="${addressOf(l, name)}" lang="${l.code}">${l.title}</a>`).join('\n')}
 </body>
 </html>
-`)
+`
+
+const names = globSync(`${dist}/${main.code}/*/index.html`).map((f) => f.split('/').at(-2))
+for (const name of ['index', ...names]) {
+  const folder = name === 'index' ? dist : `${dist}/${name}`
+  mkdirSync(folder, { recursive: true })
+  writeFileSync(`${folder}/index.html`, chooser(name))
+}
+
+// Short and lower-case forms of the languages. The host tells capitals apart.
+writeFileSync('dist/_redirects', site.languages.flatMap(({ code }) => [code.toLowerCase(), code.split('-')[0]]
+  .flatMap((form) => [`${site.base}/${form} ${site.base}/${code}/ 301`, `${site.base}/${form}/* ${site.base}/${code}/:splat 301`]))
+  .sort((a, b) => a.includes('*') - b.includes('*')).join('\n') + '\n')
 
 const pages = globSync(`${dist}/**/*.html`).map((f) => readFileSync(f, 'utf8'))
 
