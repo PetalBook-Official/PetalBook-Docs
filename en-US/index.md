@@ -30,25 +30,40 @@ You can do this without signing in: see [Contact an administrator](support.md#co
 - [Write your first page](getting-started.md): write something down and find it again
 - [Your account](accounts.md): register, sign in, reset a password, delete the account
 - [Spaces](spaces.md): create, switch, and leave spaces
+- [Basic concepts](concepts.md): what common words mean
 
 **Write and organize**
 
 - [Edit a page](editor.md): formatting, tables, and editing conflicts
 - [Images and attachments](attachments.md): add, download, and clean up files
+- [Page links](links.md): link to other pages and headings
+- [Page types and templates](types-and-templates.md): give similar pages the same start and properties
+- [Markdown syntax](markdown.md): what is displayed
 - [Organize pages](organize.md): folders, tags, moving, and deleting
+- [Views](views.md): see pages as a table, a board, or a calendar
 - [Search pages](search.md): find by words, tags, and dates
 
 **Work together and be reminded**
 
 - [Sharing and members](sharing.md): invite people, or share one page
+- [Organizations](organizations.md): join, switch, and leave organizations
+- [Roles and permissions](permissions.md): what each role can do
 - [To-dos and reminders](todos.md): note what to do and be reminded on time
 - [Activity](notifications.md): see what concerns you, and turn on browser notifications
+- [Drop area](drop-area.md): pass text and files between your own devices
+
+**Recover, import, and export**
+
+- [Version history and recovery](history.md): view and restore earlier versions
+- [Import Markdown](import.md): bring existing files in as pages
+- [Export and print](export.md): download a page, a folder, or a whole space
 
 **Settings and devices**
 
 - [Settings](settings.md): appearance, language, editor, and space settings
+- [Usage and limits](usage.md): check your usage, and what to do over a limit
+- [Keyboard shortcuts](shortcuts.md): work faster on a computer
 - [Use PetalBook without a connection](devices.md): read and write offline
-- [Use PetalBook without an account](without-account.md): pages that are only on a phone
 - [Storage on your device](device-storage.md): see what uses space, and free some up
 
 **Solve a problem**

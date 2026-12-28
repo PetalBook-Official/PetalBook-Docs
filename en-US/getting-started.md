@@ -4,7 +4,9 @@ title: Write your first page
 
 [简体中文](../zh-CN/getting-started.md)
 
-This page covers the first steps after signing in: writing something down, creating a page, and finding it again. If you have no account yet, start with [Your account](accounts.md).
+This page covers the first steps after signing in: writing something down, creating a page, and finding it again.
+
+If you have no account yet, start with [Your account](accounts.md).
 
 ## The first time you sign in
 

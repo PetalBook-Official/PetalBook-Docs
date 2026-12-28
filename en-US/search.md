@@ -4,7 +4,9 @@ title: Search pages
 
 [简体中文](../zh-CN/search.md)
 
-This page explains how to find pages by their text, folder, tags, and dates. Search finds pages only in spaces that you can read.
+This page explains how to find pages by their text, folder, tags, and dates.
+
+Search finds pages only in spaces that you can read.
 
 ## Search the current space
 
