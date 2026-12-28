@@ -47,7 +47,7 @@ Organization administrators can:
 
 - see your name, username, email address, and role in the list of members
 - view the shared spaces of the organization, read only, after giving a reason
-- export the shared spaces of the organization, including members’ drafts that have not been saved to a page
+- export the shared spaces of the organization, without the text of other people’s drafts that are not saved as a version, but possibly with attachments used in those drafts
 - view the app as you, as described in the next section
 
 These functions do not show them your personal space. Viewing and exporting are recorded in the audit log, and by default you are not notified. For what each role can do, see [Roles and permissions](permissions.md#organization-roles).

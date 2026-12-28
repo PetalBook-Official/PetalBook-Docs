@@ -26,6 +26,7 @@ With a keyboard, use the up and down arrows to move, Enter to open, and Esc to c
 - If you type several words separated by spaces, a page must contain all of them.
 - In Chinese, one character or one word is enough. Characters typed together must also be together on the page, with no punctuation or line break between them.
 - English words are matched whole, and case does not matter. For example, “note” does not find “notes”.
+- Your own drafts that are not saved as a version are searched too. A page that matches only in your draft comes after the other pages and is marked “Draft”. Nobody else can find your drafts.
 - The text shown in a result comes from the beginning of the page. If your word is further down, you do not see it there; open the page to find it.
 
 ## Narrow your search
@@ -77,7 +78,7 @@ Check these in turn:
 
 - **Scope and filters**: clear the filters. The page may be in another space, so try “In all spaces”. If it may be in another organization, switch to that organization first.
 - **Words**: use fewer words, and words as they appear on the page. Type English words in full.
-- **Recent writing**: a draft that is not yet saved as a version may not be found, even if it is your own. [Save a version](getting-started.md#saving) first.
+- **Recent writing**: your own drafts can be found a few seconds after you stop typing. Other people’s drafts cannot be found until they are saved as a version.
 - **Title only**: a page without a title shows its first line in lists, but “Title only” does not find it.
 - **Permission**: you may no longer be able to read the space that holds the page. Search also does not find single pages that others shared with you. Look for them under “Shared with me”, in the sidebar on a computer or on “Home” on a phone.
 - **Deletion**: the page may have been deleted. See [Delete pages and folders](organize.md#delete-pages-and-folders).

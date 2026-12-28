@@ -4,15 +4,15 @@ title: Storage on your device
 
 [简体中文](../zh-CN/device-storage.md)
 
-To free up room, open “Settings” > “Storage” in the app and press “Clear cache”.
+To free up room, open “Settings” > “Storage” in the app, choose “This device”, and press “Clear cache”.
 
 **Cached items stay on the server and are downloaded again when you open them. Changes that are not sent are kept.** Until they are downloaded again, the cleared items cannot be opened without a connection.
 
-On a phone, press “Me” in the bottom bar, then “Settings”. On a computer or tablet, open the account menu at the bottom of the sidebar and choose “Settings”. The page is in the app only, not in a browser. It deals only with what is on this device. For what you use on the server and its limits, open “Settings” > “Usage” (see [Usage and limits](usage.md)). “Remove automatically”, “Maximum cache size”, and kept spaces appear only if your app can keep spaces on the device.
+On a phone, press “Me” in the bottom bar, then “Settings”. On a computer or tablet, open the account menu at the bottom of the sidebar and choose “Settings”. When you are signed in, “Storage” has two parts, “This device” and “Cloud”. This page is about “This device”, which is in the app only. A browser has only “Cloud”: what you use on the server and its limits. See [Usage and limits](usage.md). “Remove automatically”, “Maximum cache size”, and kept spaces appear only if your app can keep spaces on the device.
 
 ## What the ring shows
 
-The ring shows how much PetalBook uses on this device. Below it, a line usually gives the share of the device’s storage. Kinds that take nothing are not shown. “At least” means that something could not be counted.
+The ring shows how much PetalBook uses on this device. Beside or below it, you usually see the share of the device’s storage and how much the device has available. Kinds that take nothing are not shown. “At least” means that something could not be counted.
 
 Kinds you can clear are listed under “Cache”, the others under “Kept on this device”.
 
@@ -63,7 +63,7 @@ The “Spaces” list shows the largest first. If there are more than 5, press �
 Saving, adding files, and creating may be refused. Reading, exporting, and deleting still work.
 
 1. Keep the open page open. Copy any text the app says is not saved.
-2. Open “Settings” > “Storage” and press “Clear cache”.
+2. Open “Settings” > “Storage” and press “Clear cache” under “This device”.
 3. Remove kept spaces you do not need offline.
 4. Free up room in the settings of your device, for example by removing other apps or large files. Do not delete PetalBook or clear its data: this deletes unsent changes.
 5. Go back to the page, press the save state icon at the top, and press “Try again” or “Try now”.

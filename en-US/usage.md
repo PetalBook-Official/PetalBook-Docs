@@ -8,17 +8,18 @@ This page explains how to check your usage, what happens when you exceed a limit
 
 ## Check your usage
 
-Open “Settings” > “Usage”. On a computer, “Settings” is in the account menu at the bottom of the sidebar; on a phone, it is under “Me” in the bottom bar.
+Open “Settings” > “Storage”. On a computer, “Settings” is in the account menu at the bottom of the sidebar; on a phone, it is under “Me” in the bottom bar. In the app, then choose “Cloud”; a browser shows this part directly.
 
-The page shows the current organization (or “Personal”), as used and limit, with “No limit” where there is none:
+The ring shows how much your spaces take on the server, divided into “Pages and their history” and “Attachments”. If there is a limit, “Available” is shown too. Below are “Spaces” and “Pages”, written as used and limit where there is one.
 
-- “spaces”: the number of spaces you own, counted live.
-- “disk”: what these spaces take up, including pages, history, and attachments.
-- “pages”: the number of pages in these spaces.
+“Your spaces” lists each space, largest first. Choose a space to see how much its pages and attachments take, and to open the space or its settings. Nothing can be deleted here.
 
-A space counts only for its first owner; other members count nothing. The server measures disk and pages in the background, so the figures can lag; the page states when they were last measured.
+- Only your spaces in the current organization are counted. In “Personal”, only spaces that belong to no organization are counted.
+- A space counts only for its first owner. Spaces shared with you are not included.
+- If the list says that a space “takes no cloud storage”, its pages still count.
+- The server measures sizes and pages at intervals, so the figures can lag. The time of the last update is at the bottom of the page.
 
-The [drop area](drop-area.md) has limits of its own.
+The [drop area](drop-area.md) has limits of its own. For the space taken on your device, see [Storage on your device](device-storage.md).
 
 ## What is limited
 

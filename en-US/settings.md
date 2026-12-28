@@ -29,7 +29,6 @@ The “Space” group in settings shows the name of the space. To change another
 | “Blocked people” | Block or unblock other people |
 | “API tokens” | Tokens and apps that let other programs use your account |
 | “Connected accounts” | Accounts on code platforms such as GitHub |
-| “Usage” | What you use on the server and your limits. See [Usage and limits](usage.md) |
 | “Organizations” | The organizations you belong to. See [Spaces and organizations](spaces.md#spaces-and-organizations) |
 | “Groups” | Members of the groups you administer. See [Your groups](sharing.md#see-and-manage-your-groups) |
 
@@ -71,7 +70,7 @@ You can also switch between light and dark elsewhere: on a computer, with the ap
 
 ## The app and storage
 
-“About” shows the version and lets you copy version and system details for a fault report. “Storage” is in the app only and deals with the space taken on this device. See [Storage on your device](device-storage.md).
+“About” shows the version and lets you copy version and system details for a fault report. “Storage” has two parts. “This device” is in the app only and deals with the space taken on this device: see [Storage on your device](device-storage.md). “Cloud” is there when you are signed in and shows what you use on the server and your limits: see [Usage and limits](usage.md).
 
 Settings for managing a site or an organization are not here. They are under “Administration”. People with administration rights open it from the account menu on a computer, or from “Me” on a phone.
 

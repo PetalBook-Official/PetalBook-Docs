@@ -43,6 +43,8 @@ Use a quick note when you have not decided where something belongs:
 2. Type your note. To add pictures, press “Add images”, or paste them.
 3. Press “Save to inbox”.
 
+To start over, press “Clear”, which removes the text you typed. In the window, it is the eraser icon beside “Add images”. The same button then becomes “Undo”, which brings the text back until you type again or leave.
+
 The note becomes a page in the inbox of the current space. In a shared space, everyone who can read the space can see it.
 
 If you close the window without saving, the text stays on this device and is there the next time you open it. Pictures you picked are not kept.
