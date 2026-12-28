@@ -33,17 +33,13 @@ npm run preview
 
 ## 发布
 
-首页和文档在同一次上传中一起上线，发布到 Cloudflare（Workers 静态资源，不含脚本）。推送代码不会发布任何内容。官网完成发布构建后运行：
+首页和文档在同一次上传中一起上线，发布到 Cloudflare（Workers 静态资源）。两者都由官网的仓库手动发布，推送到本仓库不会发布任何内容。官网的工作流会构建本仓库的 `main`，再运行：
 
 ```sh
-npm run build
-node tools/join.mjs <官网的 dist> publish
-npx wrangler@4.177.0 deploy --config wrangler.jsonc
+node tools/join.mjs <官网的 dist> <要发布的文件夹>
 ```
 
-- `tools/join.mjs` 把 `dist/docs/` 放到首页旁边，合并 `_headers` 和 `_redirects`，并在 `robots.txt` 中写上文档的网站地图。遇到以下情况会停止：文档没有通过检查；给出的文件夹不是发布构建；`elsewhere` 中打开的页面不存在；官网的内容安全策略会同时作用于文档。
-- `wrangler.jsonc` 中写有域名。第一次发布时会自动建立 DNS 记录和证书。在没有终端的环境中，它会直接替换 `petalbook.app` 已有的地址记录，所以先看一下现有记录。需要 `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID`。
-- 不用账号也可以试运行：`npx wrangler@4.177.0 dev --config wrangler.jsonc`。
+它把 `dist/docs/` 放到首页旁边，合并 `_headers` 和 `_redirects`，并在 `robots.txt` 中写上文档的网站地图。遇到以下情况会停止：文档没有通过检查；给出的文件夹不是发布构建；`elsewhere` 中打开的页面不存在；官网的内容安全策略会同时作用于文档。
 
 地址的规则：主机区分大小写，所以 `/docs/en/…`、`/docs/en-us/…`、`/docs/zh/…` 和 `/docs/zh-cn/…` 会跳转到正确的地址（`_redirects`）。不带语言的地址，例如 `/docs/search/`，会转到该页面的读者语言版本；没有 JavaScript 时，显示两种语言的链接。在菜单中选择的语言存入 `localStorage` 的 `language`，写法见官网的说明。
 
