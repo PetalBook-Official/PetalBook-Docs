@@ -11,7 +11,7 @@ A space is a separate collection of notes with its own pages, folders, tags, mem
 | | Personal space | Shared space |
 | --- | --- | --- |
 | How many | One per account, created automatically | You can create them, up to a limit; see [Create a shared space](#create-a-shared-space) |
-| Who sees it | Only you (for administrators, see below) | The members of the space (for administrators, see below) |
+| Who sees it | Only you; if you [share a single page](sharing.md#share-a-single-page), those people see only that page (for administrators, see below) | The members of the space (for administrators, see below) |
 | Can have members | No | Yes |
 | Can be left | No | Yes |
 | When it is deleted | Together with your account | When an administrator deletes it; a space that only you are in is also deleted when you delete your account or leave its organization |
@@ -23,20 +23,25 @@ Site administrators, who run the server, can view any space, including personal 
 ## Switch spaces
 
 - **On a computer**: press the name of the space at the top of the sidebar, then choose a space. With more than 10 spaces, the list has a search box and shows only the spaces you pinned or opened recently; press “All spaces” to see them all.
-- **On a phone**: press “Me” in the bottom bar and choose a space under “Spaces”. Only the current space and a few others are listed; press “All spaces” to see them all.
+- **On a phone**: press “Me” in the bottom bar and choose a space under “Spaces”. Only the current space and a few others are listed; press “All spaces” to see them all. You can also press the name of the space at the top of “Home”.
 
-In the list on a computer, or in “All spaces”, press the pin beside a space to keep it at the top. You can pin up to 20. Pins change only the order that you see.
+In the list on a computer, or in “All spaces”, press the pin beside a space to pin it. You can pin up to 20. With more than 10 spaces, pinned spaces come first in the list; under “Me” on a phone, they are also listed ahead of others. Pins change only the lists that you see.
 
-“Rename this space…” and “Space settings…” are at the bottom of the list of spaces on a computer. On a phone, press “⋯” beside the current space under “Me”.
+“Rename this space…” and “Space settings” are at the bottom of the list of spaces on a computer. On a phone, press “⋯” beside the current space under “Me”, or press the name of the space at the top of “Home”. On a Mac, “Space settings” reads “Space settings…”.
 
 ## Create a shared space
 
-1. Open the list of spaces and choose “New space…”.
+1. Open the list of spaces and choose “New space…”. On a phone, you can also press “New space” under “Me”.
 2. Enter a name.
 3. If “Where it is stored” appears, choose where the space is kept. If you are not sure, keep the default.
 4. Press “Create”.
 
-You become the owner of the space. To add people, open “Space settings…” > “Members” and press “Add…”.
+You become the owner of the space. To add people, open “Space settings” > “Members”:
+
+- A space of an organization: press “Add”. The person becomes a member at once.
+- A space of your own (not in an organization): press “Invite”. **The person becomes a member only after accepting the invitation.**
+
+For the steps, see [Sharing and members](sharing.md#add-members).
 
 **If you belong to an organization**, switch to it before you create the space. A space belongs to the organization you create it in, and only administrators can move it later.
 
@@ -57,19 +62,20 @@ A space always has at least one owner. An organization can add roles of its own.
 
 ## Change the name and icon
 
-Owners of the space can do this:
+Owners of the space can do this, except while the space is read only:
 
 - **Name**: choose “Rename this space…”.
-- **Icon**: open “Space settings…” > “General”, and under “Icon” choose an emoji or a built-in icon, or upload an image.
+- **Icon**: open “Space settings” > “General”, and under “Icon” choose an emoji or a built-in icon, or upload an image.
 
-“Space settings…” also covers sync, publishing, import and export, and more. Members who do not manage the space can only view some of it.
+“Space settings” also covers sync, publishing, import and export, and more. Members who do not manage the space can only view some of it.
 
 ## Leave a space
 
-1. Open “Space settings…” > “Members”.
-2. Open “More actions” in your own row and choose “Leave space”.
+1. Open “Space settings” > “Members”.
+2. Open “More actions” in your own row and choose “Leave space…”.
+3. Press “Leave”.
 
-You can no longer open the space, unless a group you are in still has access. The pages you wrote stay. To come back, you have to be added by an owner of the space.
+You can no longer open the space, unless a group you are in still has access. The pages you wrote stay. To come back, an owner of the space has to add or invite you again.
 
 You cannot leave directly if:
 
@@ -113,9 +119,11 @@ To leave an organization, open “Settings” > “Organizations” and choose �
 **When a usage limit is exceeded**, you can still read, search, export, and delete pages. Text you are editing is kept as a draft. What you can do:
 
 - **Page limit exceeded**: delete pages that are not needed.
-- **Disk limit exceeded**: ask an administrator to delete a space that is no longer needed, or have an owner of the space press “Sync settings” in the message and move the space to storage of their own. Deleting only pages does not reduce disk use, because history is kept.
+- **Disk limit exceeded**: ask an administrator to delete a space that is no longer needed, or have an owner of the space open “What you can do” in the message, press “Sync settings”, and move the space to storage of their own. Deleting only pages does not reduce disk use, because history is kept.
 - **Either limit**: ask an administrator to raise it.
 
 The space can be edited again once usage is back within the limit. The server measures usage from time to time, so after you delete pages this can take a few hours.
 
-The usage of a space counts for its first owner. “Settings” > “Usage” shows only what counts for you; if the first owner is someone else, ask them.
+The usage of a space counts for its first owner; a space of an organization also counts toward the total of the organization. “Settings” > “Usage” shows only what counts for you; if the first owner is someone else, ask them.
+
+Related pages: [Sharing and members](sharing.md), [Your account](accounts.md), [Write your first page](getting-started.md).

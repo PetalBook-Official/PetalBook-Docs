@@ -4,7 +4,7 @@ title: Use PetalBook without an account
 
 [简体中文](../zh-CN/without-account.md)
 
-You can write in the PetalBook app on a phone without signing in. **These pages are only on this device.** PetalBook does not back them up, and they are not available on other devices. **Deleting the app deletes them.** So does clearing the data of the app in the settings of an Android phone.
+You can write in the PetalBook app on a phone or tablet without signing in. **These pages are only on this device.** PetalBook does not back them up, and they are not available on other devices. **Deleting the app deletes them.** So does clearing the data of the app in the settings of an Android device.
 
 ## Start
 
@@ -15,7 +15,7 @@ A first space with an inbox is there for you. Sharing, organizations, publishing
 
 To come back later: if you are signed out, press “Open Pages on This Device” on the sign-in page. If you are signed in, press “Me”, then “Pages on This Device”. On a tablet, open the account menu. If you have never used these pages and are signed in, sign out first.
 
-To sign in from these pages, press “Me”, then “Sign In”. Signing in, signing out, and removing an account do not change them.
+To sign in from these pages, press “Me”, then “Sign In”. On a tablet, press “Sign In” at the bottom of the sidebar. If you have already signed in, your name is shown there instead; press it to return to your account. Signing in, signing out, and removing an account do not change them.
 
 If there is no link for using the app without an account, your app or device does not offer it.
 
@@ -35,9 +35,13 @@ Do not rely on the backup alone. To save your own copy, open “Settings” > �
 
 **A deleted space cannot be restored.** Deleting a space removes all its pages and their to-dos from this device. Export what you want to keep first.
 
+1. Switch to the space that you want to delete.
+2. Under “Me”, press “⋯” beside the current space and choose “Delete Space…”, or press the name of the space at the top of “Home” and choose it there. On a tablet, choose it in the list of spaces at the top of the sidebar.
+3. Enter the name of the space and press “Delete”.
+
 ## To-dos with reminders
 
-To-dos are under “To-dos”. Choose “Remind me…” in the menu of a page, or set a reminder time when you add a to-do. Reminders are notifications of your phone. No email is sent.
+To open the list, press “To-dos” on “Home” on a phone, or in the sidebar on a tablet. Choose “Remind me…” in the menu of a page, or set a reminder time when you add a to-do. Reminders are notifications of your phone. No email is sent.
 
 The first time you set a time, your phone may ask whether PetalBook may send notifications. Allow it. Otherwise no reminder appears.
 
@@ -48,13 +52,13 @@ The first time you set a time, your phone may ask whether PetalBook may send not
 
 ## Copy the pages to an account
 
-After you sign in, the app may ask “Copy the pages on this device to your account?” (or the pages and to-dos). “Keep on This Device Only” is selected. If you keep them there, you are not asked again. You can still copy later:
+After you sign in, the app may ask “Copy the pages on this device to your account?” (or the pages and to-dos). If you choose “Keep on This Device Only”, you are not asked again. You can still copy later:
 
 1. Sign in.
-2. Press “Copy Pages to Your Account” under “Me”, or in “Settings” > “Import & export”. On a tablet, it is also in the account menu.
+2. Press “Copy Pages to Your Account” under “Me”, or open “Settings” > “Import & export” and press the button of the same name under “Pages on this device”. On a tablet, the account menu also has “Copy Pages to Your Account…”. If there are only to-dos to copy, the name is “Copy To-dos to Your Account”.
 3. Under “Choose What to Copy”, tick the spaces and “To-dos”, then press “Copy to Account”.
 
-You need a connection, and a personal space that you can write to. Without one, only to-dos can be copied. Keep the app open until you see “Copying is complete”.
+You need a connection, and a personal space that you can write to. Without one, only to-dos can be copied. Keep the app open until copying has finished.
 
 Copies are placed in your personal space, in a folder “From this device”. **The originals stay on the device.** The two copies do not follow each other: finishing a to-do in one does not finish the other.
 

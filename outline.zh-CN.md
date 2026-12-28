@@ -70,9 +70,9 @@
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
-| `editor` | 编辑页面 | 待写 |
+| `editor` | 编辑页面 | 已写 |
 | `markdown` | Markdown 写法 | 待写 |
-| `attachments` | 图片和附件 | 待写 |
+| `attachments` | 图片和附件 | 已写 |
 | `links` | 页面链接 | 待写 |
 | `types-and-templates` | 页面类型和模板 | 待写 |
 
@@ -80,15 +80,15 @@
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
-| `organize` | 整理页面 | 待写 |
+| `organize` | 整理页面 | 已写 |
 | `views` | 视图 | 待写 |
-| `search` | 搜索页面 | 待写 |
+| `search` | 搜索页面 | 已写 |
 
 ### 协作和公开
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
-| `sharing` | 共享与成员 | 待写 |
+| `sharing` | 共享与成员 | 已写 |
 | `organizations` | 组织 | 待写 |
 | `public-pages` | 公开页面 | 待写 |
 
@@ -96,9 +96,9 @@
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
-| `todos` | 待办和提醒 | 待写 |
+| `todos` | 待办和提醒 | 已写 |
 | `drop-area` | 中转站 | 待写 |
-| `notifications` | 通知 | 待写 |
+| `notifications` | 通知 | 已写 |
 
 ### 数据
 
@@ -114,7 +114,7 @@
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
-| `settings` | 设置 | 待写 |
+| `settings` | 设置 | 已写 |
 | `usage` | 用量和上限 | 待写 |
 | `devices` | 没有网络时使用 PetalBook | 已写 |
 | `without-account` | 不登录账号使用 PetalBook | 已写 |
@@ -154,7 +154,7 @@
 | --- | --- | --- |
 | `permissions` | 角色与权限 | 待写 |
 | `shortcuts` | 键盘快捷键 | 待写 |
-| `troubleshooting` | 疑难解答 | 待写 |
+| `troubleshooting` | 疑难解答 | 已写 |
 | `support` | 获取帮助和发送反馈 | 已写 |
 
 ### 规则与法律
@@ -172,9 +172,8 @@
 
 | 内容 | 原因 | 何时补写 |
 | --- | --- | --- |
-| 按组织共享、通过链接共享 | 正在开发 | 功能合并后，写入 `sharing` |
-| 屏蔽用户、公开前的内容检查、访客直接举报、下线单个公开页面 | 已设计，尚未开发 | 功能合并后，写入 `content-rules`、`sharing` 和 `admin-reports` |
-| 加入空间须由本人接受邀请、限制搜索用户的范围 | 已设计，尚未开发 | 功能合并后，写入 `sharing` |
+| 按组织共享、通过链接共享、自有仓库、公告邮件 | 排在第一版之后 | 第一版之后，写入 `sharing`、`git-sync` 和 `notifications` |
+| 公开前的内容检查、访客直接举报、下线单个公开页面 | 2026-12-22 查看时尚未开发，编写前再核对 | 写入 `content-rules` 和 `admin-reports` |
 | 升级服务器 | 第一个正式版本之前，数据库结构变动后须重新建立数据库 | 发布第一个正式版本时，写入 `self-hosting-maintenance` |
 | 公开页面的流量 | 正在开发 | 功能合并后，写入 `public-pages` 和 `admin-site` |
 | 更新日志 | 还没有正式版本 | 发布第一个正式版本时，新建 `whats-new`，放在「参考和帮助」 |
@@ -200,7 +199,9 @@
 | 13 | `troubleshooting`、`support`、三篇场景教程 | 其他页面写完后，才知道哪些问题需要汇总；教程链接到已写好的页面 |
 | 14 | `desktop-app`、`mobile-apps` | 等待桌面应用和手机应用完成；写完后，在 `index`、`devices` 和 `troubleshooting` 中补上链接 |
 
-步骤 1 至 3 已完成。应用全部完成后，再逐页核对一遍。
+步骤 1 至 3 已完成。2026-12-27 起先写第一版用户最需要的页面：`editor`、`organize`、`search`、`sharing`、`attachments`、`todos`、`notifications`、`settings`、`troubleshooting`，均已完成；其余步骤按原顺序继续。应用全部完成后，再逐页核对一遍。
+
+以下功能正在改变，合并后须修改相应页面：离线编辑打开过的页面、离线打开附件（`devices`、`device-storage`）；存储空间分为此设备和云端，并入「用量」（`device-storage`、`settings`、`devices`）；电脑应用不登录使用（`without-account`）。
 
 ### 规则与法律部分的处理方式
 
