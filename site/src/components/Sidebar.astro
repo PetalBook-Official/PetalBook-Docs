@@ -5,7 +5,7 @@ import { addressOf, site } from '../../tools/addresses.mjs'
 const { lang, sidebar } = Astro.locals.starlightRoute
 const [main] = site.languages
 const own = site.languages.find((l) => l.code === lang) ?? main
-const addresses = new Map(site.elsewhere.pages.map((name) => [addressOf(main, name), addressOf(own, name)]))
+const addresses = new Map(site.elsewhere.map((name) => [addressOf(main, name), addressOf(own, name)]))
 for (const group of sidebar) {
   if (group.type !== 'group') continue
   for (const item of group.entries) if (item.type === 'link') item.href = addresses.get(item.href) ?? item.href

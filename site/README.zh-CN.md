@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-用 [Starlight](https://starlight.astro.build/zh-cn/) 构建 `https://docs.petalbook.app`：中文在 `/`，英文在 `/en/`。页面从 `../zh-CN` 和 `../en-US` 读取，不会改动那里的文件。
+用 [Starlight](https://starlight.astro.build/zh-cn/) 构建 `https://petalbook.app/docs/`：英文在 `/docs/en-US/`，中文在 `/docs/zh-CN/`。打开 `/docs/` 会转到读者的语言，规则与官网的根地址相同。页面从 `../zh-CN` 和 `../en-US` 读取，不会改动那里的文件。
 
 ```sh
 npm ci
@@ -10,7 +10,7 @@ npm run build
 npm run preview
 ```
 
-构建需要 Node.js 22.12 或更新版本，结果放在 `dist/`。遇到以下情况会停止：
+构建需要 Node.js 22.12 或更新版本，结果放在 `dist/docs/`。遇到以下情况会停止：
 
 - 某个页面只有一种语言，或只写好了一种语言，或两种语言的标题层级不同；
 - 某个页面没有列入 `navigation.json`；
@@ -20,27 +20,25 @@ npm run preview
 
 | 内容 | 位置 |
 |---|---|
-| 地址、语言，以及放在官网的页面 | `site.json` |
+| 地址、语言（第一个是默认语言），以及放在官网的页面 | `site.json` |
 | 栏目及其顺序 | `../navigation.json` |
 | 外观 | `src/styles/petalbook.css` |
 | 与 Starlight 不同的部件 | `src/components/` |
 | 地址不存在时显示的页面 | `tools/pages.mjs` |
-| 字体和主机使用的响应头（`dist/_headers`） | `tools/finish.mjs` |
+| `/docs/`、字体和主机使用的响应头（`dist/_headers`） | `tools/finish.mjs` |
 
 ## 放在官网的页面
 
-内容规则、版权投诉、服务条款和隐私政策发布在 `https://petalbook.app` 的 `content-rules/`、`copyright/`、`terms/` 和 `privacy/`，英文在 `en/` 下的同名文件夹。文档中的链接指向那里，正文仍保存在本仓库。有些链接指向某一节，所以官网生成的标题锚点必须与这里相同（`github-slugger`）。
+内容规则、版权投诉、服务条款和隐私政策由官网发布在各语言的文件夹中，例如 `https://petalbook.app/zh-CN/terms/`；四个文件夹是 `content-rules/`、`copyright/`、`terms/` 和 `privacy/`。文档中的链接指向那里，正文仍保存在本仓库。有些链接指向某一节，所以官网生成的标题锚点必须与这里相同（`github-slugger`）。
 
 ## 发布
 
-连接本仓库的 Cloudflare Pages 项目这样设置：
+首页和文档在同一次上传中一起上线：把 `dist/docs/` 并入官网的发布文件夹，官网中没有别的内容使用 `docs` 这个名称。
 
-| 设置 | 值 |
-|---|---|
-| 根目录 | `site` |
-| 构建命令 | `npm run build` |
-| 输出目录 | `dist` |
-| 自定义域名 | `docs.petalbook.app` |
+- 把 `dist/_headers` 与官网的响应头合并。其中的规则只用于 `/docs/*`。主机会叠加所有相符的规则，两份内容安全策略会同时生效，所以官网不能给 `/*` 设置内容安全策略。
+- 在官网的 `robots.txt` 中写上 `https://petalbook.app/docs/sitemap-index.xml`。
+- `/docs/` 下不存在的地址显示 `/docs/404.html`。
+- 在菜单中选择的语言存入 `localStorage` 的 `language`，写法见官网的说明。
 
 ## 字体
 
