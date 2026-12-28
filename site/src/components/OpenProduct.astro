@@ -1,0 +1,5 @@
+---
+import { site } from '../../tools/addresses.mjs'
+const zh = Astro.locals.starlightRoute.lang === 'zh-CN'
+---
+<a class="pb-open-product" href={site.product}>{zh ? '打开 PetalBook' : 'Open PetalBook'}</a>

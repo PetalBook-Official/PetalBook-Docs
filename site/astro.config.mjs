@@ -23,7 +23,7 @@ export default defineConfig({
     favicon: '/icon-18568ecc.svg',
     defaultLocale: main.code,
     locales: Object.fromEntries(site.languages.map((l) => [l.code, { label: l.name, lang: l.code }])),
-    components: Object.fromEntries(['LanguageSelect', 'MobileMenuToggle', 'Search', 'Sidebar', 'SiteTitle', 'ThemeSelect'].map((c) => [c, `./src/components/${c}.astro`])),
+    components: Object.fromEntries(['Header', 'LanguageSelect', 'MobileMenuFooter', 'MobileMenuToggle', 'PageTitle', 'Search', 'Sidebar', 'SiteTitle', 'ThemeSelect'].map((c) => [c, `./src/components/${c}.astro`])),
     customCss: ['./src/styles/petalbook.css'],
     head: [
       { tag: 'style', content: '@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }' },
@@ -35,6 +35,6 @@ export default defineConfig({
     sidebar: navigation.groups
       .map((g) => ({ ...g, pages: g.pages.filter((name) => pages.get(main.code).get(name)?.written) }))
       .filter((g) => g.pages.length)
-      .map((g) => ({ label: g[main.code], translations: Object.fromEntries(others.map((l) => [l.code, g[l.code]])), collapsed: g.id !== 'start', items: g.pages.map(link) })),
+      .map((g) => ({ label: g[main.code], translations: Object.fromEntries(others.map((l) => [l.code, g[l.code]])), items: g.pages.map(link) })),
   })],
 })

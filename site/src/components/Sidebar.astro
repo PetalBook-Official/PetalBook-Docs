@@ -1,14 +1,23 @@
 ---
-// The rules and legal pages are on the official site, where each language has its own address.
-import Default from '@astrojs/starlight/components/Sidebar.astro'
-import { addressOf, site } from '../../tools/addresses.mjs'
-const { lang, sidebar } = Astro.locals.starlightRoute
-const [main] = site.languages
-const own = site.languages.find((l) => l.code === lang) ?? main
-const addresses = new Map(site.elsewhere.map((name) => [addressOf(main, name), addressOf(own, name)]))
-for (const group of sidebar) {
-  if (group.type !== 'group') continue
-  for (const item of group.entries) if (item.type === 'link') item.href = addresses.get(item.href) ?? item.href
-}
+// On a computer only the area of this page, all of it open. On a phone every area, folded, in one menu.
+import { areasOf } from '../areas'
+import Icon from './Icon.astro'
+import MobileMenuFooter from './MobileMenuFooter.astro'
+const areas = areasOf(Astro.locals.starlightRoute)
+// A page that belongs to no area, as the one for missing addresses, shows the first.
+const current = areas.find((a) => a.isCurrent) ?? areas[0]
 ---
-<Default><slot /></Default>
+{areas.map((area) => (
+  <details class:list={['pb-area', { 'pb-here': area === current }]} open={area === current}>
+    <summary>{area.label}<Icon name="down" class="pb-down" /></summary>
+    <div>
+      {area.sections.map((section) => <>
+        {area.sections.length > 1 && <h2>{section.label}</h2>}
+        <ul role="list">
+          {section.links.map((l) => <li><a href={l.href} aria-current={l.isCurrent ? 'page' : undefined}>{l.label}</a></li>)}
+        </ul>
+      </>)}
+    </div>
+  </details>
+))}
+<div class="md:sl-hidden"><MobileMenuFooter /></div>

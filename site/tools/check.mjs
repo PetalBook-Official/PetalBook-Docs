@@ -6,6 +6,7 @@ import { addressOf, isElsewhere, navigation, pagesOf, site } from './docs.mjs'
 const problems = []
 const headings = (text) => [...text.replace(/^```[\s\S]*?^```/gm, '').matchAll(/^(#{2,6}) (.+)$/gm)]
 const all = site.languages.map((language) => ({ language, pages: pagesOf(language) }))
+for (const g of navigation.groups) if (navigation.areas.filter((a) => a.groups.includes(g.id)).length !== 1) problems.push(`navigation.json: the section ${g.id} must be in one area`)
 const listed = navigation.groups.flatMap((g) => g.pages)
 
 for (const { language, pages } of all) {

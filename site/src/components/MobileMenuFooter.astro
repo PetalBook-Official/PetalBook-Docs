@@ -1,0 +1,7 @@
+---
+import { site } from '../../tools/addresses.mjs'
+import LanguageSelect from './LanguageSelect.astro'
+import OpenProduct from './OpenProduct.astro'
+import ThemeSelect from './ThemeSelect.astro'
+---
+<div class="mobile-preferences">{site.product && <OpenProduct />}<div><LanguageSelect /><ThemeSelect /></div></div>

@@ -1,4 +1,12 @@
 {
+  "areas": [
+    { "zh-CN": "开始使用", "en-US": "Get started", "groups": ["start", "guides"] },
+    { "zh-CN": "写作和整理", "en-US": "Write and organize", "groups": ["write", "organize", "tools"] },
+    { "zh-CN": "协作和公开", "en-US": "Share and publish", "groups": ["share"] },
+    { "zh-CN": "设置和数据", "en-US": "Settings and data", "groups": ["settings", "data"] },
+    { "zh-CN": "管理和部署", "en-US": "Administration", "groups": ["admin", "hosting"] },
+    { "zh-CN": "帮助", "en-US": "Help", "groups": ["help", "rules"] }
+  ],
   "groups": [
     { "id": "start", "zh-CN": "开始使用", "en-US": "Get started",
       "pages": ["index", "getting-started", "concepts", "accounts", "spaces"] },
