@@ -62,7 +62,7 @@
 | --- | --- | --- |
 | `index` | PetalBook 文档 | 已写 |
 | `getting-started` | 写第一页 | 已写 |
-| `concepts` | 基本概念 | 待写 |
+| `concepts` | 基本概念 | 已写 |
 | `accounts` | 账号 | 已写 |
 | `spaces` | 空间 | 已写 |
 
@@ -71,17 +71,17 @@
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
 | `editor` | 编辑页面 | 已写 |
-| `markdown` | Markdown 写法 | 待写 |
+| `markdown` | Markdown 写法 | 已写 |
 | `attachments` | 图片和附件 | 已写 |
-| `links` | 页面链接 | 待写 |
-| `types-and-templates` | 页面类型和模板 | 待写 |
+| `links` | 页面链接 | 已写 |
+| `types-and-templates` | 页面类型和模板 | 已写 |
 
 ### 整理和查找
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
 | `organize` | 整理页面 | 已写 |
-| `views` | 视图 | 待写 |
+| `views` | 视图 | 已写 |
 | `search` | 搜索页面 | 已写 |
 
 ### 协作和公开
@@ -89,24 +89,24 @@
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
 | `sharing` | 共享与成员 | 已写 |
-| `organizations` | 组织 | 待写 |
-| `public-pages` | 公开页面 | 待写 |
+| `organizations` | 组织 | 已写 |
+| `public-pages` | 公开页面 | 已写，草稿：公开链接分享排在第一版之后 |
 
 ### 日常工具
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
 | `todos` | 待办和提醒 | 已写 |
-| `drop-area` | 中转站 | 待写 |
+| `drop-area` | 中转站 | 已写 |
 | `notifications` | 通知 | 已写 |
 
 ### 数据
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
-| `history` | 历史版本和找回内容 | 待写 |
-| `import` | 导入 Markdown | 待写 |
-| `export` | 导出和打印 | 待写 |
+| `history` | 历史版本和找回内容 | 已写 |
+| `import` | 导入 Markdown | 已写 |
+| `export` | 导出和打印 | 已写 |
 | `git-sync` | 与 Git 仓库同步 | 待写 |
 | `api-and-mcp` | API 令牌和 MCP | 待写 |
 
@@ -115,9 +115,9 @@
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
 | `settings` | 设置 | 已写 |
-| `usage` | 用量和上限 | 待写 |
+| `usage` | 用量和上限 | 已写 |
 | `devices` | 没有网络时使用 PetalBook | 已写 |
-| `without-account` | 不登录账号使用 PetalBook | 已写 |
+| `without-account` | 不登录账号使用 PetalBook | 已写，草稿：手机应用的正式版打开此功能后发布 |
 | `device-storage` | 设备上的存储空间 | 已写 |
 
 ### 场景教程
@@ -152,8 +152,8 @@
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
-| `permissions` | 角色与权限 | 待写 |
-| `shortcuts` | 键盘快捷键 | 待写 |
+| `permissions` | 角色与权限 | 已写 |
+| `shortcuts` | 键盘快捷键 | 已写 |
 | `troubleshooting` | 疑难解答 | 已写 |
 | `support` | 获取帮助和发送反馈 | 已写 |
 

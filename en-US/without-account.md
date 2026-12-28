@@ -1,10 +1,13 @@
 ---
 title: Use PetalBook without an account
+draft: true
 ---
 
 [简体中文](../zh-CN/without-account.md)
 
-You can write in the PetalBook app on a phone or tablet without signing in. **These pages are only on this device.** PetalBook does not back them up, and they are not available on other devices. **Deleting the app deletes them.** So does clearing the data of the app in the settings of an Android device.
+You can write in the PetalBook app on a phone or tablet without signing in.
+
+**These pages are only on this device.** PetalBook does not back them up, and they are not available on other devices. **Deleting the app deletes them.** So does clearing the data of the app in the settings of an Android device.
 
 ## Start
 
@@ -13,7 +16,7 @@ You can write in the PetalBook app on a phone or tablet without signing in. **Th
 
 A first space with an inbox is there for you. Sharing, organizations, publishing, and Activity need an account.
 
-To come back later: if you are signed out, press “Open Pages on This Device” on the sign-in page. If you are signed in, press “Me”, then “Pages on This Device”. On a tablet, open the account menu. If you have never used these pages and are signed in, sign out first.
+To come back later: if you are signed out, press “Open Pages on This Device” on the sign-in page. This also works without a connection. If you are signed in, press “Me”, then “Pages on This Device”. On a tablet, open the account menu. If you have never used these pages and are signed in, sign out first.
 
 To sign in from these pages, press “Me”, then “Sign In”. On a tablet, press “Sign In” at the bottom of the sidebar. If you have already signed in, your name is shown there instead; press it to return to your account. Signing in, signing out, and removing an account do not change them.
 
@@ -60,7 +63,7 @@ After you sign in, the app may ask “Copy the pages on this device to your acco
 
 You need a connection, and a personal space that you can write to. Without one, only to-dos can be copied. Keep the app open until copying has finished.
 
-Copies are placed in your personal space, in a folder “From this device”. **The originals stay on the device.** The two copies do not follow each other: finishing a to-do in one does not finish the other.
+Copies are placed in your personal space, in a folder “From this device”. **The originals stay on the device.** The two copies do not follow each other: finishing a to-do in one does not finish the other. A space that was copied before can be copied again (“Copy Again”); the full copy goes to a new folder.
 
 Not copied:
 

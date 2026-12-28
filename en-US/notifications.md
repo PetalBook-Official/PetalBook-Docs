@@ -4,7 +4,9 @@ title: Activity
 
 [简体中文](../zh-CN/notifications.md)
 
-Activity shows updates about things that concern you, such as a reminder that is due, someone adding you to a space, or a sync that breaks. Activity needs an account.
+Activity shows updates about things that concern you, such as a reminder that is due, someone adding you to a space, or a sync that breaks.
+
+Activity needs an account.
 
 ## Open Activity
 

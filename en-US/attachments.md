@@ -4,7 +4,9 @@ title: Images and attachments
 
 [简体中文](../zh-CN/attachments.md)
 
-You can put pictures and other files in a page. Adding, changing, and removing them requires permission to edit the page. Setting a cover requires permission to edit the space. If you can only read, you can still open and download them. For use without a connection, see [Use PetalBook without a connection](devices.md).
+You can put pictures and other files in a page.
+
+Adding, changing, and removing them requires permission to edit the page. Setting a cover requires permission to edit the space. If you can only read, you can still open and download them. For use without a connection, see [Use PetalBook without a connection](devices.md).
 
 ## Add images and attachments
 
@@ -27,6 +29,8 @@ During an upload, “Uploading …” is shown where the file will go. **Do not 
 - **When you can only read**: press the link.
 
 In a browser, pictures, PDF files, plain text, and common audio and video files open in a new tab. Other files are downloaded under the name they had when uploaded. In the computer and phone apps, a file may be saved to your device directly.
+
+Without a connection, the app can still open attachments that are already on this device. For any other you see “This file is not on this device. A connection is required to open it.” For what is kept, see [What is kept on your device](devices.md#what-is-kept-on-your-device).
 
 A picture shown in the page has no download button. In a browser on a computer, you can right-click the picture and save it.
 
