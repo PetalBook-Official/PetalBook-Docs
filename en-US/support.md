@@ -37,7 +37,7 @@ If you do not have an account yet, ask the person who should invite you.
 4. If it helps, tick “Include diagnostics” or “Attach a screenshot”. A screenshot must be PNG or JPEG, up to 2 MB. Check it for private content. The address of the current page is sent with the feedback.
 5. Press “Send”.
 
-Feedback stays on your server and is read by the administrators who receive it. A reply reaches you as a notification. Each person can send up to 10 in 24 hours.
+Feedback stays on your server and is read by the administrators who receive it. A reply appears in [Activity](notifications.md). Each person can send up to 10 in 24 hours.
 
 ## What to write in a report
 

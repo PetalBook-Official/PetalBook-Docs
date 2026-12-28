@@ -1,24 +1,24 @@
 ---
-title: Notifications
+title: Activity
 ---
 
 [简体中文](../zh-CN/notifications.md)
 
-Notifications tell you about things that concern you, such as a reminder that is due, someone adding you to a space, or a sync that breaks. Notifications need an account.
+Activity shows updates about things that concern you, such as a reminder that is due, someone adding you to a space, or a sync that breaks. Activity needs an account.
 
-## Read notifications
+## Open Activity
 
-- **Computer**: press the bell “Notifications” at the top right of a page. A red dot shows that something is unread. The panel lists the latest 5. Press “See all notifications →” for the full list.
-- **Phone**: press “Notifications” in the bottom bar. The icon shows how many are unread. The bar is hidden while a page is open, so go back first.
+- **Computer**: press the bell “Activity” at the top right of a page. A red dot shows that something is unread. The panel lists the latest 5. Press “See all activity →” for the full list.
+- **Phone**: press “Activity” in the bottom bar. The icon shows how many are unread. The bar is hidden while a page is open, so go back first.
 
-Pressing a notification marks it as read and, where there is something to open, opens it. “Mark all as read” handles them all at once, or only one type while you are filtering by that type. On a phone, it is the double check mark to the right of the filters. In the full list you can filter by “Unread” or by type, and press “Show earlier” for more. You cannot delete a single notification.
+Pressing an update marks it as read and, where there is something to open, opens it. “Mark all as read” handles them all at once, or only one type while you are filtering by that type. On a phone, it is the double check mark to the right of the filters. In the full list you can filter by “Unread” or by type, and press “Show earlier” for more. You cannot delete a single update.
 
-Some notifications ask for an answer, which you can give on the notification:
+Some updates ask for an answer, which you can give on the update itself:
 
 - an invitation to a space: “Accept” or “Decline”
 - a request from an administrator to view the app as you: “Agree” or “Decline”
 
-## What you are notified about
+## What appears in Activity
 
 You usually see only the few types that match your role and the features you use.
 
@@ -50,13 +50,13 @@ You usually see only the few types that match your role and the features you use
 
 ## Turn on browser notifications
 
-Once they are on, a notice appears for a new notification while a PetalBook tab is open and you are not looking at it. It may take about a minute. Nothing appears after you close every tab.
+Once they are on, your browser shows a notice for a new update while a PetalBook tab is open and you are not looking at it. It may take about a minute. Nothing appears after you close every tab.
 
 1. [Open “Settings”](settings.md#open-settings) > “Preferences” and find “Browser notifications”.
 2. Turn on the switch and press “Continue”.
 3. Choose to allow notifications when the browser asks.
 
-Each browser needs its own permission. By default, a notice shows only how many notifications are new. To show what they say, turn on “Show what the notification is about”. **People near you may then see names of spaces and people.**
+Each browser needs its own permission. By default, a notice shows only how many updates are new. To show what they say, turn on “Show what the update is about”. **People near you may then see names of spaces and people.**
 
 The phone and computer apps do not have this setting. When you are signed in, they do not show system notifications.
 
@@ -69,8 +69,8 @@ The phone and computer apps do not have this setting. When you are signed in, th
 - Check that your operating system lets the browser show notifications, and whether do not disturb is on.
 - Phone browsers usually show nothing, even with the switch on. If you need reminders, use [email reminders](todos.md#how-a-reminder-reaches-you).
 
-## How long notifications are kept
+## How long updates are kept
 
-Read notifications are kept for 30 days, and no notification is kept longer than 180 days. Each person has at most 500; beyond that, the oldest are deleted first.
+Read updates are kept for 30 days, and no update is kept longer than 180 days. Each person has at most 500; beyond that, the oldest are deleted first.
 
 Related pages: [To-dos and reminders](todos.md), [Spaces](spaces.md), [Settings](settings.md).

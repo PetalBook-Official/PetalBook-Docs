@@ -11,7 +11,7 @@ You can write in the PetalBook app on a phone or tablet without signing in. **Th
 1. Open the app. On the first sign-in page, press “Use on this device without an account”.
 2. Read “Pages stay on this device”, then press “Continue”.
 
-A first space with an inbox is there for you. Sharing, organizations, publishing, and notifications from the server need an account.
+A first space with an inbox is there for you. Sharing, organizations, publishing, and Activity need an account.
 
 To come back later: if you are signed out, press “Open Pages on This Device” on the sign-in page. If you are signed in, press “Me”, then “Pages on This Device”. On a tablet, open the account menu. If you have never used these pages and are signed in, sign out first.
 

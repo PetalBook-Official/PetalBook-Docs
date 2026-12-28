@@ -42,7 +42,7 @@ You can do this without signing in: see [Contact an administrator](support.md#co
 
 - [Sharing and members](sharing.md): invite people, or share one page
 - [To-dos and reminders](todos.md): note what to do and be reminded on time
-- [Notifications](notifications.md): read them, and turn on browser notifications
+- [Activity](notifications.md): see what concerns you, and turn on browser notifications
 
 **Settings and devices**
 

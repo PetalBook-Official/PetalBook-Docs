@@ -21,7 +21,7 @@ A to-do without a time is listed under “No time”. You cannot give it a time 
 ## Set a reminder on a page
 
 1. Open the page.
-2. On a computer, press the bell button “Remind me” at the top right of the page. In a narrow window, choose “Remind me…” in the “More actions” menu. The top of the page also has a bell for notifications, so check the name of the button. On a phone, choose “Remind me…” in the “More actions” menu at the top right.
+2. On a computer, press the bell button “Remind me” at the top right of the page. In a narrow window, choose “Remind me…” in the “More actions” menu. The top of the page also has a bell for “Activity”, so check the name of the button. On a phone, choose “Remind me…” in the “More actions” menu at the top right.
 3. Choose a time.
 
 The reminder time appears below the page properties, with “Change” and “Remove”. You can have one to-do for each page: choosing a time again replaces the earlier one, and reopens a to-do that is done.
@@ -53,7 +53,7 @@ Each person can have up to 1,000 open to-dos. Only the latest 200 completed ones
 
 | Way | When |
 | --- | --- |
-| [Notification](notifications.md) in the app | Always |
+| An update in [Activity](notifications.md) | Always |
 | Browser notification | You [turned it on](notifications.md#turn-on-browser-notifications), and a PetalBook tab is open |
 | Email | “Also send me an email” is selected, the primary email address of your account is verified, the server can send email, and no administrator turned it off |
 
@@ -68,4 +68,4 @@ When you are signed in, the phone and computer apps do not show system notificat
 - You get at most 20 reminder emails an hour. Further reminders appear only in the app. Reminders that are due together usually share one email.
 - No reminder email is sent while your account is waiting to be deleted.
 
-Related pages: [Notifications](notifications.md), [Use PetalBook without a connection](devices.md), [Accounts](accounts.md).
+Related pages: [Activity](notifications.md), [Use PetalBook without a connection](devices.md), [Accounts](accounts.md).
