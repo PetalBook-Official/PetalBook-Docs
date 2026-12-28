@@ -50,9 +50,11 @@ npx wrangler@4.177.0 deploy --config wrangler.jsonc
 ```
 
 - `tools/join.mjs` puts `dist/docs/` beside the home page, joins `_headers` and `_redirects`, and names the sitemap of the
-  documentation in `robots.txt`. It stops if the official site has a folder `docs`, or a content security policy for
-  `/*`, which would apply to the documentation as well.
-- `wrangler.jsonc` holds the domain. The first deployment creates its DNS record and certificate. It needs
+  documentation in `robots.txt`. It stops if the documentation fails its check, the folder is not
+  a release build, a page switched on under `elsewhere` is missing, or a content security policy of the official site
+  would apply to the documentation as well.
+- `wrangler.jsonc` holds the domain. The first deployment creates its DNS record and certificate. Without a terminal it
+  replaces an existing address record of `petalbook.app` without asking, so look at the records first. It needs
   `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
 - To try it without an account: `npx wrangler@4.177.0 dev --config wrangler.jsonc`.
 

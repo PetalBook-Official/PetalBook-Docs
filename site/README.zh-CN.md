@@ -41,8 +41,8 @@ node tools/join.mjs <官网的 dist> publish
 npx wrangler@4.177.0 deploy --config wrangler.jsonc
 ```
 
-- `tools/join.mjs` 把 `dist/docs/` 放到首页旁边，合并 `_headers` 和 `_redirects`，并在 `robots.txt` 中写上文档的网站地图。如果官网有 `docs` 文件夹，或给 `/*` 设置了内容安全策略（会同时作用于文档），它会停止。
-- `wrangler.jsonc` 中写有域名。第一次发布时会自动建立 DNS 记录和证书。需要 `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID`。
+- `tools/join.mjs` 把 `dist/docs/` 放到首页旁边，合并 `_headers` 和 `_redirects`，并在 `robots.txt` 中写上文档的网站地图。遇到以下情况会停止：文档没有通过检查；给出的文件夹不是发布构建；`elsewhere` 中打开的页面不存在；官网的内容安全策略会同时作用于文档。
+- `wrangler.jsonc` 中写有域名。第一次发布时会自动建立 DNS 记录和证书。在没有终端的环境中，它会直接替换 `petalbook.app` 已有的地址记录，所以先看一下现有记录。需要 `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID`。
 - 不用账号也可以试运行：`npx wrangler@4.177.0 dev --config wrangler.jsonc`。
 
 地址的规则：主机区分大小写，所以 `/docs/en/…`、`/docs/en-us/…`、`/docs/zh/…` 和 `/docs/zh-cn/…` 会跳转到正确的地址（`_redirects`）。不带语言的地址，例如 `/docs/search/`，会转到该页面的读者语言版本；没有 JavaScript 时，显示两种语言的链接。在菜单中选择的语言存入 `localStorage` 的 `language`，写法见官网的说明。
