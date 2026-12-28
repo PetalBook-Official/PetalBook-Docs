@@ -43,7 +43,7 @@ Each item has these buttons:
 
 Under “Delete items after”, choose “1 day”, “7 days”, “30 days”, or “Never”. The default is 7 days. The setting also applies to items already there.
 
-**Expired items are deleted permanently.** A shorter time deletes the items past it at once. Pin what you want to keep first: the app usually asks, but with many items it may not ask, or may give too low a number.
+**Expired items are deleted permanently.** A shorter time deletes the items past it at once. If this would delete items, the app asks first. With many items, the number it gives may be lower than the number deleted. Pin what you want to keep first.
 
 ## You cannot add an item
 

@@ -20,7 +20,7 @@ Use different spaces for different things, such as your own notes and your team�
 
 A personal space is first named “My notes”, and you can rename it.
 
-Site administrators, who run the server, can view any space, including personal spaces. Organization administrators can view the shared spaces of their organization, but not personal spaces. They must give a reason before viewing. They can also export these spaces, including members’ drafts that have not been saved to a page, without giving a reason. Viewing and exporting are recorded, but you are not notified by default. See the [Privacy policy](privacy.md) for details.
+Site administrators, who run the server, can view any space, including personal spaces. Organization administrators can view the shared spaces of their organization, but not personal spaces. They must give a reason before viewing. They can also export these spaces without giving a reason. An export leaves out the text of other people’s drafts that are not saved as a version, but it can include attachments used in those drafts. Viewing and exporting are recorded, but you are not notified by default. See the [Privacy policy](privacy.md) for details.
 
 ## Switch spaces
 
@@ -126,6 +126,6 @@ To leave an organization, open “Settings” > “Organizations” and choose �
 
 The space can be edited again once usage is back within the limit. The server measures usage from time to time, so after you delete pages this can take a few hours.
 
-The usage of a space counts for its first owner; a space of an organization also counts toward the total of the organization. “Settings” > “Usage” shows only what counts for you; if the first owner is someone else, ask them.
+The usage of a space counts for its first owner; a space of an organization also counts toward the total of the organization. “Cloud” in “Settings” > “Storage” shows only what counts for you; if the first owner is someone else, ask them.
 
 Related pages: [Sharing and members](sharing.md), [Your account](accounts.md), [Write your first page](getting-started.md).

@@ -72,9 +72,9 @@ Where the law asks for a legal basis, ours are:
 ## Who can see it
 
 - **Members of the same space**: your name, username, and role, and what you write and change there.
-- **People in the same organization**: they can find you by name or username. Organization administrators also see your email address, language, and account status, and can view the shared spaces of the organization after giving a reason. They can also export these spaces, including members’ drafts that have not been saved to a page, without giving a reason.
+- **People in the same organization**: they can find you by name or username. Organization administrators also see your email address, language, and account status, and can view the shared spaces of the organization after giving a reason. They can also export these spaces without giving a reason. An export leaves out the text of other people’s drafts that are not saved as a version, but it can include attachments used in those drafts.
 - **If you are not in an organization**: other signed-in people who are not in one can find your name and username by searching.
-- **Site administrators**: they can view account information and security records and, after giving a reason, open any space read-only, including personal ones. They can also export spaces, including drafts that have not been saved to a page, without giving a reason. Opening and exporting spaces is recorded, but you are not notified by default.
+- **Site administrators**: they can view account information and security records and, after giving a reason, open any space read-only, including personal ones. They can also export spaces without giving a reason; drafts are treated as described in the previous item. Opening and exporting spaces is recorded, but you are not notified by default.
 - **Anyone with a copy of a space’s Git repository**: every change carries the name and email address of the person who made it. If a space is connected to an external Git repository, those with access to it can see them too.
 - **Everyone**: the pages you make public. The author is not shown by default.
 

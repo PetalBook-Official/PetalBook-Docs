@@ -83,7 +83,7 @@ After that:
 - The person can still open pages that were shared with them by name. To end that, see [Share a single page](#share-a-single-page).
 - What they saved to pages stays in the space.
 - Drafts of theirs that were not yet saved as a version are not written to the page and are not deleted. They are saved to the page only if the person can edit the space again.
-- These drafts can be included when an administrator exports the space.
+- When an administrator exports the space, the text of these drafts is left out, but attachments used in them can be included.
 
 To leave a space yourself, see [Leave a space](spaces.md#leave-a-space).
 
