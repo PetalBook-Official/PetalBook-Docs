@@ -1,0 +1,9 @@
+---
+// In the page itself, not as files: a file is drawn a moment later on every page.
+import light from '../../public/brand/logo-light.svg?raw'
+import dark from '../../public/brand/logo-dark.svg?raw'
+const zh = Astro.locals.starlightRoute.lang?.startsWith('zh')
+---
+<a href={Astro.locals.starlightRoute.siteTitleHref} class="pb-brand">
+  <span class="pb-is-light" set:html={light} /><span class="pb-is-dark" set:html={dark} /><span class="pb-part">{zh ? '文档' : 'Docs'}</span>
+</a>

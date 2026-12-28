@@ -1,0 +1,270 @@
+/* The look of petalbook.app: the same names and values as its style.css. Motion is the app's own (Core docs/design/motion.md). */
+@font-face { font-family: "Noto Sans SC Marks"; src: url("/fonts/noto-sans-sc-400.woff2") format("woff2"); font-display: swap; unicode-range: U+2014, U+2026; }
+@font-face { font-family: "Noto Sans SC Docs"; src: url("/fonts/noto-sans-sc-400.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+2E80-9FFF, U+F900-FAFF, U+FF00-FFEF; }
+@font-face { font-family: "Noto Sans SC Docs"; src: url("/fonts/noto-sans-sc-500.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+2E80-9FFF, U+F900-FAFF, U+FF00-FFEF; }
+@font-face { font-family: "Noto Sans SC Docs"; src: url("/fonts/noto-sans-sc-600.woff2") format("woff2"); font-weight: 600 700; font-display: swap; unicode-range: U+2E80-9FFF, U+F900-FAFF, U+FF00-FFEF; }
+@font-face { font-family: "Geist Variable"; src: url("/fonts/geist-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Geist Variable"; src: url("/fonts/geist-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Geist Mono Variable"; src: url("/fonts/geist-mono-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Geist Mono Variable"; src: url("/fonts/geist-mono-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+:root {
+  --paper: #14171e; --sheet: #1b1f28; --envelope: #1b1f28; --ink: #e8ebf1; --ink-soft: #a3acbc; --line: #343b49; --mark: #2b3240;
+  --brand: oklch(0.74 0.13 5); --shadow: 0 28px 56px -28px rgb(0 0 0 / 0.7);
+}
+:root[data-theme="light"] {
+  --paper: #fff; --sheet: #fff; --envelope: #f2f4f7; --ink: #1a2233; --ink-soft: #566074; --line: #d9dee6; --mark: #e9edf3;
+  --brand: oklch(0.52 0.19 5); --shadow: 0 1px 2px rgb(26 34 51 / 0.05), 0 28px 56px -28px rgb(26 34 51 / 0.22);
+}
+:root, :root[data-theme="light"] {
+  --press: 100ms; --fast: 150ms; --base: 200ms; --slow: 250ms;
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1); --ease-leave: cubic-bezier(0.4, 0, 1, 1); --ease-move: cubic-bezier(0.32, 0.72, 0, 1);
+  --round: 0.625rem; --round-item: 0.5rem; --round-small: 0.375rem; --round-dialog: 0.875rem;
+  --touch: color-mix(in srgb, var(--ink) 7%, transparent);
+  --quiet: color-mix(in srgb, var(--brand) 11%, var(--paper));
+  --marks: "Geist Variable"; --sl-font: var(--marks), "Geist Variable", "Noto Sans SC Docs", ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --sl-font-mono: "Geist Mono Variable", "Noto Sans SC Docs", ui-monospace, SFMono-Regular, Menlo, Consolas, "PingFang SC", monospace;
+  --sl-color-white: var(--ink); --sl-color-gray-1: var(--ink); --sl-color-gray-2: var(--ink); --sl-color-gray-3: var(--ink-soft); --sl-color-gray-4: var(--ink-soft);
+  --sl-color-gray-5: var(--line); --sl-color-gray-6: var(--mark); --sl-color-gray-7: var(--envelope); --sl-color-black: var(--paper);
+  --sl-color-accent: var(--brand); --sl-color-accent-high: var(--brand); --sl-color-accent-low: var(--quiet); --sl-color-text-accent: var(--brand);
+  --sl-color-bg: var(--paper); --sl-color-bg-nav: var(--paper); --sl-color-bg-sidebar: var(--paper); --sl-color-bg-inline-code: var(--mark);
+  --sl-color-hairline: var(--line); --sl-color-hairline-light: var(--line); --sl-color-hairline-shade: var(--line);
+  --sl-shadow-md: var(--shadow); --sl-shadow-lg: var(--shadow);
+  --sl-nav-height: 3.5rem; --control: 2.25rem; --sl-nav-pad-x: 1.25rem; --sl-content-pad-x: 1.25rem; --sl-sidebar-width: 17rem; --sl-content-width: 44rem; --sl-menu-button-size: 2.75rem;
+}
+@media (min-width: 50rem) { :root, :root[data-theme="light"] { --sl-nav-pad-x: 1.5rem; } }
+
+@media (pointer: coarse), (max-width: 49.99rem) { :root, :root[data-theme="light"] { --control: 2.75rem; } }
+
+:root:lang(zh) { --marks: "Noto Sans SC Marks"; }
+
+body { font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 3px solid color-mix(in oklch, var(--brand) 50%, transparent); outline-offset: 2px; }
+.pb-icon { flex: none; width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Top bar */
+header.header { background: color-mix(in srgb, var(--paper) 94%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); padding-block: 0; }
+.pb-brand { display: inline-flex; align-items: center; gap: 0.625rem; min-height: var(--control); color: var(--ink); font-size: 1rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.pb-brand > span:not(.pb-part) { display: flex; }
+.pb-brand svg { flex: none; width: auto; height: 1.625rem; }
+.pb-part { position: relative; top: 1px; font-size: 1rem; line-height: 1.625rem; color: var(--ink-soft); font-weight: 400; }
+.right-group { gap: 0.25rem !important; }
+.right-group .social-icons { display: none; }
+
+.pb-drop { position: relative; }
+.pb-drop summary, .pb-menu { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-width: var(--control); min-height: var(--control); padding-inline: 0.625rem; border-radius: var(--round); color: var(--ink); font-size: 0.9375rem; white-space: nowrap; cursor: pointer; user-select: none; -webkit-user-select: none; list-style: none; transition: background-color var(--fast) ease-out; }
+.pb-drop summary::-webkit-details-marker { display: none; }
+.pb-drop[open] summary { background: var(--touch); }
+.pb-down { width: 1rem; height: 1rem; color: var(--ink-soft); transition: transform var(--fast) ease-out; }
+[open] > summary .pb-down { transform: rotate(180deg); }
+.pb-panel { position: absolute; inset-block-start: calc(100% + 0.5rem); inset-inline-end: 0; z-index: 20; min-width: 11rem; margin: 0; padding: 0.375rem; list-style: none; background: var(--sheet); border: 1px solid var(--line); border-radius: var(--round); box-shadow: var(--shadow); }
+.pb-panel :is(a, button) { display: flex; align-items: center; gap: 0.625rem; width: 100%; min-height: 2.5rem; padding: 0.25rem 0.75rem; border: 0; border-radius: var(--round-item); background: none; color: var(--ink); font: inherit; font-size: 0.9375rem; text-align: start; text-decoration: none; cursor: pointer; transition: background-color var(--fast) ease-out; }
+.pb-check { margin-inline-start: auto; color: var(--brand); visibility: hidden; }
+.pb-panel :is([aria-current="true"], [aria-pressed="true"]) { font-weight: 600; }
+.pb-panel :is([aria-current="true"], [aria-pressed="true"]) .pb-check { visibility: visible; }
+:root[data-theme="light"] .pb-is-dark, :root:not([data-theme="light"]) .pb-is-light { display: none; }
+
+.pb-menu { position: fixed; top: calc((var(--sl-nav-height) - var(--control)) / 2); inset-inline-end: calc(var(--sl-nav-pad-x) - 0.75rem); z-index: var(--sl-z-index-navbar); border: 0; background: none; }
+.pb-menu:not(:has(~ :popover-open)) .pb-close, .pb-menu:has(~ :popover-open) .pb-open { display: none; }
+@media (min-width: 50rem) { .pb-menu { display: none; } }
+
+@media (max-width: 49.99rem) {
+  :root[data-has-sidebar] header.header { padding-inline-end: calc(var(--sl-nav-pad-x) + 2rem); }
+  .sidebar-pane { height: auto; }
+  .sidebar-content { min-height: 100%; height: auto; padding-bottom: env(safe-area-inset-bottom); }
+  .sidebar-content > .md\:sl-hidden { position: sticky; bottom: 0; margin-top: auto; background: var(--paper); }
+}
+
+/* Search */
+button[data-open-modal] { height: var(--control); border-radius: var(--round); font-size: 0.9375rem; color: var(--ink-soft); transition: background-color var(--fast) ease-out, border-color var(--fast) ease-out; }
+button[data-open-modal]:hover { border-color: var(--line) !important; }
+button[data-open-modal] kbd { border-radius: var(--round-small); }
+@media (max-width: 49.99rem) { button[data-open-modal] { width: var(--control); justify-content: center; font-size: 1.25rem; color: var(--ink); } }
+/* The window of the search, as in the app: the field is its first row, without a box; small text; the page behind stays visible */
+site-search dialog { background: var(--sheet); border-color: var(--line); will-change: transform; }
+site-search dialog::backdrop { background: rgb(0 0 0 / 0.1); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+:root:not([data-theme="light"]) site-search dialog::backdrop { background: rgb(0 0 0 / 0.4); }
+site-search .dialog-frame { padding: 0; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+@media (min-width: 50rem) { site-search dialog { width: calc(100% - 3rem); max-width: 34rem; min-height: 0; max-height: min(36rem, 80dvh); margin: 10vh auto auto; border-radius: var(--round-dialog); } }
+#starlight__search { --pagefind-ui-background: var(--sheet); --sl-search-result-spacing: 0.5rem; --sl-search-result-pad-inline-start: 2.375rem; --sl-search-result-pad-inline-end: 0.75rem; --sl-search-result-pad-block: 0.4375rem; --sl-search-result-nested-pad-block: 0.375rem; --sl-search-page-icon-size: 1.125rem; --sl-search-page-icon-inline-start: 0.75rem; }
+#starlight__search .pagefind-ui__form::before { top: 1rem; left: 1.25rem; width: 1rem; height: 1rem; z-index: 3; background-color: var(--ink-soft); position: fixed; }
+#starlight__search .pagefind-ui__form { position: static; }
+#starlight__search .pagefind-ui__search-input { position: sticky; top: 0; z-index: 2; width: 100%; height: 3rem; padding: 0 3rem 0 2.75rem; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: var(--sheet); font-size: 1rem; outline: 0; }
+#starlight__search .pagefind-ui__search-clear { position: fixed; top: 0.375rem; right: 0.5rem; z-index: 3; width: 2.25rem; height: 2.25rem; border-radius: var(--round-item); }
+#starlight__search .pagefind-ui__search-clear::before { background: var(--ink-soft); }
+#starlight__search .pagefind-ui__drawer { margin: 0; padding: 0.375rem; gap: 0; }
+#starlight__search .pagefind-ui__results-area { margin: 0; }
+#starlight__search .pagefind-ui__message { height: auto; padding: 0.5rem 0.75rem; font-size: 0.8125rem; font-weight: 400; line-height: 1.5; color: var(--ink-soft); }
+/* While it runs: the ring of the app, in the column of the icons. A quick answer never shows it. */
+#starlight__search .pb-busy { display: flex; align-items: center; gap: 0.625rem; padding-block: 0.75rem; }
+#starlight__search .pb-busy::before { content: ""; flex: none; width: 1rem; height: 1rem; background: var(--brand); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round'%3E%3Cpath d='M21 12a9 9 0 1 1-6.219-8.56'/%3E%3C/svg%3E") center / contain no-repeat; }
+#starlight__search .pagefind-ui__result-inner { gap: 0; margin: 0; }
+/* A result whose text is still on its way: bars in its place */
+#starlight__search .pagefind-ui__loading { width: fit-content; max-width: 100%; height: 0.875rem; margin: 0.375rem 0.75rem 0.375rem 2.375rem !important; padding: 0 !important; overflow: hidden; border-radius: var(--round-small) !important; background: var(--mark) !important; color: transparent !important; opacity: 1; }
+#starlight__search .pagefind-ui__loading::before { content: none !important; }
+#starlight__search .pagefind-ui__result-title, #starlight__search .pagefind-ui__result-nested { border-radius: var(--round-item) !important; outline: 0 !important; background: none !important; font-size: 0.875rem; line-height: 1.5; transition: background-color var(--press) ease-out; }
+#starlight__search :is(.pagefind-ui__result-title:not(.pagefind-ui__result-nested *), .pagefind-ui__result-nested):focus-within { background: var(--quiet) !important; }
+#starlight__search .pagefind-ui__result-nested::before { content: none !important; }
+#starlight__search .pagefind-ui__result-link { font-weight: 600; outline: 0; }
+#starlight__search .pagefind-ui__result-nested .pagefind-ui__result-link { font-weight: 500; }
+#starlight__search .pagefind-ui__result-excerpt { min-width: 0; margin: 0.125rem 0 0; font-size: 0.8125rem; line-height: 1.55; color: var(--ink-soft); }
+#starlight__search .pagefind-ui__button { height: 2.5rem; margin: 0.375rem 0 0; border: 0; border-radius: var(--round-item); background: none; font-size: 0.875rem; font-weight: 500; color: var(--ink); }
+@media (max-width: 49.99rem) {
+  #starlight__search .pagefind-ui__search-input { height: 3.5rem; padding-inline-end: 6.5rem; }
+  #starlight__search .pagefind-ui__form::before { top: 1.25rem; }
+  #starlight__search .pagefind-ui__search-clear { top: 0.375rem; right: 4rem; width: 2.75rem; height: 2.75rem; }
+  site-search button[data-close-modal] { position: fixed; top: 0.375rem; right: 0.5rem; z-index: 4; height: 2.75rem; padding-inline: 0.75rem; font-size: 0.9375rem; color: var(--ink); }
+}
+#starlight__search mark { color: var(--brand); }
+
+/* Sidebars: space instead of lines */
+.sidebar-pane { border: 0 !important; }
+.sidebar-content { padding-top: 1.5rem; }
+.sidebar-content ul ul li { margin: 0; padding: 0; border: 0; }
+/* A small gap, so that two filled rows never touch */
+.sidebar-content ul ul li { padding-top: 0.25rem; }
+.pb-panel li + li { margin-top: 0.125rem; }
+.right-sidebar-panel starlight-toc li + li { margin-top: 0.125rem; }
+.top-level summary { min-height: 2.25rem; padding: 0.25rem 0.75rem; border-radius: var(--round-item); transition: background-color var(--fast) ease-out; }
+.sidebar-content .large { font-size: 0.8125rem; font-weight: 500; color: var(--ink-soft); }
+.top-level summary .caret { display: none; }
+.top-level summary::after { content: ""; width: 1rem; height: 1rem; background: var(--ink-soft); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E") center / contain no-repeat; transition: transform var(--fast) ease-out; }
+.top-level [open] > summary::after { transform: rotate(90deg); }
+.sidebar-content .top-level > li + li { margin-top: 0.25rem; }
+.sidebar-content .top-level > li:has(> details[open]) + li { margin-top: 1rem; }
+.sidebar-content a .sl-badge, .sidebar-content a[aria-current] .sl-badge { flex: none; margin-inline-start: auto; padding: 0; border: 0; background: none; color: var(--ink-soft); font: 400 0.75rem/1.5 var(--sl-font); }
+.sidebar-content a > span:first-child { min-width: 0; }
+.sidebar-content ul ul a { display: flex; align-items: center; min-height: 2.25rem; padding: 0.25rem 0.75rem; border-radius: var(--round-item); color: var(--ink); font-size: 0.9375rem; transition: background-color var(--fast) ease-out, color var(--fast) ease-out; }
+.sidebar-content a[aria-current="page"], .sidebar-content a[aria-current="page"]:is(:hover, :focus) { background: var(--quiet); color: var(--brand); font-weight: 500; }
+.mobile-preferences { border: 0; margin-top: auto; padding-block: 0.75rem; flex-wrap: nowrap; justify-content: flex-start; flex-direction: row-reverse; }
+.mobile-preferences .social-icons { display: none; }
+.mobile-preferences .pb-panel { inset-block: auto calc(100% + 0.5rem); inset-inline: 0 auto; }
+.mobile-preferences .pb-theme .pb-panel { inset-inline: auto 0; }
+.mobile-preferences .pb-theme { margin-inline-start: auto; }
+@media (max-width: 49.99rem) {
+  .sidebar-content ul ul a { min-height: 2.75rem; font-size: 1rem; }
+  .sidebar-content { padding-inline: calc(var(--sl-nav-pad-x) - 0.75rem); }
+}
+.right-sidebar { border: 0 !important; }
+.right-sidebar-panel { padding-top: 2.25rem !important; }
+.right-sidebar-panel h2 { padding-inline-start: 0.75rem; font-size: 0.8125rem !important; font-weight: 500 !important; color: var(--ink-soft) !important; }
+.right-sidebar-panel starlight-toc a { padding: 0.3rem 0.75rem; border-radius: var(--round-item); font-size: 0.875rem; line-height: 1.5; color: var(--ink-soft); transition: color var(--fast) ease-out, background-color var(--fast) ease-out; }
+.right-sidebar-panel starlight-toc a[aria-current="true"] { color: var(--brand); font-weight: 500; }
+mobile-starlight-toc nav { border: 0; background: var(--paper); }
+mobile-starlight-toc summary { padding-inline: var(--sl-content-pad-x) !important; font-size: 0.875rem !important; gap: 0.625rem !important; }
+mobile-starlight-toc .toggle { gap: 0.25rem; padding: 0.375rem 0; border: 0; background: none; color: var(--ink-soft); }
+mobile-starlight-toc .dropdown { border-inline: 0; box-shadow: var(--shadow); }
+
+/* Text */
+.content-panel + .content-panel { border: 0; padding-top: 0; }
+.content-panel:first-child { padding-bottom: 1.25rem; }
+h1#_top { margin-top: 1.25rem; font-size: clamp(1.625rem, 1.4rem + 0.9vw, 2rem); font-weight: 600; line-height: 1.35; letter-spacing: -0.02em; text-wrap: balance; }
+.sl-markdown-content { text-wrap: pretty; }
+.sl-markdown-content .sl-heading-wrapper.level-h2 { margin-top: 3rem; font-size: clamp(1.25rem, 1.2rem + 0.3vw, 1.375rem); line-height: 1.45; }
+.sl-markdown-content h2 { font-size: 1em; font-weight: 600; line-height: 1.45; letter-spacing: -0.015em; }
+.sl-markdown-content .sl-heading-wrapper.level-h3 { margin-top: 2rem; font-size: 1.0625rem; line-height: 1.5; }
+.sl-markdown-content h3 { font-size: 1em; font-weight: 600; line-height: 1.5; }
+.sl-markdown-content :is(h2, h3, h4) { padding-inline-end: 1.75rem !important; }
+.sl-markdown-content :is(ul, ol) { padding-inline-start: 1.375rem; }
+.sl-markdown-content li::marker { color: var(--ink-soft); }
+.sl-markdown-content li + li { margin-top: 0.375rem !important; }
+.sl-markdown-content :is(strong, b) { font-weight: 600; }
+.sl-markdown-content a:not(.sl-anchor-link) { text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: color-mix(in srgb, var(--brand) 40%, transparent); transition: text-decoration-color var(--fast) ease-out; }
+.sl-markdown-content a:not(.sl-anchor-link):hover { color: var(--brand) !important; text-decoration-color: currentColor; }
+.sl-markdown-content :not(pre) > code { border-radius: var(--round-small); }
+.sl-markdown-content blockquote { padding: 0.875rem 1.125rem; border: 0; border-radius: var(--round); background: var(--envelope); }
+.sl-markdown-content table { font-size: 0.9375rem; line-height: 1.65; }
+.sl-markdown-content :is(th, td) { padding: 0.625rem 1rem !important; }
+.sl-markdown-content :is(th, td):first-child { padding-inline-start: 0 !important; }
+.sl-markdown-content th { color: var(--ink-soft) !important; font-weight: 500 !important; }
+.sl-markdown-content hr { margin-block: 2.5rem; }
+
+/* The link beside a heading: small, grey, on the middle line, only while the heading is pointed at */
+.sl-markdown-content .sl-anchor-link { position: static; display: inline-block; margin-inline-start: -1.375rem; width: 1rem; height: 1rem; vertical-align: 0; color: var(--ink-soft); transition: opacity var(--fast) ease-out, color var(--fast) ease-out; }
+.sl-markdown-content .sl-anchor-link::after { content: none; }
+.sl-markdown-content .sl-anchor-icon { display: block; }
+.sl-markdown-content .sl-anchor-icon > svg { display: none; }
+.sl-markdown-content .sl-anchor-icon::before { content: ""; display: block; width: 1rem; height: 1rem; background: currentColor; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71'/%3E%3Cpath d='M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/%3E%3C/svg%3E") center / contain no-repeat; }
+.sl-markdown-content .sl-anchor-link:hover { color: var(--brand) !important; }
+
+/* Previous and next */
+.pagination-links a { padding: 0.875rem 1.125rem; border-color: var(--line); border-radius: var(--round); box-shadow: none; font-size: 0.875rem; color: var(--ink-soft); transition: background-color var(--fast) ease-out; }
+.pagination-links .link-title { font-size: 1rem; font-weight: 500; line-height: 1.6; }
+.pagination-links svg { width: 1.125rem; height: 1.125rem; }
+.meta:not(:has(*)) { margin-top: 1.5rem; }
+
+@media (hover: hover) {
+  .pb-drop summary:hover, .top-level summary:hover, .pb-menu:hover, .pb-panel :is(a, button):hover, .sidebar-content ul ul a:not([aria-current]):hover, .pagination-links a:hover, button[data-open-modal]:hover { background: var(--touch); }
+  .right-sidebar-panel starlight-toc a:hover { color: var(--ink); }
+  .pagination-links a:hover { border-color: var(--line); }
+  #starlight__search :is(.pagefind-ui__result-title:not(.pagefind-ui__result-nested *), .pagefind-ui__result-nested):hover { background: var(--touch) !important; }
+}
+@media (hover: none) {
+  .sl-markdown-content .sl-anchor-link { display: none; }
+  .sl-markdown-content :is(h2, h3, h4) { padding-inline-end: 0 !important; }
+}
+
+/* Motion, as in the app. Nothing waits for it, and with reduced motion there is none. */
+.pb-drop summary, .pb-menu, .pb-panel :is(a, button), .top-level :is(a, summary), .pagination-links a, button[data-open-modal] {
+  -webkit-tap-highlight-color: transparent; transition: background-color var(--press) ease-out, color var(--press) ease-out, border-color var(--press) ease-out, translate var(--press) ease-out;
+}
+:is(.pb-drop summary, .pb-menu, .pb-panel :is(a, button), .top-level :is(a, summary), .pagination-links a, button[data-open-modal]):active { background: var(--touch); transition-duration: 0ms; }
+:is(.pagination-links a, button[data-open-modal]):active { translate: 0 1px; }
+::view-transition { pointer-events: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes pb-spin { to { rotate: 360deg; } }
+  #starlight__search .pb-busy { animation: pb-fade var(--fast) ease-out 150ms backwards; }
+  #starlight__search .pb-busy::before { animation: pb-spin 1s linear infinite; }
+  @keyframes pb-breathe { 50% { opacity: 0.5; } }
+  #starlight__search .pagefind-ui__loading { animation: pb-breathe 2s cubic-bezier(0.4, 0, 0.6, 1) infinite, pb-fade var(--fast) ease-out 150ms backwards; }
+  @keyframes pb-fade { from { opacity: 0; } }
+  @keyframes pb-drop { from { opacity: 0; translate: 0 -0.5rem; scale: 0.95; } }
+  @keyframes pb-lift { from { opacity: 0; translate: 0 0.5rem; scale: 0.95; } }
+
+  /* Another page: the picture of the page that is left stays until the next one is drawn, then fades out over it.
+     What is the same on both, the bar and the sidebar, stands still; there is never an empty moment.
+     The switch for it, @view-transition, is in the head of the page (astro.config.mjs), so that it is always there in time. */
+
+  /* Menus: 150 ms both ways */
+  .pb-drop::details-content, #starlight__mobile-toc::details-content { opacity: 0; transition: opacity var(--fast) ease-out, content-visibility var(--fast) allow-discrete; }
+  .pb-drop[open]::details-content, #starlight__mobile-toc[open]::details-content { opacity: 1; }
+  .pb-panel { transform-origin: top right; transition: scale var(--fast) ease-out; }
+  .pb-drop:not([open]) .pb-panel { scale: 0.95; }
+  .pb-drop[open] .pb-panel { animation: pb-drop var(--fast) var(--ease-enter); }
+  .mobile-preferences .pb-panel { transform-origin: bottom left; }
+  .mobile-preferences .pb-theme .pb-panel { transform-origin: bottom right; }
+  .mobile-preferences .pb-drop[open] .pb-panel { animation-name: pb-lift; }
+  #starlight__mobile-toc[open] .dropdown { animation: pb-drop var(--fast) var(--ease-enter); transform-origin: top; }
+
+  /* A group of the sidebar: its room opens and closes */
+  .top-level details { interpolate-size: allow-keywords; }
+  .top-level details::details-content { block-size: 0; overflow: clip; opacity: 0; transition: block-size var(--base) var(--ease-move), opacity var(--fast) ease-out, content-visibility var(--base) allow-discrete; }
+  .top-level details[open]::details-content { block-size: auto; opacity: 1; }
+  .top-level summary::after { transition: transform var(--base) var(--ease-move); }
+
+  /* The search window: 200 ms in, 150 ms out */
+  site-search dialog, site-search dialog::backdrop { opacity: 0; transition: opacity var(--fast) ease-out, scale var(--fast) ease-out, display var(--fast) allow-discrete, overlay var(--fast) allow-discrete; }
+  site-search dialog { scale: 0.95; }
+  site-search dialog[open], site-search dialog[open]::backdrop { opacity: 1; scale: 1; transition-duration: var(--base); transition-timing-function: var(--ease-enter); }
+  @starting-style { site-search dialog[open], site-search dialog[open]::backdrop { opacity: 0; } site-search dialog[open] { scale: 0.95; } }
+
+  /* The menu of a phone: a drawer, 250 ms in, 200 ms out */
+  @media (max-width: 49.99rem) {
+    .sidebar-pane { translate: 100% 0; opacity: 0; transition: translate var(--base) var(--ease-leave), opacity var(--base) var(--ease-leave), display var(--base) allow-discrete, overlay var(--base) allow-discrete; }
+    .sidebar-pane:popover-open { translate: 0 0; opacity: 1; transition-duration: var(--slow); transition-timing-function: var(--ease-move); }
+    @starting-style { .sidebar-pane:popover-open { translate: 100% 0; opacity: 0; } }
+  }
+
+  /* Another page or theme: a picture of the old one fades out over the new one */
+  ::view-transition-old(root) { animation: pb-fade var(--base) ease-out reverse both; z-index: 1; mix-blend-mode: normal; }
+  ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after, ::details-content, ::backdrop { transition: none !important; animation: none !important; } }
+
+/* Tables of three columns on a small phone: tighter cells and hyphens, so that nothing has to be swiped */
+@media (max-width: 30rem) {
+  .sl-markdown-content table { font-size: 0.8125rem; line-height: 1.55; hyphens: auto; overflow-wrap: normal; word-break: normal; }
+  .sl-markdown-content :is(th, td):not(:last-child) { padding-inline-end: 0.25rem !important; }
+  .sl-markdown-content :is(th, td):not(:first-child) { padding-inline-start: 0.25rem !important; }
+}

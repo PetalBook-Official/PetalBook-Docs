@@ -1,0 +1,43 @@
+// After the build: one page for addresses that do not exist, the Chinese fonts cut to the characters of the pages, and
+// the headers for the host.
+import { createHash } from 'node:crypto'
+import { globSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { createRequire } from 'node:module'
+import subsetFont from 'subset-font'
+
+// The host shows 404.html, in both languages, for every address that does not exist. It has no address of its own.
+for (const f of globSync('dist/*/404', { exclude: ['dist/pagefind'] })) rmSync(f, { recursive: true })
+writeFileSync('dist/404.html', readFileSync('dist/404.html', 'utf8').replace(/<link rel="(?:canonical|alternate)"[^>]*>/g, ''))
+for (const f of globSync('dist/sitemap-*.xml')) writeFileSync(f, readFileSync(f, 'utf8').replace(/<url><loc>[^<]*\/404\/<\/loc>.*?<\/url>/g, ''))
+
+const pages = globSync('dist/**/*.html').map((f) => readFileSync(f, 'utf8'))
+
+// The strings of the search are in the pages too, as attributes.
+const characters = [...new Set(pages.join('').replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))) + '“”‘’…—·、。，？！：；（）「」')]
+  .filter((c) => c.codePointAt(0) > 0x2e7f || '“”‘’…—·'.includes(c)).join('')
+const { resolve } = createRequire(import.meta.url)
+mkdirSync('dist/fonts', { recursive: true })
+for (const [weight, name] of [[400, '400Regular'], [500, '500Medium'], [600, '600SemiBold']]) {
+  const font = readFileSync(resolve(`@expo-google-fonts/noto-sans-sc/${name}/NotoSansSC_${name}.ttf`))
+  const cut = await subsetFont(font, characters, { targetFormat: 'woff2' })
+  writeFileSync(`dist/fonts/noto-sans-sc-${weight}.woff2`, cut)
+  console.log(`Noto Sans SC ${weight}: ${characters.length} characters, ${cut.length} bytes`)
+}
+
+// Only the scripts of this build may run. The search needs WebAssembly.
+const inline = new Set(pages.flatMap((p) => [...p.matchAll(/<script(?![^>]*\ssrc=)[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]).filter(Boolean)))
+const hashes = [...inline].map((s) => `'sha256-${createHash('sha256').update(s).digest('base64')}'`)
+const policy = ["default-src 'self'", `script-src 'self' 'wasm-unsafe-eval' ${hashes.join(' ')}`, "style-src 'self' 'unsafe-inline'", "img-src 'self' data:",
+  "object-src 'none'", "base-uri 'none'", "form-action 'none'", "frame-ancestors 'none'"].join('; ')
+const line = `  Content-Security-Policy: ${policy}`
+if (line.length > 2000) throw new Error(`The policy has ${line.length} characters; the host takes 2000 in a line.`)
+writeFileSync('dist/_headers', `/*
+${line}
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), geolocation=(), microphone=()
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+`)
+console.log(`${hashes.length} scripts in the policy, ${line.length} characters`)

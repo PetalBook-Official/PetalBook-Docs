@@ -1,0 +1,6 @@
+---
+import Icon from './Icon.astro'
+---
+<button popovertarget="starlight__sidebar" class="pb-menu md:sl-hidden print:hidden">
+  <Icon name="menu" class="pb-open" /><Icon name="close" class="pb-close" /><span class="sr-only">{Astro.locals.t('menuButton.accessibleLabel')}</span>
+</button>

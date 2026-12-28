@@ -1,0 +1,17 @@
+---
+import Default from '@astrojs/starlight/components/Search.astro'
+---
+<Default />
+<script>
+  // The search says in words that it is running, in the same element as its other messages.
+  // This marks those words, so that the ring can stand beside them (petalbook.css).
+  document.querySelectorAll<HTMLElement>('site-search').forEach((box) => {
+    const words = JSON.parse(box.dataset.translations || '{}').searching || 'Searching for [SEARCH_TERM]...'
+    const start = words.split('[SEARCH_TERM]')[0]
+    const look = () => box.querySelectorAll('.pagefind-ui__message').forEach((m) => {
+      const busy = (m.textContent || '').trim().startsWith(start) && !box.querySelector('.pagefind-ui__results')
+      if (m.classList.contains('pb-busy') !== busy) m.classList.toggle('pb-busy', busy)
+    })
+    new MutationObserver(look).observe(box, { childList: true, subtree: true, characterData: true })
+  })
+</script>
