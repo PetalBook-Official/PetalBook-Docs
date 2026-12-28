@@ -40,23 +40,17 @@ here (`github-slugger`), because some links lead to one section.
 
 ## Publishing
 
-The home page and the documentation go live together, from one upload to Cloudflare (Workers static assets, no script).
-Nothing is published by a push. After a release build of the official site:
+The home page and the documentation go live together, from one upload to Cloudflare (Workers static assets). The
+repository of the official site publishes both, by hand only; a push here publishes nothing. Its workflow builds `main` of
+this repository and then runs:
 
 ```sh
-npm run build
-node tools/join.mjs <dist of the official site> publish
-npx wrangler@4.177.0 deploy --config wrangler.jsonc
+node tools/join.mjs <dist of the official site> <folder to publish>
 ```
 
-- `tools/join.mjs` puts `dist/docs/` beside the home page, joins `_headers` and `_redirects`, and names the sitemap of the
-  documentation in `robots.txt`. It stops if the documentation fails its check, the folder is not
-  a release build, a page switched on under `elsewhere` is missing, or a content security policy of the official site
-  would apply to the documentation as well.
-- `wrangler.jsonc` holds the domain. The first deployment creates its DNS record and certificate. Without a terminal it
-  replaces an existing address record of `petalbook.app` without asking, so look at the records first. It needs
-  `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
-- To try it without an account: `npx wrangler@4.177.0 dev --config wrangler.jsonc`.
+It puts `dist/docs/` beside the home page, joins `_headers` and `_redirects`, and names the sitemap of the documentation
+in `robots.txt`. It stops if the documentation fails its check, the folder is not a release build, a page switched on
+under `elsewhere` is missing, or a content security policy of the official site would apply to the documentation as well.
 
 How addresses behave: the host tells capitals apart, so `/docs/en/…`, `/docs/en-us/…`, `/docs/zh/…` and `/docs/zh-cn/…`
 are redirected (`_redirects`). An address without a language, such as `/docs/search/`, leads to that page in the
