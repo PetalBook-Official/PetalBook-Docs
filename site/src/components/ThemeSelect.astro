@@ -1,0 +1,38 @@
+---
+import Icon from './Icon.astro'
+const zh = Astro.locals.starlightRoute.lang?.startsWith('zh')
+const items = [['light', zh ? '浅色' : 'Light'], ['dark', zh ? '深色' : 'Dark'], ['auto', zh ? '跟随系统' : 'System']]
+---
+<details class="pb-drop pb-theme">
+  <summary title={zh ? '外观' : 'Appearance'}><Icon name="light" class="pb-is-light" /><Icon name="dark" class="pb-is-dark" /><span class="sr-only">{zh ? '外观' : 'Appearance'}</span></summary>
+  <ul class="pb-panel" role="list">
+    {items.map(([v, label]) => <li><button type="button" data-set-theme={v}><Icon name={v} />{label}<Icon name="check" class="pb-check" /></button></li>)}
+  </ul>
+</details>
+<script>
+  const key = 'starlight-theme'
+  const light = matchMedia('(prefers-color-scheme: light)')
+  const show = () => {
+    const v = localStorage.getItem(key) || 'auto'
+    document.documentElement.dataset.theme = v === 'auto' ? (light.matches ? 'light' : 'dark') : v
+    document.querySelectorAll('[data-set-theme]').forEach((b) => b.setAttribute('aria-pressed', String((b as HTMLElement).dataset.setTheme === v)))
+  }
+  // As in the app: only a picture of the old colours is animated, whatever the length of the page.
+  const change = () => {
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches || !document.startViewTransition
+    if (still) return show()
+    document.startViewTransition(show).ready.catch(() => {})
+  }
+  show()
+  light.addEventListener('change', change)
+  document.addEventListener('click', (e) => {
+    const t = e.target as Element
+    const b = t.closest<HTMLElement>('[data-set-theme]')
+    if (b) { const v = b.dataset.setTheme!; localStorage.setItem(key, v === 'auto' ? '' : v); change() }
+    document.querySelectorAll<HTMLDetailsElement>('.pb-drop[open]').forEach((d) => { if (b || !d.contains(t)) d.open = false })
+  })
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return
+    document.querySelectorAll<HTMLDetailsElement>('.pb-drop[open]').forEach((d) => { d.open = false; d.querySelector('summary')?.focus() })
+  })
+</script>

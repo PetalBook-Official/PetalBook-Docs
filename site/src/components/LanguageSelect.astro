@@ -1,0 +1,14 @@
+---
+import { site } from '../../tools/addresses.mjs'
+import Icon from './Icon.astro'
+const { lang, locale } = Astro.locals.starlightRoute
+// The page without the folder of its language; a page that does not exist leads to the start page.
+const page = Astro.url.pathname.startsWith('/404') ? '/' : locale ? Astro.url.pathname.slice(locale.length + 1) : Astro.url.pathname
+const items = site.languages.map((l) => ({ ...l, href: (l.path && '/' + l.path) + page }))
+---
+<details class="pb-drop">
+  <summary><Icon name="globe" /><span class="sr-only">{Astro.locals.t('languageSelect.accessibleLabel')}</span><span>{items.find((i) => i.code === lang)?.name}</span><Icon name="down" class="pb-down" /></summary>
+  <ul class="pb-panel" role="list">
+    {items.map(({ code, name, href }) => <li><a href={href} hreflang={code} lang={code} aria-current={code === lang ? 'true' : undefined}>{name}<Icon name="check" class="pb-check" /></a></li>)}
+  </ul>
+</details>
