@@ -132,7 +132,7 @@ Then choose a reason and send the report. Details are required for “Something 
 
 ## After a report
 
-This section is about reports sent in the app. If you write to the contact address instead, no copy is saved and no notification is sent, so keep a screenshot (except of sexual content involving minors) and say how to reach you.
+This section is about reports sent in the app. If you write to the contact address instead, no copy is saved and nothing appears in Activity, so keep a screenshot (except of sexual content involving minors) and say how to reach you.
 
 ### Who handles it
 
@@ -148,7 +148,7 @@ Reports are expected to be reviewed within **72 hours**. This is the default, an
 
 ### What each side is told
 
-- **The person who reported** is notified when the review is finished. The notification says whether action was taken, but not which action or against whom. If you reported the same content for the same reason before, no action was taken, and the content has not changed since, you are told so at once and it is not reviewed again.
+- **The person who reported** is notified when the review is finished. The update says whether action was taken, but not which action or against whom. If you reported the same content for the same reason before, no action was taken, and the content has not changed since, you are told so at once and it is not reviewed again.
 - **Those who handle the report** can see the name of the person who sent it.
 - **The person reported** is not told by PetalBook that there was a report or who sent it. They are notified only if action is taken.
 
@@ -170,13 +170,13 @@ Administrators decide by how serious the content is, how far it reaches, and whe
 
 Only organization administrators can suspend a membership. Only site administrators can clear a profile or disable an account.
 
-When action is taken, the people concerned are notified, and also by email if their address is verified and the server can send mail. For a page or a space, only the owners of the space are notified, not another member who wrote the page; for a person, it is that person. The notification says what was done, why, and where to object.
+When action is taken, the people concerned are notified, and also by email if their address is verified and the server can send mail. For a page or a space, only the owners of the space are notified, not another member who wrote the page; for a person, it is that person. The message says what was done, why, and where to object.
 
 ## Objecting to a decision
 
 If you think a decision is wrong:
 
-1. Use the contact address given in the notification or the email. If none is given, sign in and choose “Send feedback” in the account menu (on a phone, under “Me”). If your account is disabled, or you do not see “Send feedback”, contact whoever runs the server directly.
+1. Use the contact address given in Activity or in the email. If none is given, sign in and choose “Send feedback” in the account menu (on a phone, under “Me”). If your account is disabled, or you do not see “Send feedback”, contact whoever runs the server directly.
 2. Say which page, space, or account it is about, and why you think the decision is wrong.
 3. If you have already changed or deleted the content in question, say so.
 

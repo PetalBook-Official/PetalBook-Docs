@@ -31,7 +31,7 @@ It is a good idea to add a second way to sign in next; see [Manage how you sign 
 - “Favorites” (once you have at least one), “Folders”, and “Tags”
 - the account menu (your picture and name), which holds “Settings” and “Sign out”; beside it, “Help” and the appearance button
 
-**The bottom bar on a phone** holds “Home”, “Search”, “New”, “Notifications”, and “Me”; it is put away while a page is open. Home has buttons for “Inbox”, “To-dos”, “Folders”, “Tags”, “Drop area”, and “Shared with me”. For “Recent”, press “All recent” beside “Continue writing”. To switch spaces, press the name of the space at the top of Home, or open “Me”, which also has “Settings”.
+**The bottom bar on a phone** holds “Home”, “Search”, “New”, “Activity”, and “Me”; it is put away while a page is open. Home has buttons for “Inbox”, “To-dos”, “Folders”, “Tags”, “Drop area”, and “Shared with me”. For “Recent”, press “All recent” beside “Continue writing”. To switch spaces, press the name of the space at the top of Home, or open “Me”, which also has “Settings”.
 
 ## Write something down quickly
 

@@ -56,7 +56,7 @@ If someone declines an email invitation, it still shows here as waiting for an a
 
 ## Accept an invitation
 
-Invitations appear in your notifications. On a computer, press the bell button at the upper right. On a phone, press “Notifications” in the bottom bar. Press “Accept” or “Decline”. You can also answer under “Invitations” at the top of “All spaces”. The link in an invitation email opens that page.
+Invitations appear in [Activity](notifications.md). On a computer, press the bell button at the upper right. On a phone, press “Activity” in the bottom bar. Press “Accept” or “Decline”. You can also answer under “Invitations” at the top of “All spaces”. The link in an invitation email opens that page.
 
 If an invitation was sent to an email address, your account must have that address, verified. You can add it under “Settings” > “Profile”.
 
@@ -93,7 +93,7 @@ You can share one page with certain people without letting them see the rest of 
 2. Press “Add people by name, email, or username”, then find and select the person. In a space of an organization, you can find members of the organization by name. For others, enter the whole username starting with @, or the whole email address.
 3. Under “Access”, choose “Can read” (the default) or “Can edit”, then press “Share”.
 
-People added by name or username get a notification and can open the page at once. People invited by email address must accept first, and the invitation expires after 30 days. They find pages and invitations under “Shared with me”, which is in the sidebar on a computer and on Home on a phone.
+People added by name or username see an update in Activity and can open the page at once. People invited by email address must accept first, and the invitation expires after 30 days. They find pages and invitations under “Shared with me”, which is in the sidebar on a computer and on Home on a phone.
 
 To end the access, open “Share” again, press the person’s access, choose “Remove access…”, and confirm. For an invitation that is not accepted yet, choose “Withdraw invitation”.
 
@@ -117,4 +117,4 @@ If you administer a group, “Settings” also has “Groups”, where you can s
 
 **Note**: here, “Remove” and “Leave this group” take effect at once, without asking. The access the person had through the group ends.
 
-Related pages: [Spaces](spaces.md), [Notifications](notifications.md), [Accounts](accounts.md).
+Related pages: [Spaces](spaces.md), [Activity](notifications.md), [Accounts](accounts.md).
