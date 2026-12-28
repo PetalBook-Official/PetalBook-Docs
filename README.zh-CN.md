@@ -8,6 +8,6 @@ PetalBook 的用户文档：如何使用、如何管理组织、如何运行服�
 
 - 每个页面是一个 Markdown 文件，每个文件只用一种语言：`en-US/` 存放英文页面，`zh-CN/` 存放简体中文页面，文件名相同，两者同时修改。
 - `navigation.json` 列出栏目及其中的页面，网站的侧栏由它生成。
-- `site/` 用来构建网站 `https://docs.petalbook.app`，见[其中的说明](site/README.zh-CN.md)。
+- `site/` 用来构建网站 `https://petalbook.app/docs/`，见[其中的说明](site/README.zh-CN.md)。
 - 只写现在能用的功能，用词与界面一致。
 - HTTP API 和设计文档与代码放在一起，见 [PetalBook Core](https://github.com/PetalBook-Official/PetalBook-Core/tree/main/docs)。

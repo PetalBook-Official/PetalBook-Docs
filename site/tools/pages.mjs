@@ -5,7 +5,7 @@ import { addressOf, isElsewhere, pagesOf, site } from './docs.mjs'
 const out = 'src/content/docs'
 rmSync(out, { recursive: true, force: true })
 for (const language of site.languages) {
-  const to = [out, language.path].filter(Boolean).join('/')
+  const to = `${out}/${language.code}`
   mkdirSync(to, { recursive: true })
   for (const [name, page] of pagesOf(language)) {
     if (!page.written || isElsewhere(name)) continue
@@ -19,16 +19,16 @@ for (const language of site.languages) {
   }
 }
 writeFileSync(`${out}/404.md`, `---
-title: 找不到此页面
+title: Page not found
 tableOfContents: false
 pagefind: false
 ---
 
-地址可能有误，或者页面已移动。请使用上方的搜索，或前往[文档首页](/)。
+The address may be wrong, or the page has moved. Search above, or go to the [start page](${site.base}/en-US/).
 
-<div lang="en">
+<div lang="zh-CN">
 
-**This page was not found.** The address may be wrong, or the page has moved. Search above, or go to the [start page](/en/).
+**找不到此页面。** 地址可能有误，或者页面已移动。请使用上方的搜索，或前往[文档首页](${site.base}/zh-CN/)。
 
 </div>
 `)

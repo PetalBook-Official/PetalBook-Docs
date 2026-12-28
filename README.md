@@ -13,7 +13,7 @@ headings and stay hidden on the site. Start at [the first page](en-US/index.md).
   names. Both change together.
 - `navigation.json` lists the sections and their pages; the sidebar of the site is
   made from it.
-- `site/` builds the website, `https://docs.petalbook.app`; see [its README](site/README.md).
+- `site/` builds the website, `https://petalbook.app/docs/`; see [its README](site/README.md).
 - The pages describe what works now, in the words the interface shows.
 - The HTTP API and the design documents stay with the code, in
   [PetalBook Core](https://github.com/PetalBook-Official/PetalBook-Core/tree/main/docs).

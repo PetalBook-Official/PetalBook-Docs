@@ -1,26 +1,60 @@
-// After the build: one page for addresses that do not exist, the Chinese fonts cut to the characters of the pages, and
-// the headers for the host.
+// After the build: the address without a language, one page for addresses that do not exist, the Chinese fonts cut to
+// the characters of the pages, and the headers for the host.
 import { createHash } from 'node:crypto'
 import { globSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import subsetFont from 'subset-font'
+import { addressOf, site } from './addresses.mjs'
+
+const dist = 'dist' + site.base
 
 // The host shows 404.html, in both languages, for every address that does not exist. It has no address of its own.
-for (const f of globSync('dist/*/404', { exclude: ['dist/pagefind'] })) rmSync(f, { recursive: true })
-writeFileSync('dist/404.html', readFileSync('dist/404.html', 'utf8').replace(/<link rel="(?:canonical|alternate)"[^>]*>/g, ''))
-for (const f of globSync('dist/sitemap-*.xml')) writeFileSync(f, readFileSync(f, 'utf8').replace(/<url><loc>[^<]*\/404\/<\/loc>.*?<\/url>/g, ''))
+for (const f of globSync(`${dist}/*/404`)) rmSync(f, { recursive: true })
+writeFileSync(`${dist}/404.html`, readFileSync(`${dist}/404.html`, 'utf8').replace(/<link rel="(?:canonical|alternate)"[^>]*>/g, ''))
+for (const f of globSync(`${dist}/sitemap-*.xml`)) writeFileSync(f, readFileSync(f, 'utf8').replace(/<url><loc>[^<]*\/404\/<\/loc>.*?<\/url>/g, ''))
 
-const pages = globSync('dist/**/*.html').map((f) => readFileSync(f, 'utf8'))
+// The address without a language leads to the reader's: the one chosen before, else the browser's, else the first one.
+// The official site does the same at its root, with the same entry in localStorage.
+const [main] = site.languages
+writeFileSync(`${dist}/index.html`, `<!DOCTYPE html>
+<html lang="${main.code}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(() => {
+  const codes = ${JSON.stringify(site.languages.map((l) => l.code))};
+  let chosen = null;
+  try { chosen = localStorage.getItem('language'); } catch { /* storage is switched off */ }
+  const main = (code) => code.toLowerCase().split('-')[0];
+  const find = (wanted) => codes.find((c) => c.toLowerCase() === wanted.toLowerCase()) ?? codes.find((c) => main(c) === main(wanted));
+  const to = codes.includes(chosen) ? chosen : (navigator.languages ?? []).map(find).find(Boolean) ?? codes[0];
+  document.documentElement.className = 'going';
+  location.replace('${site.base}/' + to + '/' + location.search + location.hash);
+})();</script>
+<title>${main.title}</title>
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="${site.address + addressOf(main, 'index')}">
+${site.languages.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${site.address + addressOf(l, 'index')}">`).join('\n')}
+<link rel="icon" type="image/svg+xml" href="${site.base}/icon-18568ecc.svg">
+<style>.going body { visibility: hidden; } body { display: grid; gap: 1rem; place-content: center; min-height: 90vh; font: 1.125rem system-ui, sans-serif; }</style>
+</head>
+<body>
+${site.languages.map((l) => `<a href="${addressOf(l, 'index')}" lang="${l.code}">${l.title}</a>`).join('\n')}
+</body>
+</html>
+`)
+
+const pages = globSync(`${dist}/**/*.html`).map((f) => readFileSync(f, 'utf8'))
 
 // The strings of the search are in the pages too, as attributes.
 const characters = [...new Set(pages.join('').replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))) + '“”‘’…—·、。，？！：；（）「」')]
   .filter((c) => c.codePointAt(0) > 0x2e7f || '“”‘’…—·'.includes(c)).join('')
 const { resolve } = createRequire(import.meta.url)
-mkdirSync('dist/fonts', { recursive: true })
+mkdirSync(`${dist}/fonts`, { recursive: true })
 for (const [weight, name] of [[400, '400Regular'], [500, '500Medium'], [600, '600SemiBold']]) {
   const font = readFileSync(resolve(`@expo-google-fonts/noto-sans-sc/${name}/NotoSansSC_${name}.ttf`))
   const cut = await subsetFont(font, characters, { targetFormat: 'woff2' })
-  writeFileSync(`dist/fonts/noto-sans-sc-${weight}.woff2`, cut)
+  writeFileSync(`${dist}/fonts/noto-sans-sc-${weight}.woff2`, cut)
   console.log(`Noto Sans SC ${weight}: ${characters.length} characters, ${cut.length} bytes`)
 }
 
@@ -31,13 +65,13 @@ const policy = ["default-src 'self'", `script-src 'self' 'wasm-unsafe-eval' ${ha
   "object-src 'none'", "base-uri 'none'", "form-action 'none'", "frame-ancestors 'none'"].join('; ')
 const line = `  Content-Security-Policy: ${policy}`
 if (line.length > 2000) throw new Error(`The policy has ${line.length} characters; the host takes 2000 in a line.`)
-writeFileSync('dist/_headers', `/*
+writeFileSync('dist/_headers', `${site.base}/*
 ${line}
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), geolocation=(), microphone=()
 
-/_astro/*
+${site.base}/_astro/*
   Cache-Control: public, max-age=31536000, immutable
 `)
 console.log(`${hashes.length} scripts in the policy, ${line.length} characters`)
