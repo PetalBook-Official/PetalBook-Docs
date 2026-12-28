@@ -30,25 +30,40 @@ PetalBook 是一个笔记应用，可以写自己的笔记，也可以和他人�
 - [写第一页](getting-started.md)：记下内容，之后找到它
 - [账号](accounts.md)：注册、登录、找回密码、删除账号
 - [空间](spaces.md)：新建、切换和退出空间
+- [基本概念](concepts.md)：常见的词是什么意思
 
 **写作和整理**
 
 - [编辑页面](editor.md)：格式、表格和编辑冲突
 - [图片和附件](attachments.md)：添加、下载和清理文件
+- [页面链接](links.md)：链接到其他页面和标题
+- [页面类型和模板](types-and-templates.md)：让同类页面有相同的开头和属性
+- [Markdown 写法](markdown.md)：能显示哪些写法
 - [整理页面](organize.md)：文件夹、标签、移动和删除
+- [视图](views.md)：按表格、看板或日历查看页面
 - [搜索页面](search.md)：按文字、标签和日期查找
 
 **协作和提醒**
 
 - [共享与成员](sharing.md)：邀请他人，分享单个页面
+- [组织](organizations.md)：加入、切换和离开组织
+- [角色与权限](permissions.md)：各角色能做什么
 - [待办和提醒](todos.md)：记下要做的事，按时提醒
 - [通知](notifications.md)：查看通知，开启浏览器通知
+- [中转站](drop-area.md)：在自己的设备之间传文字和文件
+
+**找回、导入和导出**
+
+- [历史版本和找回内容](history.md)：查看和恢复旧版本
+- [导入 Markdown](import.md)：把已有的文件导入为页面
+- [导出和打印](export.md)：下载页面、文件夹或整个空间
 
 **设置和设备**
 
 - [设置](settings.md)：外观、语言、编辑器和空间设置
+- [用量和上限](usage.md)：查看用量，处理超出上限
+- [键盘快捷键](shortcuts.md)：在电脑上更快地操作
 - [没有网络时使用 PetalBook](devices.md)：离线阅读和编辑
-- [不登录账号使用 PetalBook](without-account.md)：仅保存在手机上的页面
 - [设备上的存储空间](device-storage.md)：查看占用，腾出空间
 
 **解决问题**

@@ -62,7 +62,7 @@
 | --- | --- | --- |
 | `index` | PetalBook 文档 | 已写 |
 | `getting-started` | 写第一页 | 已写 |
-| `concepts` | 基本概念 | 待写 |
+| `concepts` | 基本概念 | 已写 |
 | `accounts` | 账号 | 已写 |
 | `spaces` | 空间 | 已写 |
 
@@ -71,42 +71,42 @@
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
 | `editor` | 编辑页面 | 已写 |
-| `markdown` | Markdown 写法 | 待写 |
+| `markdown` | Markdown 写法 | 已写 |
 | `attachments` | 图片和附件 | 已写 |
-| `links` | 页面链接 | 待写 |
-| `types-and-templates` | 页面类型和模板 | 待写 |
+| `links` | 页面链接 | 已写 |
+| `types-and-templates` | 页面类型和模板 | 已写 |
 
 ### 整理和查找
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
 | `organize` | 整理页面 | 已写 |
-| `views` | 视图 | 待写 |
+| `views` | 视图 | 已写 |
 | `search` | 搜索页面 | 已写 |
 
-### 协作和公开
+### 协作
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
 | `sharing` | 共享与成员 | 已写 |
-| `organizations` | 组织 | 待写 |
-| `public-pages` | 公开页面 | 待写 |
+| `organizations` | 组织 | 已写 |
+| `public-pages` | 公开页面 | 已写，草稿：公开链接分享排在第一版之后 |
 
 ### 日常工具
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
 | `todos` | 待办和提醒 | 已写 |
-| `drop-area` | 中转站 | 待写 |
+| `drop-area` | 中转站 | 已写 |
 | `notifications` | 通知 | 已写 |
 
 ### 数据
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
-| `history` | 历史版本和找回内容 | 待写 |
-| `import` | 导入 Markdown | 待写 |
-| `export` | 导出和打印 | 待写 |
+| `history` | 历史版本和找回内容 | 已写 |
+| `import` | 导入 Markdown | 已写 |
+| `export` | 导出和打印 | 已写 |
 | `git-sync` | 与 Git 仓库同步 | 待写 |
 | `api-and-mcp` | API 令牌和 MCP | 待写 |
 
@@ -115,9 +115,9 @@
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
 | `settings` | 设置 | 已写 |
-| `usage` | 用量和上限 | 待写 |
+| `usage` | 用量和上限 | 已写 |
 | `devices` | 没有网络时使用 PetalBook | 已写 |
-| `without-account` | 不登录账号使用 PetalBook | 已写 |
+| `without-account` | 不登录账号使用 PetalBook | 已写，草稿：手机应用的正式版打开此功能后发布 |
 | `device-storage` | 设备上的存储空间 | 已写 |
 
 ### 场景教程
@@ -152,8 +152,8 @@
 
 | 文件 | 标题 | 状态 |
 | --- | --- | --- |
-| `permissions` | 角色与权限 | 待写 |
-| `shortcuts` | 键盘快捷键 | 待写 |
+| `permissions` | 角色与权限 | 已写 |
+| `shortcuts` | 键盘快捷键 | 已写 |
 | `troubleshooting` | 疑难解答 | 已写 |
 | `support` | 获取帮助和发送反馈 | 已写 |
 
@@ -225,9 +225,10 @@
 已决定：
 
 - 文档单独一个仓库，即本仓库；其中的 Markdown 文件是唯一的来源（2026-12-10）。
-- 用 [Starlight](https://starlight.astro.build/zh-cn/) 生成静态网页，自带搜索和语言切换，部署到 Cloudflare Pages（2026-12-10）。
+- 用 [Starlight](https://starlight.astro.build/zh-cn/) 生成静态网页，自带搜索和语言切换（2026-12-10）。
 - 文档和首页放在一起，同在 petalbook.app（2026-12-27，取代 docs.petalbook.app）。英文在 `/docs/en-US/`，中文在 `/docs/zh-CN/`；打开 `/docs/` 会转到读者的语言，认不出时用英文。没有默认为中文的地址。
-- 内容规则、隐私政策、服务条款和版权投诉也在 petalbook.app，地址是 `/en-US/terms/` 这样，文档链接过去；这几页的正文仍写在本仓库。产品本身在 app.petalbook.app（2026-12-22）。
+- 内容规则、隐私政策、服务条款和版权投诉也在 petalbook.app，地址是 `/en-US/terms/` 这样，文档链接过去；这几页的正文仍写在本仓库。产品本身在 web.petalbook.app。
+- 用 Cloudflare Workers 的静态资源发布，取代 Cloudflare Pages：费用同为零，Cloudflare 建议新网站使用它，域名和设置都能写在文件里（2026-12-27，待负责人确认）。
 - 使用手册、管理、运行服务器和 API 教程写在这里；API 契约和设计文档与代码放在一起。
 
 首页和文档一起上线，不等桌面应用和手机应用完成（2026-12-27）。

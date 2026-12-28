@@ -4,7 +4,9 @@ title: Sharing and members
 
 [简体中文](../zh-CN/sharing.md)
 
-To use a set of notes with other people, create a [shared space](spaces.md#create-a-shared-space) and make them members. A personal space cannot have members. To let someone see only one page, see [Share a single page](#share-a-single-page).
+To use a set of notes with other people, create a [shared space](spaces.md#create-a-shared-space) and make them members.
+
+A personal space cannot have members. To let someone see only one page, see [Share a single page](#share-a-single-page).
 
 To add, invite, or remove members, or to change their roles, you must be an owner of the space or have a role that includes managing members. Everyone who can read the space can see the list of members.
 

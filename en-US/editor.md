@@ -4,7 +4,9 @@ title: Edit a page
 
 [简体中文](../zh-CN/editor.md)
 
-This page explains how to insert content, format it, and arrange a page. To edit a page, you need permission to edit in the space. If the top of the page shows “Read only” (only a lock icon in a narrow window), you can only view it. Your work is saved automatically; see [Write your first page](getting-started.md#saving).
+This page explains how to insert content, format it, and arrange a page.
+
+To edit a page, you need permission to edit in the space. If the top of the page shows “Read only” (only a lock icon in a narrow window), you can only view it. Your work is saved automatically; see [Write your first page](getting-started.md#saving).
 
 On a computer and other wide screens, a toolbar sits above the body; tools that do not fit are under “More” (⋯) at its end. On a phone, tap the body and the toolbar appears above the keyboard; swipe it sideways to see more buttons. If there is no toolbar, check that the [editing mode](#switch-editing-modes) is not “Markdown source”.
 

@@ -4,7 +4,9 @@ title: Your account
 
 [简体中文](../zh-CN/accounts.md)
 
-This page explains how to create an account, sign in, reset a password, and manage or delete the account. The browser and the computer and phone apps use the same account.
+This page explains how to create an account, sign in, reset a password, and manage or delete the account.
+
+The browser and the computer and phone apps use the same account.
 
 The site administrator decides which ways to register and sign in are available, so you may see fewer options than are listed here.
 

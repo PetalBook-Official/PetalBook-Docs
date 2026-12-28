@@ -4,21 +4,26 @@ title: Use PetalBook without a connection
 
 [简体中文](../zh-CN/devices.md)
 
-Without a connection, the app still opens. You can read what is kept on your device and write in the spaces that are kept there. **What you wrote and has not been sent stays on the device, and is sent when the connection returns.** Keep the app open so that it can send.
+Without a connection, the app still opens.
 
-This page is about the PetalBook app with an account. If you use it without signing in, see [Use PetalBook without an account](without-account.md). In a browser, only text that has not been sent yet is kept on the device. Pages are not kept for reading offline.
+You can read what is kept on your device and write in the spaces that are kept there. **What you wrote and has not been sent stays on the device, and is sent when the connection returns.** Keep the app open so that it can send.
+
+This page is about the PetalBook app with an account. In a browser, only text that has not been sent yet is kept on the device. Pages are not kept for reading offline.
 
 ## What is kept on your device
 
 | What | Without a connection |
 | --- | --- |
 | A space with “Keep on this device” on | You can read and search it, and edit it if you have permission to edit |
-| A page you opened before, in another space | You can read it, but not edit it |
+| A page you opened before, in another space | You can read it, but usually not edit it |
 | A page you never opened, in another space | It does not open |
+| A picture shown or an attachment opened before, in another space | It can usually be seen and opened, within the limits below |
 
-A page you were already writing in stays editable, even if its space is not kept.
+In a space that is not kept, a page you opened before can only be read without a connection. The exceptions are a page you were writing in when the connection dropped, and a page with text of yours that is not sent: if you have permission to edit, you can usually go on writing. Pages you deleted or moved on this device while connected also show that way in lists without a connection.
 
-Opened pages take at most 50 MB, and the least recently used go first. By default, a page that is not opened for 1 month is removed. You can change the time in [Storage on your device](device-storage.md). Pages of an organization that does not allow offline copies are not kept.
+Opened pages take at most 50 MB, and the least recently used go first. By default, a page that is not opened for 1 month is removed. You can change the time in [Storage on your device](device-storage.md). A page with text that is not sent is not subject to these two limits. While there is no connection, nothing is removed for its age. Pages and files of an organization that does not allow offline copies are not kept.
+
+Pictures and attachments have their own limits. Kept are pictures and covers that were shown in a page, and files opened by their link. Audio and video are not kept. A file can be up to 25 MB, and all of them together up to 200 MB. They share the [maximum cache size](device-storage.md#maximum-cache-size) with the attachments of kept spaces, so fewer are kept when little of it is left. On a metered connection they may not be kept. The copy on the device is used only while PetalBook cannot be reached.
 
 ## Keep a space on your device
 
@@ -26,7 +31,7 @@ Opened pages take at most 50 MB, and the least recently used go first. By defaul
 2. Open the menu of the space. On a computer or tablet, press the space name at the top of the sidebar. On a phone, press “Me” in the bottom bar, then “⋯” beside the current space.
 3. Choose “Keep on this device”.
 
-On a phone, the first copy waits for Wi‑Fi. On a computer, it waits while the connection is metered. Attachments are downloaded when you open them. After your first sign-in, the app may also show the switch “Keep your personal space on this device”. It is on by default. If you do not want this, turn it off before you continue.
+On a phone, the first copy waits for Wi‑Fi. On a computer, it waits while the connection is metered. Attachments are downloaded when you open them. After your first sign-in, the app may also show the switch “Keep your personal space on this device”. It is on by default. If you do not want this, turn it off before you continue. If you skip or close it before you continue, the space is not kept.
 
 To stop keeping a space, choose “Keep on this device” in the menu again. If some changes are only on this device, the app asks first. **After you press “Remove and delete changes”, those changes cannot be recovered.**
 
@@ -44,7 +49,8 @@ In a kept space you can:
 You need a connection to:
 
 - sign in, or change account and security settings
-- open an attachment that was not downloaded
+- search a space that is not kept on the device
+- open an attachment that is not on the device
 - share, invite, publish, import, or export
 - see earlier versions of a page
 - change favorites, pinned pages, or the templates, types, and views of a space
@@ -72,6 +78,7 @@ Changes are sent by themselves when the connection returns and the app is open. 
 | “Saved on this device” | The text of the page is on the device and will be sent |
 | “Not sent” | The text is kept on the device and will be sent |
 | “Needs attention” | Open the page and review the text |
+| “This file is not on this device. A connection is required to open it.” | The attachment is not kept on the device. Open it when the connection returns |
 | “New”, “Moved”, “Deleted” in a list | This change is on the device and will be sent |
 | “Not accepted” | The change is kept on the device and cannot be sent as it is |
 | “Not saved, and not kept on this device” | Keep the page open and copy the text. Then free up room: see [Storage on your device](device-storage.md#when-your-device-is-full) |
@@ -84,7 +91,7 @@ A page may show “This is the version from … on this device.” If “Updatin
 
 On a computer or tablet, open the account menu at the bottom of the sidebar. On a phone, press “Me” in the bottom bar. Then choose “Sign out”.
 
-**Signing out removes the kept spaces and the opened pages from the device.** Pages without an account are not touched.
+**Signing out removes the kept spaces, and the opened pages and files, from the device.** Of your account’s content, only text that was not sent and that you did not delete stays on the device. Display settings of this device, such as the language and colors, stay too.
 
 If nothing is waiting to be sent, you are signed out. Otherwise the app asks what to do:
 
@@ -103,6 +110,8 @@ Close the question to stay signed in.
 - If your sign-in was ended elsewhere, sign in again. Unsent changes are not deleted for that reason alone.
 - **When your account is permanently deleted, the copies on your device are deleted too, unsent changes included.**
 - If a space is deleted or no longer shared with you, its copy becomes read-only and is removed after about 30 days. If the reason is that you are no longer a member of the organization, it is removed at once. A copy with unsent changes stays.
+- **If an organization administrator asks for an offline copy to be removed, it is deleted the next time the device connects, unsent changes included.** You are notified.
 - An organization can stop allowing offline copies. The app then sends what is not sent and removes the copies of its spaces. If sending fails, the copy stays and becomes read-only.
+- Pages and files opened in spaces that are not kept are removed when you sign out, when you lose access to the space, or when the organization does not allow offline copies.
 
-Related pages: [Storage on your device](device-storage.md), [Use PetalBook without an account](without-account.md), [Get help and send feedback](support.md).
+Related pages: [Storage on your device](device-storage.md), [Get help and send feedback](support.md).

@@ -8,7 +8,7 @@ type Entry = Link & { type: string; entries: Link[] }
 export const areasOf = ({ lang, sidebar }: { lang: string; sidebar: unknown[] }) => {
   const code = lang as 'zh-CN' | 'en-US'
   // The rules and legal pages are on the official site, where each language has its own address.
-  const elsewhere = new Map(site.elsewhere.map((name: string) => [addressOf(site.languages[0], name), addressOf({ code }, name)]))
+  const elsewhere = new Map(Object.keys(site.elsewhere).map((name: string) => [addressOf(site.languages[0], name), addressOf({ code }, name)]))
   const sections = new Map((sidebar as Entry[]).map((s) => [s.label, s.entries.map((e) => ({ label: e.label, href: elsewhere.get(e.href) ?? e.href, isCurrent: e.isCurrent }))]))
   return navigation.areas.map((area) => {
     const own = navigation.groups

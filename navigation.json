@@ -2,7 +2,7 @@
   "areas": [
     { "zh-CN": "开始使用", "en-US": "Get started", "groups": ["start", "guides"] },
     { "zh-CN": "写作和整理", "en-US": "Write and organize", "groups": ["write", "organize", "tools"] },
-    { "zh-CN": "协作和公开", "en-US": "Share and publish", "groups": ["share"] },
+    { "zh-CN": "协作", "en-US": "Work together", "groups": ["share"] },
     { "zh-CN": "设置和数据", "en-US": "Settings and data", "groups": ["settings", "data"] },
     { "zh-CN": "管理和部署", "en-US": "Administration", "groups": ["admin", "hosting"] },
     { "zh-CN": "帮助", "en-US": "Help", "groups": ["help", "rules"] }
@@ -14,7 +14,7 @@
       "pages": ["editor", "markdown", "attachments", "links", "types-and-templates"] },
     { "id": "organize", "zh-CN": "整理和查找", "en-US": "Organize and find",
       "pages": ["organize", "views", "search"] },
-    { "id": "share", "zh-CN": "协作和公开", "en-US": "Share and publish",
+    { "id": "share", "zh-CN": "协作", "en-US": "Work together",
       "pages": ["sharing", "organizations", "public-pages"] },
     { "id": "tools", "zh-CN": "日常工具", "en-US": "Everyday tools",
       "pages": ["todos", "drop-area", "notifications"] },

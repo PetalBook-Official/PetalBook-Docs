@@ -1,7 +1,7 @@
 // Stops the build when the languages differ, a page is missing from the navigation, or a link leads nowhere.
 import { existsSync, globSync, readFileSync } from 'node:fs'
 import GithubSlugger from 'github-slugger'
-import { addressOf, isElsewhere, navigation, pagesOf, site } from './docs.mjs'
+import { addressOf, isElsewhere, isMissing, navigation, pagesOf, site } from './docs.mjs'
 
 const problems = []
 const headings = (text) => [...text.replace(/^```[\s\S]*?^```/gm, '').matchAll(/^(#{2,6}) (.+)$/gm)]
@@ -38,7 +38,7 @@ for (const { language, pages } of all) {
 }
 
 // Every link of the built pages. On the official site, only the pages that belong there.
-const others = new Set(site.languages.flatMap((l) => site.elsewhere.map((name) => addressOf(l, name))))
+const others = new Set(site.languages.flatMap((l) => Object.keys(site.elsewhere).filter((name) => !isMissing(name)).map((name) => addressOf(l, name))))
 const built = new Map(globSync('dist/**/*.html').map((f) => {
   const html = readFileSync(f, 'utf8')
   return ['/' + f.slice(5).replace(/index\.html$/, ''), { html, ids: new Set([...html.matchAll(/\sid="([^"]*)"/g)].map((m) => m[1])) }]
@@ -50,6 +50,7 @@ for (const [from, { html }] of built) {
     if (url.origin !== site.address) continue
     count++
     if (others.has(url.origin + url.pathname)) continue
+    if (!url.pathname.startsWith(site.base + '/')) { problems.push(`${from}: ${href} is not on the official site yet`); continue }
     const [path, anchor] = [decodeURIComponent(url.pathname), decodeURIComponent(url.hash.slice(1))]
     const page = built.get(path)
     if (!page ? !existsSync('dist' + path) : anchor && !page.ids.has(anchor)) problems.push(`${from}: ${href} leads nowhere`)
