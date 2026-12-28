@@ -33,19 +33,35 @@ Drafts (`draft: true`) and sections with nothing but drafts are left out.
 
 The content rules, copyright complaints, terms and privacy policy are published by the official site in the folder of
 each language, such as `https://petalbook.app/en-US/terms/`: `content-rules/`, `copyright/`, `terms/` and `privacy/`.
-Links to them lead there. Their text stays in this repository. The official site must give headings the same anchors as
+Links to them lead there once the page is
+switched on under `elsewhere` in `site.json`; until then the build leaves out the link with its sentence or entry of a
+list, and a section with nothing else. Their text stays in this repository. The official site must give headings the same anchors as
 here (`github-slugger`), because some links lead to one section.
 
 ## Publishing
 
-The home page and the documentation go live together, from one upload: `dist/docs/` is joined into the published folder of
-the official site, which has nothing else named `docs`.
+The home page and the documentation go live together, from one upload to Cloudflare (Workers static assets, no script).
+Nothing is published by a push. After a release build of the official site:
 
-- Join `dist/_headers` with the headers of the official site. Its rules are only for `/docs/*`. The host adds up all rules
-  that match, and two content security policies both apply, so the official site must not set one for `/*`.
-- Name `https://petalbook.app/docs/sitemap-index.xml` in the `robots.txt` of the official site.
-- `/docs/404.html` is shown for missing addresses below `/docs/`.
-- The language chosen in the menu is kept in `localStorage` as `language`, in the way the official site describes.
+```sh
+npm run build
+node tools/join.mjs <dist of the official site> publish
+npx wrangler@4.177.0 deploy --config wrangler.jsonc
+```
+
+- `tools/join.mjs` puts `dist/docs/` beside the home page, joins `_headers` and `_redirects`, and names the sitemap of the
+  documentation in `robots.txt`. It stops if the documentation fails its check, the folder is not
+  a release build, a page switched on under `elsewhere` is missing, or a content security policy of the official site
+  would apply to the documentation as well.
+- `wrangler.jsonc` holds the domain. The first deployment creates its DNS record and certificate. Without a terminal it
+  replaces an existing address record of `petalbook.app` without asking, so look at the records first. It needs
+  `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+- To try it without an account: `npx wrangler@4.177.0 dev --config wrangler.jsonc`.
+
+How addresses behave: the host tells capitals apart, so `/docs/en/…`, `/docs/en-us/…`, `/docs/zh/…` and `/docs/zh-cn/…`
+are redirected (`_redirects`). An address without a language, such as `/docs/search/`, leads to that page in the
+reader's language, and without JavaScript shows a link to each. The language chosen in the menu is kept in `localStorage`
+as `language`, in the way the official site describes.
 
 ## Fonts
 

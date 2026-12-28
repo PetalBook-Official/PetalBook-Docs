@@ -1,6 +1,6 @@
 import starlight from '@astrojs/starlight'
 import { defineConfig } from 'astro/config'
-import { addressOf, isElsewhere, navigation, pagesOf, site } from './tools/docs.mjs'
+import { addressOf, isElsewhere, isMissing, navigation, pagesOf, site } from './tools/docs.mjs'
 
 const [main, ...others] = site.languages
 const pages = new Map(site.languages.map((l) => [l.code, pagesOf(l)]))
@@ -31,9 +31,10 @@ export default defineConfig({
       { tag: 'link', attrs: { rel: 'apple-touch-icon', href: site.base + '/brand/touch-icon.png' } },
       { tag: 'link', attrs: { rel: 'preload', href: site.base + '/fonts/geist-latin-wght-normal.woff2', as: 'font', type: 'font/woff2', crossorigin: '' } },
     ],
-    // Pages that are not written stay out of the build, so they and the sections they leave empty stay out of here.
+    // Pages that are not written stay out of the build, so they and the sections they leave empty stay out of here;
+    // so do pages that the official site does not have yet.
     sidebar: navigation.groups
-      .map((g) => ({ ...g, pages: g.pages.filter((name) => pages.get(main.code).get(name)?.written) }))
+      .map((g) => ({ ...g, pages: g.pages.filter((name) => pages.get(main.code).get(name)?.written && !isMissing(name)) }))
       .filter((g) => g.pages.length)
       .map((g) => ({ label: g[main.code], translations: Object.fromEntries(others.map((l) => [l.code, g[l.code]])), collapsed: g.id !== 'start', items: g.pages.map(link) })),
   })],
