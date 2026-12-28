@@ -4,7 +4,9 @@ title: Spaces
 
 [简体中文](../zh-CN/spaces.md)
 
-A space is a separate collection of notes with its own pages, folders, tags, members, and settings. Use different spaces for different things, such as your own notes and your team’s material.
+A space is a separate collection of notes with its own pages, folders, tags, members, and settings.
+
+Use different spaces for different things, such as your own notes and your team’s material.
 
 ## Personal and shared spaces
 

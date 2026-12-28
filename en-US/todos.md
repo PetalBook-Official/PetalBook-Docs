@@ -4,7 +4,9 @@ title: To-dos and reminders
 
 [简体中文](../zh-CN/todos.md)
 
-To-dos are your own list. Each item can have a reminder time, and can point to a page. To-dos need an account. If you can read a space, you can set reminders for yourself on its pages. If you use the app without signing in, see [To-dos with reminders](without-account.md#to-dos-with-reminders).
+To-dos are your own list.
+
+Each item can have a reminder time, and can point to a page. To-dos need an account. If you can read a space, you can set reminders for yourself on its pages.
 
 Your to-dos and reminders are yours alone. Other members of a space do not see them, and the app gives administrators no way to view the to-dos of another person. They are not written into pages.
 

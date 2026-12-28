@@ -4,7 +4,9 @@ title: Organize pages
 
 [简体中文](../zh-CN/organize.md)
 
-Sort pages with folders, tags, and sources, and keep what you use often close with favorites and pins. To organize or delete pages, you must be able to edit the [space](spaces.md). Members who can only read can still add favorites. If an option described below is missing, you can probably only read, or the space is over a usage limit. Over a limit, you can still delete pages. See [A space cannot be edited](spaces.md#a-space-cannot-be-edited).
+Sort pages with folders, tags, and sources, and keep what you use often close with favorites and pins.
+
+To organize or delete pages, you must be able to edit the [space](spaces.md). Members who can only read can still add favorites. If an option described below is missing, you can probably only read, or the space is over a usage limit. Over a limit, you can still delete pages. See [A space cannot be edited](spaces.md#a-space-cannot-be-edited).
 
 Below, “the menu” of a page or folder in a list opens as follows: on a computer, right-click it or press “More actions” (⋯) at the end of the row; on a phone, press ⋯ or touch and hold the row. Folders in the sidebar have a menu too: right-click, or touch and hold.
 

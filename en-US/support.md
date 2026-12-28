@@ -56,6 +56,6 @@ Use “Report”, not feedback, for content that breaks the rules. See [How to r
 
 ## “Send feedback” is missing
 
-You may not be signed in, or feedback is turned off on your server or in your organization. Pages without an account have neither “Send feedback” nor “Contact”. Write to the administrator directly.
+You may not be signed in, or feedback is turned off on your server or in your organization. Write to the administrator directly.
 
 Related pages: [Your account](accounts.md), [Use PetalBook without a connection](devices.md), [Storage on your device](device-storage.md).
