@@ -34,7 +34,7 @@ Links to the pages keep working after a move or a rename. You can only move with
 
 **Deleted content cannot be brought back in the app. There is no trash.** The page files remain in the Git history of the space (the record of its files), but the app has no way to restore a deleted page. Drafts that were not saved as a version, including those of other people, are deleted too, and are not in the history.
 
-To keep a copy, first save the page as a version, then open it and choose “Export…” in the ⋯ menu. For a folder, choose “Export folder…” in its menu. Exports do not include drafts. Your organization may not allow exports.
+To keep a copy, first save the page as a version, then open it, choose “Share…” in the ⋯ menu, and choose “Send a copy”. For a folder, choose “Export folder…” in its menu. Exports do not include drafts. Your organization may not allow exports.
 
 - **One page**: open it, choose “Delete page…” in the ⋯ menu, and press “Delete”.
 - **A page or folder in a list**: choose “Delete…” in its menu and press “Delete”.

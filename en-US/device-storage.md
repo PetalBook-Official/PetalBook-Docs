@@ -22,6 +22,7 @@ Kinds you can clear are listed under “Cache”, the others under “Kept on th
 | “Recently opened pages” | Pages kept for reading offline. Cache |
 | “Kept spaces” | Text of the spaces kept on this device |
 | “Changes only on this device” | What is not on the server |
+| “Content left by other accounts” | What other accounts that signed in here left on this device. See [Content left by other accounts](#content-left-by-other-accounts) |
 
 The app itself, its updates, and files you saved are not counted.
 
@@ -38,7 +39,8 @@ The size on the button is an estimate, and the ring also counts things that clea
 - changes that are not sent, drafts included
 - the attachments of a space that has something not sent, or that the server no longer provides to you
 - an opened page with text that is not sent
-- kept spaces, which are not cache
+- kept spaces and pages made without an account, which are not cache
+- content left by other accounts, which has a button of its own
 
 Send your changes first, then clear the cache again. To send, connect to the internet and keep the app open.
 
@@ -58,6 +60,17 @@ The “Spaces” list shows the largest first. If there are more than 5, press �
 
 **For a kept space**, press “Remove” to take it off this device. Its pages and attachments stay on the server, but you can no longer open it without a connection. If it has changes that are not sent, you cannot remove it here. Press “View changes” to see them. Connect to the internet, and remove the space when they have been sent. A space that is no longer shared with you, or that the server no longer provides, cannot be removed here either; the app explains why. If it holds changes that can no longer be sent, press “Save as files”.
 
+## Content left by other accounts
+
+When someone signs out, content that was not sent can stay on the device. It is shown only to that person, after they sign in here again. If there is such content from accounts other than yours, “Other accounts” shows “Content left by other accounts” and its size. The app does not say whose it is.
+
+**Clearing deletes the changes these accounts have not sent. They cannot be recovered.** Content on the server is not affected. If one of the accounts is yours, sign in with it first to send its changes.
+
+1. Under “Other accounts”, press “Clear content”.
+2. Press “Delete” to confirm.
+
+If you see “Some content could not be cleared. Try again later.”, the rest is still on the device. For what happens to your own content when you sign out, see [Sign out](devices.md#sign-out).
+
 ## When your device is full
 
 Saving, adding files, and creating may be refused. Reading, exporting, and deleting still work.
@@ -65,7 +78,7 @@ Saving, adding files, and creating may be refused. Reading, exporting, and delet
 1. Keep the open page open. Copy any text the app says is not saved.
 2. Open “Settings” > “Storage” and press “Clear cache” under “This device”.
 3. Remove kept spaces you do not need offline.
-4. Free up room in the settings of your device, for example by removing other apps or large files. Do not delete PetalBook or clear its data: this deletes unsent changes.
+4. Free up room in the settings of your device, for example by removing other apps or large files. Do not delete PetalBook or clear its data: this deletes unsent changes and pages made without an account.
 5. Go back to the page, press the save state icon at the top, and press “Try again” or “Try now”.
 
 Related pages: [Use PetalBook without a connection](devices.md), [Get help and send feedback](support.md).
