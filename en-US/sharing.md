@@ -6,7 +6,7 @@ title: Sharing and members
 
 To use a set of notes with other people, create a [shared space](spaces.md#create-a-shared-space) and make them members.
 
-A personal space cannot have members. To let someone see only one page, see [Share a single page](#share-a-single-page).
+A personal space cannot have members. To let someone see only one page, see [Share a single page](#share-a-single-page). To send a page or save content from another app, see [Send a copy of a page](#send-a-copy-of-a-page) and [Save content from other apps](#save-content-from-other-apps).
 
 To add, invite, or remove members, or to change their roles, you must be an owner of the space or have a role that includes managing members. Everyone who can read the space can see the list of members.
 
@@ -83,7 +83,7 @@ After that:
 - The person can still open pages that were shared with them by name. To end that, see [Share a single page](#share-a-single-page).
 - What they saved to pages stays in the space.
 - Drafts of theirs that were not yet saved as a version are not written to the page and are not deleted. They are saved to the page only if the person can edit the space again.
-- When an administrator exports the space, the text of these drafts is left out, but attachments used in them can be included.
+- When an administrator exports the space, the text of these drafts and the attachments that only they use are left out. If the export includes the full history, the attachments are in it.
 
 To leave a space yourself, see [Leave a space](spaces.md#leave-a-space).
 
@@ -91,7 +91,7 @@ To leave a space yourself, see [Leave a space](spaces.md#leave-a-space).
 
 You can share one page with certain people without letting them see the rest of the space. This also works for pages in your personal space. You must be allowed to manage members.
 
-1. Open the page and press “Share” at the top right. On a phone, you may see only its icon. If there is no icon, choose “Share…” in “More actions” (⋯) at the top right.
+1. Open the page and press “Share” at the top right. On a phone, you may see only its icon. If there is no icon, choose “Share…” in “More actions” (⋯) at the top right. Stay on “Share a link”.
 2. Press “Add people by name, email, or username”, then find and select the person. In a space of an organization, you can find members of the organization by name. For others, enter the whole username starting with @, or the whole email address.
 3. Under “Access”, choose “Can read” (the default) or “Can edit”, then press “Share”.
 
@@ -100,6 +100,70 @@ People added by name or username see an update in Activity and can open the page
 To end the access, open “Share” again, press the person’s access, choose “Remove access…”, and confirm. For an invitation that is not accepted yet, choose “Withdraw invitation”.
 
 An administrator can forbid sharing with people outside the organization, or let them only read.
+
+## Share a page with a link
+
+Open “Share” and stay on “Share a link”. “General access” decides who can open the page besides the people you added:
+
+| Choice | Who can open the page |
+| --- | --- |
+| “Only people with access” | Members of the space and people added to the page |
+| “Everyone in …” | Everyone in the organization of the space |
+| “Anyone signed in with the link” | Anyone with an account on this server who has the link |
+| “Anyone with the link” | Anyone who has the link, without signing in. They can only read |
+
+Only people who manage the space can choose the two kinds of link. An administrator can limit the choices.
+
+Press “Copy link” to copy the address. Where your device can pass content to other apps, “Send link” is there too (see the table in the next section). Copying or sending the address does not change who can open the page.
+
+For a link you can also:
+
+- set when it stops working, under “Ends”
+- press “Replace link”: the current link stops working, also for people who already opened it
+- see who opened it while signed in, and press “Block” for someone who should no longer open the page by a link
+
+**Note**: a link can be passed on. People who open the page by it can also open the files the page uses.
+
+## Send a copy of a page
+
+A copy has the page as it is now, without later changes. Open “Share” and choose “Send a copy”. Then choose what to send:
+
+- **“PDF” or “Print or save as PDF”**: laid out as it prints. If your app cannot make or print one, the choice is not there.
+- **“Markdown” or “HTML”**: the page as last saved.
+- **“Text”**: the title and the text without formatting.
+- **“Attachments”**: files used in the page, up to 20 at a time and 100 MB together.
+
+What you can do with it depends on where you use PetalBook:
+
+| Where | Link | Copy |
+| --- | --- | --- |
+| Android app | “Send link” opens the share sheet of the system | “Send” passes a PDF, a Markdown or HTML file, text, or attachments to another app. Markdown and HTML can also be downloaded |
+| Browser that can open the share sheet of the system | “Send link” | “Send” passes text. Markdown and HTML are downloaded. For a PDF, press “Open print view” |
+| Other browsers, the computer app, and the iPhone app | “Copy link” | Markdown and HTML are downloaded. For a PDF, press “Open print view”, if it is there |
+
+If your organization does not allow exporting from the space, “Send a copy” shows only “Your organization does not allow exporting from this space.” You then cannot send, download, or print the page. You can still share a link. A page that you can open only because it was shared with you by a link or by name cannot be sent as a copy.
+
+For folders and whole spaces, see [Export and print](export.md).
+
+## Save content from other apps
+
+In the Android app, you can save text, links, pictures, and other files from another app in PetalBook. The iPhone app and the computer app do not offer this.
+
+1. In the other app, choose to share, then choose PetalBook.
+2. Check the content. You can add text or remove files.
+3. Under “Save to”, choose where it goes:
+   - “Drop area”: for you only, and deleted after some time unless pinned. See [Drop area](drop-area.md).
+   - “Inbox of …”: a new page in the inbox of a space.
+   - “Choose a folder…”: a new page in a folder of your choice. Folders you used lately are listed too.
+4. Press “Save”.
+
+At first, files go to the drop area, and text and links to the inbox of your personal space. After that, PetalBook suggests your last choice. In a shared space, other members can see what you save.
+
+- **Not now**: press “Not now” to decide later. The content stays on your device, and Home shows “Shared content not saved yet”.
+- **Without a connection**: press “Save” as usual. The content stays on your device and is sent when there is a connection.
+- **Not signed in**: the content stays on your device. Sign in to save it.
+
+You can share up to 20 files at a time, each up to 100 MB and together up to 250 MB. A space can have a lower limit and may not take every [type of file](attachments.md#which-files-you-can-add). The app then says so, and you can remove the file or choose another place. The drop area takes text up to 20,000 characters.
 
 ## Add a group to a space
 
@@ -119,4 +183,4 @@ If you administer a group, “Settings” also has “Groups”, where you can s
 
 **Note**: here, “Remove” and “Leave this group” take effect at once, without asking. The access the person had through the group ends.
 
-Related pages: [Spaces](spaces.md), [Activity](notifications.md), [Accounts](accounts.md).
+Related pages: [Spaces](spaces.md), [Export and print](export.md), [Activity](notifications.md), [Accounts](accounts.md).

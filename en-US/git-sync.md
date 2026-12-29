@@ -41,7 +41,7 @@ A space kept in the organization’s or the site’s storage must first be moved
 
 3. Choose from the list, or enter `owner/name`, then finish the steps.
 
-When you create a new space, you can also choose “Sync to GitHub” under “Where it is stored”. Enter the “Owner” and “Name on GitHub”; “Private” is selected at first.
+When you create a new space, you can also choose “Sync to GitHub” under “Where it is stored”. Enter the “Owner” and “Name on GitHub”; “Private” is selected at first. By default, attachments go to a second repository, see [Store attachments separately](#store-attachments-separately).
 
 ## Check the sync status
 
@@ -91,12 +91,18 @@ If the branch no longer contains what the server last synced, the space is pause
 
 ## Store attachments separately
 
-After a space is connected to a repository, attachments can have a repository of their own, so that the main one stays small. An administrator may have fixed this setting.
+Attachments can have a repository of their own, so that the main one stays small. An administrator may have fixed this setting.
+
+**A new space** that you create with “Sync to GitHub” does this by default: “Sync attachments to a place of their own” is selected, and a second repository is created, named after the first with `-assets` at the end. Clear the checkbox to keep attachments with the pages. If the site has a bucket for attachments, you choose under “Where attachments go” instead.
+
+**A space that you connect to a repository of your own** keeps its attachments in that repository until you connect a second one:
 
 1. Under “Sync”, press “Attachments”.
 2. Enter the “Repository address” and a “Token”, then press “Connect”.
 3. To move files already in the space, press “Move existing attachments”, then “Move attachments”.
 
-To go back, use “Move attachments back into the space”. When the attachment repository cannot be reached, attachments that are not cached show a placeholder, and uploads wait.
+You can go on using the space during the move. If the connection drops, the move goes on by itself after a short time, from where it stopped, also after a restart of the server. If it still makes no progress after several tries, or if the token is refused, you see “The move failed”. Fix the cause and press “Try again”. Files that were already copied are not copied again.
+
+To go back, use “Move attachments back into the space”. This does not go on by itself after a failure: press “Try again”. After a move, it may be some time before attachments can be moved again. When the attachment repository cannot be reached, attachments that are not cached show a placeholder, and uploads wait.
 
 Related pages: [Spaces](spaces.md), [Images and attachments](attachments.md), [Troubleshooting](troubleshooting.md#a-space-cannot-be-edited-or-synced).

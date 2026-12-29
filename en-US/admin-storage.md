@@ -4,9 +4,9 @@ title: Manage storage
 
 [简体中文](../zh-CN/admin-storage.md)
 
-This page explains how administrators check storage use, set limits, and choose where spaces and attachments are stored.
+This page explains how administrators check storage use, set limits, choose which files can be attached, and choose where spaces and attachments are stored.
 
-Open “Administration” > “Storage & sync”. Site administrators can do everything on this page. Organization administrators see the usage of their organization, connect its GitHub, choose where its new spaces go, and move its spaces.
+Open “Administration” > “Storage & sync”. Some steps are under “Administration” > “Settings”. Site administrators can do everything on this page. Organization administrators see the usage of their organization, connect its GitHub, choose where its new spaces and their attachments go, choose which files can be attached, and move its spaces.
 
 ## Check storage use
 
@@ -26,6 +26,25 @@ For each person, set the values under “Settings” > “Limits”:
 
 To change one person's limits, open “Usage” and press “Edit limits”. A site administrator sets the totals of an organization (people, spaces, disk, and pages) in “Organizations”, on the organization's “Plan and rules” tab. What happens at a limit is described in [Usage and limits](usage.md).
 
+## Choose which files can be attached
+
+1. Open “Settings” > “Storage” and find “Allowed attachment types”.
+2. Choose a value:
+
+| Value | What can be attached |
+| --- | --- |
+| “All types” | Any file, also one without an extension |
+| “Only what a page can show” (default) | Pictures, audio, video, PDF, and plain text (.txt) |
+| “Custom list” | The types you select. Press “Edit list”, select types or enter extensions under “Other types”, and press “Done”. At most 100 types |
+
+3. Save the settings.
+
+The value of the site applies to personal spaces and other spaces that belong to no organization, and to organizations that have not set their own. An organization administrator can set another value for the organization. By default any value is possible. A site administrator can use “Can lower levels change it” to allow only stricter values, or none.
+
+The rule applies to everyone, administrators included, and to files added from then on. Existing attachments stay usable. The drop area and files that arrive through a connected Git repository are not affected. For what people see, see [Which files you can add](attachments.md#which-files-you-can-add).
+
+**Note**: unless all types are allowed, the server also refuses some files whose content clearly does not match the extension. This is not a protection against harmful files.
+
 ## Connect your organization's GitHub
 
 The site must have a GitHub App set up under “Connections”.
@@ -43,6 +62,18 @@ The organization's spaces then sync only through this installation, never throug
 3. Under “Settings” > “Storage”, set “Where new spaces may sync” to “The organization's own storage”.
 
 Each new space gets a private repository. Existing spaces do not move by themselves.
+
+## Choose where attachments of new spaces go
+
+Under “Settings” > “Storage”, set “Where attachments go”. The site and each organization can have a value. It applies when a new space is synced to a platform such as GitHub.
+
+| Value | Where the attachments are |
+| --- | --- |
+| “In a separate attachments repository” (default) | In a second repository, named after the first with `-assets` at the end. The space itself stays small |
+| “In the space's own repository” | Together with the pages |
+| “In the site's bucket” | In the [bucket](#keep-attachments-in-a-bucket), if one is set up |
+
+Existing spaces do not change. Their owners can [move the attachments](git-sync.md#store-attachments-separately).
 
 ## Change where existing spaces are stored
 

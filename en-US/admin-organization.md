@@ -89,9 +89,13 @@ Feedback is kept for 365 days.
 
 ## Change the organization's settings
 
-1. Open “Settings” and choose a tab, such as “Features”, “Limits”, “Access”, or “People”.
-2. Change the values and press “Save”.
+1. Open “Settings” and choose a tab, such as “Features”, “Limits”, “Access”, “Storage”, or “People”.
+2. Change the values and press “Save N” (N is the number of changes).
 
-A setting the site has locked cannot be changed, and some can only be made stricter. The organization's logo is under “People” (PNG, JPEG, WebP, or GIF, at most 1 MB). Only a site administrator can rename, disable, or delete an organization.
+A setting with “Use the value of the level above” turned on follows the site. A setting the site has locked cannot be changed, and some can only be made stricter.
+
+Under “Storage”, “Allowed attachment types” decides which files people can add to the organization's spaces. By default these are the types a page can show. See [Choose which files can be attached](admin-storage.md#choose-which-files-can-be-attached).
+
+The organization's logo is under “People” (PNG, JPEG, WebP, or GIF, at most 1 MB). Only a site administrator can rename, disable, or delete an organization.
 
 Related pages: [Sign-in, addresses, and mail for an organization](admin-sign-in.md), [Roles and permissions](permissions.md), [Organizations](organizations.md).
