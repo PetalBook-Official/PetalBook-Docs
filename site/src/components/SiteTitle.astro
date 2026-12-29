@@ -2,8 +2,10 @@
 // In the page itself, not as files: a file is drawn a moment later on every page.
 import light from '../../public/brand/logo-light.svg?raw'
 import dark from '../../public/brand/logo-dark.svg?raw'
+import { homeOf } from '../../tools/addresses.mjs'
 const zh = Astro.locals.starlightRoute.lang?.startsWith('zh')
 ---
-<a href={Astro.locals.starlightRoute.siteTitleHref} class="pb-brand">
-  <span class="pb-is-light" set:html={light} /><span class="pb-is-dark" set:html={dark} /><span class="pb-part">{zh ? '文档' : 'Docs'}</span>
-</a>
+<div class="pb-brand">
+  <a class="pb-logo" href={homeOf(zh ? 'zh-CN' : 'en-US')} aria-label={zh ? 'PetalBook 网站主页' : 'PetalBook home page'}><span class="pb-is-light" set:html={light} /><span class="pb-is-dark" set:html={dark} /></a>
+  <a class="pb-part" href={Astro.locals.starlightRoute.siteTitleHref}>{zh ? '文档' : 'Docs'}</a>
+</div>

@@ -2,6 +2,7 @@
 import { existsSync, globSync, readFileSync } from 'node:fs'
 import GithubSlugger from 'github-slugger'
 import { addressOf, isElsewhere, isMissing, navigation, pagesOf, site } from './docs.mjs'
+import { homeOf } from './addresses.mjs'
 
 const problems = []
 const headings = (text) => [...text.replace(/^```[\s\S]*?^```/gm, '').matchAll(/^(#{2,6}) (.+)$/gm)]
@@ -38,7 +39,7 @@ for (const { language, pages } of all) {
 }
 
 // Every link of the built pages. On the official site, only the pages that belong there.
-const others = new Set(site.languages.flatMap((l) => Object.keys(site.elsewhere).filter((name) => !isMissing(name)).map((name) => addressOf(l, name))))
+const others = new Set(site.languages.flatMap((l) => [site.address + homeOf(l.code), ...Object.keys(site.elsewhere).filter((name) => !isMissing(name)).map((name) => addressOf(l, name))]))
 const built = new Map(globSync('dist/**/*.html').map((f) => {
   const html = readFileSync(f, 'utf8')
   return ['/' + f.slice(5).replace(/index\.html$/, ''), { html, ids: new Set([...html.matchAll(/\sid="([^"]*)"/g)].map((m) => m[1])) }]

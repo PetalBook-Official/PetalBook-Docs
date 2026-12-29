@@ -45,10 +45,13 @@ body { font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiase
 
 /* Top bar */
 header.header { background: color-mix(in srgb, var(--paper) 94%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); padding-block: 0; }
-.pb-brand { display: inline-flex; align-items: center; gap: 0.625rem; min-height: var(--control); color: var(--ink); font-size: 1rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
-.pb-brand > span:not(.pb-part) { display: flex; }
+.pb-brand { display: inline-flex; align-items: center; white-space: nowrap; }
+.pb-brand a { display: inline-flex; align-items: center; min-height: var(--control); border-radius: var(--round-small); color: var(--ink); text-decoration: none; }
+.pb-logo { padding-inline-end: 0.3125rem; }
+.pb-logo > span { display: flex; }
 .pb-brand svg { flex: none; width: auto; height: 1.625rem; }
-.pb-part { position: relative; top: 1px; font-size: 1rem; line-height: 1.625rem; color: var(--ink-soft); font-weight: 400; }
+.pb-brand .pb-part { position: relative; top: 1px; padding-inline: 0.3125rem; font-size: 1rem; line-height: 1.625rem; color: var(--ink-soft); font-weight: 400; }
+.pb-home { display: inline-flex; align-items: center; min-height: var(--control); padding-inline: 0.75rem; border-radius: var(--round); color: var(--ink); font-size: 0.9375rem; text-decoration: none; white-space: nowrap; transition: background-color var(--fast) ease-out; }
 .pb-bar { display: grid; grid-template-columns: minmax(max-content, 1fr) minmax(8rem, 24rem) minmax(max-content, 1fr); align-items: center; gap: 1rem; height: var(--bar, 100%); }
 .pb-bar > .pb-brand { justify-self: start; }
 .pb-find site-search { width: 100%; }
@@ -213,7 +216,7 @@ h1#_top { margin-top: 0.375rem; font-size: clamp(1.75rem, 1.35rem + 1.6vw, 2.375
 @media (hover: hover) {
   .pb-areas a:hover, .pb-area li a:not([aria-current]):hover { color: var(--ink); }
   .pb-open-product:hover { background: color-mix(in oklch, var(--brand) 88%, var(--ink)); }
-  .pb-drop summary:hover, .pb-area summary:hover, .pb-menu:hover, .pb-panel :is(a, button):hover, .pb-area li a:not([aria-current]):hover, .pagination-links a:hover, button[data-open-modal]:hover { background: var(--touch); }
+  .pb-drop summary:hover, .pb-area summary:hover, .pb-menu:hover, .pb-home:hover, .pb-panel :is(a, button):hover, .pb-area li a:not([aria-current]):hover, .pagination-links a:hover, button[data-open-modal]:hover { background: var(--touch); }
   .right-sidebar-panel starlight-toc a:hover { color: var(--ink); }
   .pagination-links a:hover { border-color: var(--line); }
   #starlight__search :is(.pagefind-ui__result-title:not(.pagefind-ui__result-nested *), .pagefind-ui__result-nested):hover { background: var(--touch) !important; }
@@ -224,10 +227,10 @@ h1#_top { margin-top: 0.375rem; font-size: clamp(1.75rem, 1.35rem + 1.6vw, 2.375
 }
 
 /* Motion, as in the app. Nothing waits for it, and with reduced motion there is none. */
-.pb-drop summary, .pb-menu, .pb-panel :is(a, button), .pb-area :is(a, summary), .pb-open-product, .pagination-links a, button[data-open-modal] {
+.pb-drop summary, .pb-menu, .pb-home, .pb-panel :is(a, button), .pb-area :is(a, summary), .pb-open-product, .pagination-links a, button[data-open-modal] {
   -webkit-tap-highlight-color: transparent; transition: background-color var(--press) ease-out, color var(--press) ease-out, border-color var(--press) ease-out, translate var(--press) ease-out;
 }
-:is(.pb-drop summary, .pb-menu, .pb-panel :is(a, button), .pb-area :is(a:not([aria-current]), summary), .pagination-links a, button[data-open-modal]):active { background: var(--touch); transition-duration: 0ms; }
+:is(.pb-drop summary, .pb-menu, .pb-home, .pb-panel :is(a, button), .pb-area :is(a:not([aria-current]), summary), .pagination-links a, button[data-open-modal]):active { background: var(--touch); transition-duration: 0ms; }
 :is(.pagination-links a, button[data-open-modal], .pb-open-product):active { translate: 0 1px; }
 ::view-transition { pointer-events: none; }
 
