@@ -1,0 +1,5 @@
+---
+import { homeOf } from '../../tools/addresses.mjs'
+const zh = Astro.locals.starlightRoute.lang === 'zh-CN'
+---
+<a class="pb-home" href={homeOf(zh ? 'zh-CN' : 'en-US')}>{zh ? '网站主页' : 'Home page'}</a>
