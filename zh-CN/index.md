@@ -31,6 +31,7 @@ PetalBook 是一个笔记应用，可以写自己的笔记，也可以和他人�
 - [账号](accounts.md)：注册、登录、找回密码、删除账号
 - [空间](spaces.md)：新建、切换和退出空间
 - [基本概念](concepts.md)：常见的词是什么意思
+- [整理个人笔记](guide-personal-notes.md)：记下、整理和查找自己的笔记
 
 **写作和整理**
 
@@ -46,6 +47,7 @@ PetalBook 是一个笔记应用，可以写自己的笔记，也可以和他人�
 **协作和提醒**
 
 - [共享与成员](sharing.md)：邀请他人，分享单个页面
+- [建立团队知识库](guide-team-wiki.md)：为团队建立共享空间
 - [组织](organizations.md)：加入、切换和离开组织
 - [角色与权限](permissions.md)：各角色能做什么
 - [待办和提醒](todos.md)：记下要做的事，按时提醒
@@ -57,10 +59,12 @@ PetalBook 是一个笔记应用，可以写自己的笔记，也可以和他人�
 - [历史版本和找回内容](history.md)：查看和恢复旧版本
 - [导入 Markdown](import.md)：把已有的文件导入为页面
 - [导出和打印](export.md)：下载页面、文件夹或整个空间
+- [与 Git 仓库同步](git-sync.md)：把空间的文件同步到自己的仓库
 
 **设置和设备**
 
 - [设置](settings.md)：外观、语言、编辑器和空间设置
+- [API 令牌和 MCP](api-and-mcp.md)：让其他程序使用你的笔记
 - [用量和上限](usage.md)：查看用量，处理超出上限
 - [键盘快捷键](shortcuts.md)：在电脑上更快地操作
 - [没有网络时使用 PetalBook](devices.md)：离线阅读和编辑

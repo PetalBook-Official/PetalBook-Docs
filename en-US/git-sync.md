@@ -1,22 +1,102 @@
 ---
 title: Sync with a Git repository
-draft: true
 ---
 
 [简体中文](../zh-CN/git-sync.md)
 
+This page explains how to keep the files of a space in step with a Git repository of your own.
+
+Sync works both ways. Changes saved in PetalBook are sent to the repository, and changes made in the repository come back. The repository holds pages as Markdown files in folders, attachments under `assets/`, and space settings in `.petalbook/`. Drafts not yet saved as a version and empty folders are not written.
+
+Only an owner of the space can set this up, under “Space settings” > “Sync”. A personal space can be connected too.
+
 ## Connect a repository
+
+1. Open “Sync”. Press “Change” and choose “Your own repository”.
+2. Follow the steps and press “Next” after each. The repository can be empty or already have content.
+3. Choose how PetalBook signs in:
+
+| Way | What you do |
+| --- | --- |
+| “SSH deploy key” | Press “Generate deploy key”, add the public key to the repository as a deploy key, and tick “Allow write access” |
+| “HTTPS token” | Create a token that can read and write this repository, and enter it (the “Username” can usually be left empty) |
+| “GitHub” | Offered if the server has GitHub set up; see below |
+
+4. Enter the “Repository address” (an `https://` or SSH address without a password) and the “Branch” (empty means `main`).
+5. Press “Connect”. A long connection continues in the background, and you can leave the page.
+
+If you know the values, choose “Advanced: fill in directly”. An administrator may allow only some hosts.
+
+A space kept in the organization’s or the site’s storage must first be moved to “This server”. After a move, it may be some time before the space can be moved again. If attachments are stored separately, move them back into the space first.
 
 ## Connect through GitHub
 
+1. Open “Settings” > “Connected accounts” and press “Connect GitHub”. Install and authorize the App on GitHub.
+2. In the setup steps of the space, choose “GitHub” and then the access:
+
+| Access | Meaning |
+| --- | --- |
+| “The GitHub App” | Uses the App installed where the repository is; it does not depend on one person staying connected |
+| “My GitHub connection” | Syncs as you; it stops if you disconnect, lose the right to manage the space, or the connection expires |
+
+3. Choose from the list, or enter `owner/name`, then finish the steps.
+
+When you create a new space, you can also choose “Sync to GitHub” under “Where it is stored”. Enter the “Owner” and “Name on GitHub”; “Private” is selected at first.
+
 ## Check the sync status
+
+The card under “Sync” shows where the space is stored and when it last synced. Press “Manage” for the state, the address and branch, and “Sync now”.
+
+| State | Meaning |
+| --- | --- |
+| “OK” | Sync works |
+| “Unreachable” | The repository cannot be reached |
+| “Paused” | The history of the repository was rewritten |
+| “Problem” | Something needs your action |
+
+Changes made elsewhere arrive at once when the host notifies the server, and otherwise in about a minute. If you and someone else changed the same page, it is handled like any [editing conflict](editor.md#resolve-an-editing-conflict).
 
 ## Disconnect
 
+1. Press “Manage”, then “Disconnect”.
+2. Confirm with “Disconnect”.
+
+The space is then kept on the server only, with its pages and history. The saved token or key is deleted, and the repository is not touched. A repository provided by the organization’s or the site’s storage cannot be disconnected this way. It may also be refused if an administrator requires a repository. If attachments are stored separately, first move them back into the space and disconnect their repository.
+
 ## The space and the repository both have content
+
+| Situation | Result |
+| --- | --- |
+| The repository is empty | The history of the space is sent to it |
+| The space never had a page or folder | It takes the content of the repository |
+| One history contains the other | The older side catches up |
+| Each has its own content | The connection is refused and nothing changes |
+
+PetalBook does not merge two separate histories. In the last case, create a new space and connect that one to the repository.
 
 ## The remote is unreachable or reports an error
 
+**Unreachable**: your changes are kept as drafts on the server, and are written and sent when the repository is back. Until then, saving versions, creating, moving, and deleting fail.
+
+**Problem**: common causes are an expired token or one without permission, a deleted deploy key, a changed host key, or, with GitHub, access that has ended. Fix the cause, for example by connecting GitHub again or changing “Edit connection settings”, then press “Sync now”. The space can still be read, and drafts are kept.
+
 ## The remote history was rewritten
 
+If the branch no longer contains what the server last synced, the space is paused: it is read only, and drafts are still saved. Choose one:
+
+- Restore the old history in the repository, then press “Sync now”.
+- Press “Accept the remote’s history”, then “Accept”.
+
+**Note**: accepting removes from the space the commits (saved changes) that are on the server but not in the repository. Drafts are kept; where the page changed, you choose which copy to keep when you open it.
+
 ## Store attachments separately
+
+After a space is connected to a repository, attachments can have a repository of their own, so that the main one stays small. An administrator may have fixed this setting.
+
+1. Under “Sync”, press “Attachments”.
+2. Enter the “Repository address” and a “Token”, then press “Connect”.
+3. To move files already in the space, press “Move existing attachments”, then “Move attachments”.
+
+To go back, use “Move attachments back into the space”. When the attachment repository cannot be reached, attachments that are not cached show a placeholder, and uploads wait.
+
+Related pages: [Spaces](spaces.md), [Images and attachments](attachments.md), [Troubleshooting](troubleshooting.md#a-space-cannot-be-edited-or-synced).
