@@ -11,9 +11,9 @@ const zh = Astro.locals.starlightRoute.lang === 'zh-CN'
 const areas = areasOf(Astro.locals.starlightRoute)
 ---
 <div class="pb-bar">
-  <SiteTitle />
+  <div class="pb-left"><SiteTitle /><div class="pb-language print:hidden"><LanguageSelect /></div></div>
   <div class="pb-find print:hidden"><Search /></div>
-  <div class="pb-right print:hidden"><HomePage /><ThemeSelect /><LanguageSelect />{site.product && <OpenProduct />}</div>
+  <div class="pb-right print:hidden"><HomePage />{site.product && <OpenProduct />}<ThemeSelect /></div>
 </div>
 <nav class="pb-areas print:hidden" aria-label={zh ? '分类' : 'Areas'}>
   {areas.map((a) => <a href={a.sections[0].links[0].href} aria-current={a.isCurrent ? 'true' : undefined}>{a.label}</a>)}
