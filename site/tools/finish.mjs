@@ -73,7 +73,9 @@ for (const [weight, name] of [[400, '400Regular'], [500, '500Medium'], [600, '60
 // Only the scripts of this build may run. The search needs WebAssembly.
 const inline = new Set(pages.flatMap((p) => [...p.matchAll(/<script(?![^>]*\ssrc=)[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]).filter(Boolean)))
 const hashes = [...inline].map((s) => `'sha256-${createHash('sha256').update(s).digest('base64')}'`)
-const policy = ["default-src 'self'", `script-src 'self' 'wasm-unsafe-eval' ${hashes.join(' ')}`, "style-src 'self' 'unsafe-inline'", "img-src 'self' data:",
+// The host of the site adds its own statistics to every page. What they send goes to this address, under /cdn-cgi/.
+const statistics = 'https://static.cloudflareinsights.com/beacon.min.js/'
+const policy = ["default-src 'self'", `script-src 'self' 'wasm-unsafe-eval' ${statistics} ${hashes.join(' ')}`, "style-src 'self' 'unsafe-inline'", "img-src 'self' data:",
   "object-src 'none'", "base-uri 'none'", "form-action 'none'", "frame-ancestors 'none'"].join('; ')
 const line = `  Content-Security-Policy: ${policy}`
 if (line.length > 2000) throw new Error(`The policy has ${line.length} characters; the host takes 2000 in a line.`)
