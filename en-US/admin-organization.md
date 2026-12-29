@@ -1,24 +1,97 @@
 ---
 title: Manage an organization
-draft: true
 ---
 
 [简体中文](../zh-CN/admin-organization.md)
 
+This page explains how organization administrators manage members, groups, roles, spaces, and settings.
+
+Organization administrators can do everything here; site administrators can also do it for any organization. Choose “Administration” in the account menu at the bottom of the sidebar, or under “Me” on a phone. You manage members' memberships only: accounts, and personal spaces, belong to the people themselves.
+
 ## Invite and add people
+
+1. Open “Users” > “Invites” and press “Add”.
+2. To invite one person, choose “Invite link”, set the “Role” and “Days valid” (1 to 30, 7 by default), and press “Create invite”.
+3. To add many people, choose “Import CSV”. The columns are email or username, role, name, and groups (separate several with semicolons). Press “Check”, then “Add”.
+
+A link works once and is shown only once. People who already have an account are put into the groups; a new email address is invited. Invitations from a CSV file are sent by email if mail is set up; otherwise, copy each link and send it yourself. You can revoke an open invitation in the list.
 
 ## Review requests to join
 
+People can ask to join when “New members wait for an administrator” is on (off by default), or when a [verified email domain](admin-sign-in.md#claim-and-verify-an-email-domain) requires approval.
+
+1. Open “Settings” > “Sign-in” and find “Requests to join”.
+2. Press “Approve” or “Deny”.
+
+The “Users” page shows how many people are waiting. A denied person is told by email.
+
 ## Change roles, suspend, and remove members
+
+On “Users” > “Members”:
+
+- Change the role in the list: administrator, member, or viewer. See [Roles and permissions](permissions.md#organization-roles).
+- Choose “Suspend” in the member's menu to stop their access for a time, and “Lift the suspension” to restore it.
+- Choose “Remove…” to take them out of the organization. They lose their places in its spaces and groups; their account and personal content stay.
+
+**Note**: before you remove someone, read what the dialog says. Spaces that only they are in go to the recycle bin unless you give them to someone else. The last administrator cannot be removed.
 
 ## Give access with groups
 
+A group is added to a shared space with one role, like a person.
+
+1. Open “Groups” and press “New group”.
+2. Enter a name and choose the source: “Local group” or “Synced group”. The source cannot be changed later.
+3. For a local group, open it and press “Add people”. You can choose “Make administrator” for a member of the group, who can then add and remove its people.
+
+A synced group gets its people from single sign-on. Deleting a group ends at once the access it gave; people, spaces, and drafts are kept.
+
 ## Create custom roles
+
+“Roles” appears when custom roles are turned on.
+
+1. Choose “Organization roles” or “Space roles”, and press “New role”.
+2. Name the role and select its permissions.
+3. Give an organization role through “Holders…”, to members or groups. Choose a space role when you add someone to a space.
+
+Deleting a role takes its permissions from everyone who holds it and cannot be undone.
 
 ## Manage, delete, and restore spaces
 
+Open “Spaces” and use the menu of a space:
+
+| Action | What it does |
+| --- | --- |
+| “Transfer ownership…” | The new owner takes over; the previous owners become editors |
+| “Disable” | Nobody can open or change the space; drafts are kept |
+| “Take public pages down…” | The space's public pages stop being served |
+| “View contents…” | See [View a space you are not a member of](admin-approvals-and-audit.md#view-a-space-you-are-not-a-member-of) |
+| “Export…” | See [Export spaces and user data](admin-approvals-and-audit.md#export-spaces-and-user-data) |
+| “Delete…” | Moves the space to the recycle bin |
+
+A deleted space is kept for 30 days by default. To bring it back, open “Spaces” > “Deleted” and press “Restore”. Only site administrators can purge it earlier. Personal spaces are not listed for organization administrators.
+
 ## Set up welcome pages and daily text
+
+At their first sign-in, new people can get a copy of a space in a “Getting started” folder of their personal space.
+
+1. Open “Settings” > “Welcome pages”.
+2. Choose a “Template space”. You can pick only a shared space that you can read. A template holds at most 200 pages and 50 MB of attachments.
+3. Press “Save”.
+
+A site administrator can lock one template for every organization. Under “Settings” > “Daily text”, the organization can set up interfaces and lines of its own, or borrow the site's, if the site allows it.
 
 ## Respond to feedback
 
+1. Open “Feedback” and choose an entry under “Open”.
+2. Press “Close”, and optionally write a reply. The sender sees the reply in Activity.
+
+Feedback is kept for 365 days.
+
 ## Change the organization's settings
+
+1. Open “Settings” and choose a tab, such as “Features”, “Limits”, “Access”, or “People”.
+2. Change the values and press “Save”.
+
+A setting the site has locked cannot be changed, and some can only be made stricter. The organization's logo is under “People” (PNG, JPEG, WebP, or GIF, at most 1 MB). Only a site administrator can rename, disable, or delete an organization.
+
+Related pages: [Sign-in, addresses, and mail for an organization](admin-sign-in.md), [Roles and permissions](permissions.md), [Organizations](organizations.md).

@@ -31,6 +31,7 @@ You can do this without signing in: see [Contact an administrator](support.md#co
 - [Your account](accounts.md): register, sign in, reset a password, delete the account
 - [Spaces](spaces.md): create, switch, and leave spaces
 - [Basic concepts](concepts.md): what common words mean
+- [Keep personal notes](guide-personal-notes.md): write down, sort, and find your own notes
 
 **Write and organize**
 
@@ -46,6 +47,7 @@ You can do this without signing in: see [Contact an administrator](support.md#co
 **Work together and be reminded**
 
 - [Sharing and members](sharing.md): invite people, or share one page
+- [Build a team wiki](guide-team-wiki.md): set up a shared space for a team
 - [Organizations](organizations.md): join, switch, and leave organizations
 - [Roles and permissions](permissions.md): what each role can do
 - [To-dos and reminders](todos.md): note what to do and be reminded on time
@@ -57,10 +59,12 @@ You can do this without signing in: see [Contact an administrator](support.md#co
 - [Version history and recovery](history.md): view and restore earlier versions
 - [Import Markdown](import.md): bring existing files in as pages
 - [Export and print](export.md): download a page, a folder, or a whole space
+- [Sync with a Git repository](git-sync.md): keep the files of a space in a repository of your own
 
 **Settings and devices**
 
 - [Settings](settings.md): appearance, language, editor, and space settings
+- [API tokens and MCP](api-and-mcp.md): let other programs use your notes
 - [Usage and limits](usage.md): check your usage, and what to do over a limit
 - [Keyboard shortcuts](shortcuts.md): work faster on a computer
 - [Use PetalBook without a connection](devices.md): read and write offline
