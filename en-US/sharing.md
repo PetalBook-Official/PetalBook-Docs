@@ -108,11 +108,11 @@ Open “Share” and stay on “Share a link”. “General access” decides wh
 | Choice | Who can open the page |
 | --- | --- |
 | “Only people with access” | Members of the space and people added to the page |
-| “Everyone in …” | Everyone in the organization of the space |
+| “Everyone in …” | Everyone in the organization of the space. Not there if the space belongs to no organization |
 | “Anyone signed in with the link” | Anyone with an account on this server who has the link |
 | “Anyone with the link” | Anyone who has the link, without signing in. They can only read |
 
-Only people who manage the space can choose the two kinds of link. An administrator can limit the choices.
+Only people who manage the space, usually its owners, can choose the two kinds of link. This includes you in your personal space. All choices are available by default, but an administrator can limit them.
 
 Press “Copy link” to copy the address. Where your device can pass content to other apps, “Send link” is there too (see the table in the next section). Copying or sending the address does not change who can open the page.
 

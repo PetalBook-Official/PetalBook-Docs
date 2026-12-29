@@ -39,7 +39,7 @@ The size on the button is an estimate, and the ring also counts things that clea
 - changes that are not sent, drafts included
 - the attachments of a space that has something not sent, or that the server no longer provides to you
 - an opened page with text that is not sent
-- kept spaces, which are not cache
+- kept spaces and pages made without an account, which are not cache
 - content left by other accounts, which has a button of its own
 
 Send your changes first, then clear the cache again. To send, connect to the internet and keep the app open.
@@ -78,7 +78,7 @@ Saving, adding files, and creating may be refused. Reading, exporting, and delet
 1. Keep the open page open. Copy any text the app says is not saved.
 2. Open “Settings” > “Storage” and press “Clear cache” under “This device”.
 3. Remove kept spaces you do not need offline.
-4. Free up room in the settings of your device, for example by removing other apps or large files. Do not delete PetalBook or clear its data: this deletes unsent changes.
+4. Free up room in the settings of your device, for example by removing other apps or large files. Do not delete PetalBook or clear its data: this deletes unsent changes and pages made without an account.
 5. Go back to the page, press the save state icon at the top, and press “Try again” or “Try now”.
 
 Related pages: [Use PetalBook without a connection](devices.md), [Get help and send feedback](support.md).
