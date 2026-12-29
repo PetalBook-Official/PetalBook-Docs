@@ -53,7 +53,7 @@ Public pages can also be pushed to a GitHub repository as a static site. This is
 3. Under “Publishing”, turn on “Publish to GitHub Pages” and follow the steps to fill in the repository, the branch (gh-pages by default), and an optional custom domain.
 4. Press “Check and save”.
 
-The status is shown on the same page, and “Publish now” pushes at once. **Pages pushed to GitHub stay readable in the history of that branch, even after you unpublish them.**
+The status is shown on the same page, and “Publish now” pushes at once. **Pages and attachments pushed to GitHub stay readable in the history of that branch, even after you unpublish or remove them.**
 
 ## Unpublish pages
 
