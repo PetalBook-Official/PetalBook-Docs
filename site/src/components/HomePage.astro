@@ -1,7 +1,5 @@
 ---
-import { homeOf, site } from '../../tools/addresses.mjs'
-import Icon from './Icon.astro'
+import { homeOf } from '../../tools/addresses.mjs'
 const zh = Astro.locals.starlightRoute.lang === 'zh-CN'
-// The one filled button of the bar, until there is a product to open.
 ---
-<a class={site.product ? 'pb-home' : 'pb-open-product'} href={homeOf(zh ? 'zh-CN' : 'en-US')}>{zh ? 'PetalBook 主页' : 'PetalBook home'}{!site.product && <Icon name="next" />}</a>
+<a class="pb-home" href={homeOf(zh ? 'zh-CN' : 'en-US')}>{zh ? '回到主页' : 'Back to home'}</a>
