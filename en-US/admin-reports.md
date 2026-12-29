@@ -35,7 +35,6 @@ A copy is taken when the report is sent, so the page may since have changed or b
 
 Someone with a custom role also needs the permission for the action itself.
 
-
 3. With any action, write a “Note”. The person concerned reads it.
 4. Confirm.
 

@@ -16,7 +16,7 @@ The rules apply to everything that other people can see:
 
 What only you can see, such as unpublished pages in your personal space and your drafts, is not covered by these rules.
 
-The contents of pages are not checked automatically. Review starts with a report, so please report a problem when you find one.
+Public text and names are checked against a list of words, and may be refused if they contain one that is not allowed. Apart from that, the contents of pages are not checked automatically. Review starts with a report, so please report a problem when you find one.
 
 The rules are the same on every PetalBook server. The PetalBook team runs the official server; others are run by their own operators. The people who run a server are its **site administrators**. A company or school can have an organization on a server, run by **organization administrators**. An organization may have further rules for its members.
 
