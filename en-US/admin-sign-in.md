@@ -30,7 +30,7 @@ The organization can use providers of its own, with OpenID Connect or SAML. Veri
 
 An emergency account lets an administrator back into the organization's settings when single sign-on fails. There can be at most two, each an active administrator who has a password and a passkey.
 
-1. Open “Users” > “Members”.
+1. Open “Users” > “All users”.
 2. In the member's menu, choose “Make emergency account…” and confirm.
 
 To use it, sign in with the password, press “Use emergency access”, and confirm with the passkey. Access lasts one hour and covers organization administration only, not spaces or pages. Each use is recorded, and the other administrators are told.

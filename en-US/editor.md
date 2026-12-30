@@ -16,7 +16,7 @@ On a computer and other wide screens, a toolbar sits above the body; tools that 
 2. Keep typing to filter the list, for example `table`.
 3. Choose what to insert.
 
-You can insert a table, a divider, an image, a file, a link to a page, a footnote, an inline formula, a formula block, and today’s date. The list also has headings, lists, a quote, and a code block, which change the paragraph that has the cursor. For images and files, see [Images and attachments](attachments.md). To link to another page, you can also type `[[`.
+You can insert a table, a divider, an image (uploaded, or by its address with “Image from link…”), a file, a link to a page, a footnote, an inline formula, a formula block, and today’s date. The list also has headings, lists, a quote, and a code block, which change the paragraph that has the cursor. For images and files, see [Images and attachments](attachments.md). To link to another page, you can also type `[[`.
 
 ## Format text and paragraphs
 

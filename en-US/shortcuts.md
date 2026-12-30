@@ -27,6 +27,7 @@ If text is selected in a page, or the cursor is in a link, ⌘K (Ctrl+K) adds or
 | Open a search result in a new tab or window | ⌘Enter | Ctrl+Enter |
 | Save a quick note | ⌘Enter | Ctrl+Enter |
 | Delete the selected items in a list (asks first) | Delete | Delete / Backspace |
+| Move the focused item in a list you can reorder (← → for items side by side) | ⌥↑ ↓ | Alt+↑ ↓ |
 | Clear the selection, close a panel or menu | Esc | Esc |
 | Previous or next page in a side peek (focus on the panel) | ↑ ↓ or K J | ↑ ↓ or K J |
 

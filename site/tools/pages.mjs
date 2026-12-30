@@ -1,5 +1,5 @@
 // Writes the pages for the build from the documentation, which is not changed.
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { addressOf, isElsewhere, isMissing, pagesOf, site } from './docs.mjs'
 
 const out = 'src/content/docs'
@@ -26,6 +26,8 @@ rmSync(out, { recursive: true, force: true })
 for (const language of site.languages) {
   const to = `${out}/${language.code}`
   mkdirSync(to, { recursive: true })
+  const images = `../${language.code}/images`
+  if (existsSync(images)) cpSync(images, `${to}/images`, { recursive: true })
   for (const [name, page] of pagesOf(language)) {
     if (!page.written || isElsewhere(name)) continue
     let text = withoutMissing(page.text)

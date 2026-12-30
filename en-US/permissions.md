@@ -45,7 +45,7 @@ You are the only person in your personal space: you own it, and it cannot have m
 
 Taking over a space requires a reason and notifies the previous owners. After a takeover or transfer, the previous owners become “Editor”. Some administrative functions may not be turned on for an organization. For what administrators can see, see [Organizations](organizations.md#what-organization-administrators-can-see).
 
-A group administrator is not a separate organization role, and can only add and remove the people of that group.
+A group administrator is not a separate organization role, and can only add and remove the people of that group. If the site or the organization allows it, they can also appoint and remove its other administrators.
 
 ## Custom roles
 

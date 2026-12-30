@@ -12,7 +12,7 @@ Only site administrators can do this, under “Administration”, in the account
 
 1. Open “Settings” and choose a tab: “Features”, “Limits”, “Access”, “Storage”, “People”, or “Records”.
 2. Change a value. Under “Can lower levels change it”, choose whether organizations and people may change it freely, only make it stricter, choose among listed values, or not change it.
-3. Press “Save”.
+3. Press “Save N” (N is the number of changes).
 
 ## Set up mail
 
@@ -48,7 +48,7 @@ Under “Users”:
 
 1. Open “Organizations”, turn on “Allow organizations besides the default one”, and save. It is off by default.
 2. Press “New organization”, and enter the name and short name. To invite its first administrator, enter their name; the link is shown once and is not mailed.
-3. Press “Manage” to rename, disable, or delete an organization on its pages.
+3. Press the name of an organization to open its page, and rename, disable, or delete it on the “Danger zone” tab.
 
 While an organization is disabled, its people cannot sign in and its spaces cannot be opened; nothing is deleted. Only an empty organization can be deleted.
 
@@ -64,7 +64,45 @@ A rule set for an organization takes precedence over its plan, and the plan over
 ## Move a space to another organization, or merge organizations
 
 - **Move a space**: under “Spaces”, choose “Move to another organization…” in its menu. Read what the move does, choose a new owner if asked, and press “Move”. The space keeps its address. People outside the target lose access, and group grants are dropped.
-- **Merge**: on the organization's “Danger zone” tab, press “Merge”, choose the target, and read the list of what moves and what does not. Sign-in providers, domains, hosts, settings, and custom roles are not carried over. The merged organization is disabled and goes to the recycle bin.
+- **Merge**: on the organization's “Danger zone” tab, press “Merge”, choose the target, and read the list of what moves and what does not. Sign-in providers, domains, hosts, settings, custom roles, and storage targets are not carried over. The merged organization is disabled and goes to the recycle bin.
+
+## Set up links
+
+The “Links” page manages the links in the menus of the app, on the sign-in page, and elsewhere, for the whole site. The help center and the content rules are always in the list. You can add up to 20 more.
+
+1. Open “Links” and press “Add link”, or press a link in the list to edit it.
+2. Enter a Chinese or an English name and the address (an https address or an email address; for the content rules, https only), and choose an icon if you like. If you enter a name in one language only, it is used for both.
+3. Under “Shown in”, choose one or more places, then press “Add” or “Save”.
+
+| Shown in | Where that is |
+| --- | --- |
+| Account menu | On a phone, under “Me” |
+| Foot of the sidebar | Icons beside the appearance button. On a phone, under “Me” |
+| About | The page “About” in “Settings” |
+| Sign-in page | Visitors who are not signed in can see it |
+| Shared pages | At the foot of a page opened by its link without signing in |
+
+On the sign-in page and shared pages, a link can appear as “Icon and name” or “Icon only”.
+
+- **Order**: drag the handle at the left of a row, or move it from its “⋯” menu. The links appear in the order of the list, and those that do not fit are under “⋯”.
+- **Turn off or delete**: choose “Turn off” or “Delete…” in the “⋯” menu of a link you added. Deleting cannot be undone.
+- **Help center**: not shown while it has no address.
+- **Content rules**: cannot be turned off or deleted. Without an address, the built-in page of content rules is used. The agreement at sign-up always names them.
+
+## View statistics
+
+Open “Statistics”. Days are UTC days.
+
+**“Usage”** shows how many people and devices used the site each day, by platform and app version. Only numbers are kept, nothing about what a person did.
+
+- Under “Overview”, choose “Today”, “Last 7 days”, or “Last 30 days” to see the totals and the list of clients. The chart always shows the last 30 days.
+- Under “Version distribution”, choose a platform, a time, and a range of versions to see the share of each version.
+- A device is a sign-in. Someone who uses several platforms is counted once in the total.
+- The counts are kept for 13 months. To stop counting, turn off “Usage counting” under “Settings” > “Records”.
+
+**“Public traffic”** shows how much the server sent for each public site, and how often its pages were opened. Openings are not visitors, and those by search engines count too. What GitHub Pages serves is not counted. Organization administrators can see the public traffic of their organization.
+
+Both lists can be searched and filtered, and downloaded with “Export CSV”.
 
 ## Check server status
 

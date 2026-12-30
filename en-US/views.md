@@ -36,7 +36,7 @@ In a folder with a type, you can also use “Add a filter” to set conditions o
 
 **Views are shared by everyone.** A folder or a tag can have up to 20 views, and the first one is the default. When you come back, you see the view you last used on this device. After you change something in a view, “Modified” appears: press “Save” to keep the change, or “Revert” to drop it. Without permission to edit, you can adjust a view for yourself but cannot save it.
 
-If you have permission to edit, icon buttons beside the current view let you “Rename”, “Duplicate”, “Move left”, “Move right”, and “Delete” it. **A deleted view disappears for other people too.** The pages in it are not affected. Use the star to [add a view to your favorites](organize.md).
+If you have permission to edit, icon buttons beside the current view let you “Rename”, “Duplicate”, and “Delete” it. Drag the names of the views to change their order. **A deleted view disappears for other people too.** The pages in it are not affected. Use the star to [add a view to your favorites](organize.md).
 
 To put pages in your own order, you need permission to edit. Set the sort of a saved view to “Manual (drag)”, press “Save”, and drag the pages (press and hold on a touch screen). This is not available with more than 1,000 pages.
 

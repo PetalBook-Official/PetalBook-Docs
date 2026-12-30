@@ -100,7 +100,7 @@ If someone is in danger, contact your local emergency services first. Administra
 
 If you find sexual content involving minors, report it. Do not save it or pass it on.
 
-**If an intimate image of you has been made public**, you can ask for its removal without an account. Write to the contact address of the server the image is on. To find it, select “Report this page” at the bottom of the public page: the page that opens shows it. When you are signed in, it is also under “Contact” in the account menu (on a phone, under “Me”). In your message, give:
+**If an intimate image of you has been made public**, you can ask for its removal without an account. Write to the contact address of the server the image is on. To find it, select “Report this page” at the bottom of the public page: the page that opens shows it. When you are signed in, it is also under “Help” > “Contact” in the account menu (on a phone, under “Me”). In your message, give:
 
 - the address of the page the image is on;
 - a statement that it was published without your consent;
@@ -115,7 +115,7 @@ When you are signed in, you can report from these places:
 | A page in a shared space | Open the page and choose “Report page…” in the “…” menu at the top right |
 | A shared space | Select the name of the space at the top of the sidebar and choose “Report space…”; on a phone, this is under “Me” |
 | A person | Open Settings → Members and choose “Report…” in the “More actions” menu of that person |
-| A public page or its publisher | Select “Report this page” at the bottom of the page, then “Report this page…” or “Report the publisher…” |
+| A public page or its publisher | Select “Report this page” at the bottom of the page, then “Report this page” or “Report the publisher” |
 
 Pages published to GitHub Pages do not have “Report this page”. Report them to GitHub or, if you know which server they came from, send the address to its administrators.
 
@@ -176,13 +176,13 @@ When action is taken, the people concerned are notified, and also by email if th
 
 If you think a decision is wrong:
 
-1. Use the contact address given in Activity or in the email. If none is given, sign in and choose “Send feedback” in the account menu (on a phone, under “Me”). If your account is disabled, or you do not see “Send feedback”, contact whoever runs the server directly.
+1. Use the contact address given in Activity or in the email. If none is given, sign in and choose “Help” > “Send feedback” in the account menu (on a phone, under “Me”). If your account is disabled, or you do not see “Send feedback”, contact whoever runs the server directly.
 2. Say which page, space, or account it is about, and why you think the decision is wrong.
 3. If you have already changed or deleted the content in question, say so.
 
 If the objection is accepted, the administrator undoes the action and withdraws the decision, and those who were notified of the action are told. A picture and name that were removed do not come back by themselves and have to be set again. Public pages taken down and spaces disabled by the site administrators can only be restored by them. A withdrawn decision does not count against you later.
 
-If you sent the report and disagree that no action was needed, use “Contact” or “Send feedback” in the account menu (on a phone, under “Me”). Reporting unchanged content again for the same reason does not reopen it.
+If you sent the report and disagree that no action was needed, use “Contact” or “Send feedback” under “Help” in the account menu (on a phone, under “Me”). Reporting unchanged content again for the same reason does not reopen it.
 
 There is no separate form for objections and no deadline. The 72 hours above apply to reports, not to objections.
 

@@ -8,10 +8,10 @@ Each PetalBook server is run by its own operators. **For help with your account,
 
 ## Contact an administrator
 
-- **Before you sign in**: press the “?” at the bottom of the sign-in page, if there is one. It opens a help center or a contact address.
-- **Signed in**: choose “Contact” in the account menu at the bottom of the sidebar. On a phone, it is under “Me”.
+- **Before you sign in**: press the “Help Center” icon at the bottom of the sign-in page. If no help center is set, press “?” for the contact, if there is one.
+- **Signed in**: choose “Help” > “Contact” in the account menu at the bottom of the sidebar. On a phone, it is under “Me”.
 
-If a help center is set, the “Help” button (question mark) at the bottom of the sidebar also has “Help Center”. On a phone, it is under “Me”.
+If a help center is set, the account menu also has “Help Center”, and its icon is at the bottom of the sidebar. On a phone, it is under “Me”. Administrators can change its name and where it appears.
 
 These appear only if the administrators have set them.
 
@@ -31,7 +31,7 @@ If you do not have an account yet, ask the person who should invite you.
 
 ## Send feedback
 
-1. Choose “Send feedback…” in the account menu. On a phone, press “Send feedback” under “Me”.
+1. Choose “Help” > “Send feedback…” in the account menu. On a phone, press “Send feedback” under “Me”.
 2. Choose where it goes: the administrators of the server, or your organization, which is selected at first while you are in one.
 3. Choose “A problem”, “An idea”, or “A question”, and write your message.
 4. If it helps, tick “Include diagnostics” or “Attach a screenshot”. A screenshot must be PNG or JPEG, up to 2 MB. Check it for private content. The address of the current page is sent with the feedback.

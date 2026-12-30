@@ -42,7 +42,7 @@ Headings go down to level six (`######`); the menus offer levels one to four. `-
 ![description](https://example.com/picture.png)
 ```
 
-Typing `[text](address)` by hand in visual mode does not create a link: use the “Link” button, or paste the whole link. To link to another page, it is easier to type `[[` and choose the page: see [Page links](links.md). To upload pictures, see [Pictures and attachments](attachments.md).
+Typing `[text](address)` by hand in visual mode does not create a link: use the “Link” button, or paste the whole link. To link to another page, it is easier to type `[[` and choose the page: see [Page links](links.md). To upload pictures or use pictures on other websites, see [Images and attachments](attachments.md#add-a-picture-by-its-link).
 
 ## Tables
 
