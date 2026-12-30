@@ -91,18 +91,26 @@ A page may show “This is the version from … on this device.” If “Updatin
 
 On a computer or tablet, open the account menu at the bottom of the sidebar. On a phone, press “Me” in the bottom bar. Then choose “Sign out”.
 
-**Signing out removes the kept spaces, and the opened pages and files, from the device.** Of your account’s content, only text that was not sent and that you did not delete stays on the device. Display settings of this device, such as the language and colors, stay too.
+**In the app, signing out removes the kept spaces, and the opened pages and files, from the device.** In a browser there are none to remove. Of your account’s content, only items that were not sent, that you did not delete, and that belong to no kept space can stay on the device. Display settings of this device, such as the language and colors, stay too.
 
-If nothing is waiting to be sent, you are signed out. Otherwise the app asks what to do:
+In a browser and in the computer app, signing out needs a connection. Without one, you stay signed in and nothing is deleted.
 
-| Button | What happens |
-| --- | --- |
-| “Send first” | The app sends the changes, then signs you out. It cannot be used without a connection. If sending fails, you stay signed in and the app lists what was not sent |
-| “Save as files” | Offered when changes belong to kept spaces. These changes are saved as files, then you are signed out |
-| “Keep on this device” | Offered when none of the unsent changes belong to a kept space. The texts stay on the device and are shown only to you, after you sign in again |
-| “Delete” | The listed changes are deleted and cannot be recovered |
+If nothing is waiting to be sent, you are signed out. Otherwise you are asked what to do. The question names up to three items and only counts the others. In the app, when changes in kept spaces are among them, press “View changes” to see these names. To see all changes of a kept space, close the question, open “Settings” > “Storage”, and press the space, then “View changes”.
 
-Close the question to stay signed in.
+| Button | Where | What happens |
+| --- | --- | --- |
+| “Send first” | App and browser | What can be sent is sent, then you are signed out. Items that cannot be sent from here stay on the device; if the list has changes in kept spaces, you are asked again about what is left. It cannot be used without a connection, or when nothing in the list can be sent |
+| “Save as files” | App, when the list has kept spaces | The changes in kept spaces are saved as files, then you are signed out. Other items stay on the device |
+| “Keep on this device” | Browser, and the app when the list has no kept spaces | The items stay on the device and are shown only to you, after you sign in there again |
+| “Delete” | App and browser | The items are deleted and cannot be recovered, then you are signed out |
+
+**To stay signed in, press × in the corner.** Nothing more is sent, and nothing is deleted.
+
+- **If sending fails for something**, you stay signed in, and the question lists it with the reason. Press “Send again”, or choose another button. While changes are being sent, “Cancel” stops this, and you stay signed in.
+- **“Delete” removes only what was there when you were asked.** When the list has kept spaces and anything was added or changed since, the app deletes nothing and asks again: “The list has changed. Please check it again.” When it has none, as always in a browser, you are signed out, and text written since then, for example in another window, stays on the device.
+- **If the app cannot find out whether a kept space has changes that were not sent**, it says so and lists the space. If other changes are known, press the line “… more spaces could not be checked for changes that were not sent.” to see the names. “Delete” also deletes any changes in these spaces. If only such spaces are listed, “Send first” is not offered.
+- **If the list says “Everything in …”**, the server no longer has this space, or you no longer have access to it. “Delete” then deletes all that is left of it on this device.
+- **If the app cannot complete the sign-out**, it asks “Delete the data on this device and sign out?”. “Delete and sign out” deletes everything of your account on this device, and changes that were not sent are lost. “Stay signed in” deletes nothing. If you see this after pressing “Save as files”, the files may not have been saved: press “Stay signed in” and check first.
 
 ## When a kept space is removed
 
