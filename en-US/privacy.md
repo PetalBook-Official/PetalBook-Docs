@@ -47,7 +47,7 @@ If an organization or site administrator turns it on, records may also be kept o
 
 ### Readers of public pages
 
-Public pages can be read without an account. We set no cookies for readers and do not record who visits. For each public site, we count only how often pages are opened and how much is sent each day, with pictures and downloads also counted separately. Readers’ IP addresses are kept only in the server’s memory and are not stored: to limit requests that are too frequent, at most until the server restarts; and to limit how much one address adds to the figures for pictures and downloads, cleared every day. [to be confirmed: whether the hosting provider or proxy logs IP addresses, and for how long]
+Public pages can be read without an account. We set no cookies for readers and do not record who visits. For each public site, we count only how often pages are opened and how much is sent each day, with pictures and downloads also counted separately. Readers’ IP addresses are kept only in the server’s memory and are not stored: to limit requests that are too frequent, for a few minutes after the last request; and to limit how much one address adds to the figures for pictures and downloads, cleared every day. [to be confirmed: whether the hosting provider or proxy logs IP addresses, and for how long]
 
 Pages published to GitHub Pages are served by GitHub under its own privacy policy.
 
