@@ -242,23 +242,20 @@ h1#_top { margin-top: 0.375rem; font-size: clamp(1.75rem, 1.35rem + 1.6vw, 2.375
   @keyframes pb-breathe { 50% { opacity: 0.5; } }
   #starlight__search .pagefind-ui__loading { animation: pb-breathe 2s cubic-bezier(0.4, 0, 0.6, 1) infinite, pb-fade var(--fast) ease-out 150ms backwards; }
   @keyframes pb-fade { from { opacity: 0; } }
-  @keyframes pb-drop { from { opacity: 0; translate: 0 -0.5rem; scale: 0.95; } }
-  @keyframes pb-lift { from { opacity: 0; translate: 0 0.5rem; scale: 0.95; } }
 
   /* Another page: the picture of the page that is left stays until the next one is drawn, then fades out over it.
      What is the same on both, the bar and the sidebar, stands still; there is never an empty moment.
      The switch for it, @view-transition, is in the head of the page (astro.config.mjs), so that it is always there in time. */
 
-  /* Menus: 150 ms both ways */
-  .pb-drop::details-content, #starlight__mobile-toc::details-content { opacity: 0; transition: opacity var(--fast) ease-out, content-visibility var(--fast) allow-discrete; }
-  .pb-drop[open]::details-content, #starlight__mobile-toc[open]::details-content { opacity: 1; }
-  .pb-panel { transform-origin: top right; transition: scale var(--fast) ease-out; }
-  .pb-drop:not([open]) .pb-panel { scale: 0.95; }
-  .pb-drop[open] .pb-panel { animation: pb-drop var(--fast) var(--ease-enter); }
-  .mobile-preferences .pb-panel { transform-origin: bottom left; }
-  .mobile-preferences .pb-theme .pb-panel { transform-origin: bottom right; }
-  .mobile-preferences .pb-drop[open] .pb-panel { animation-name: pb-lift; }
-  #starlight__mobile-toc[open] .dropdown { animation: pb-drop var(--fast) var(--ease-enter); transform-origin: top; }
+  /* Menus: uncovered from the button on, and covered again. Their ground is solid from the first moment: one that faded in
+     let the words of the page be read through its own. The clip leaves room for the shadow at the other sides. */
+  @keyframes pb-uncover { from { clip-path: inset(0 -3rem 100%); translate: 0 -0.25rem; } to { clip-path: inset(0 -3rem -3rem); } }
+  @keyframes pb-uncover-up { from { clip-path: inset(100% -3rem 0); translate: 0 0.25rem; } to { clip-path: inset(-3rem -3rem 0); } }
+  .pb-drop::details-content, #starlight__mobile-toc::details-content { transition: content-visibility var(--fast) allow-discrete; }
+  .pb-panel, #starlight__mobile-toc .dropdown { clip-path: inset(0 -3rem 100%); transition: clip-path var(--fast) ease-out; }
+  .pb-drop[open] .pb-panel, #starlight__mobile-toc[open] .dropdown { clip-path: inset(0 -3rem -3rem); animation: pb-uncover var(--base) var(--ease-enter); }
+  .mobile-preferences .pb-panel { clip-path: inset(100% -3rem 0); }
+  .mobile-preferences .pb-drop[open] .pb-panel { clip-path: inset(-3rem -3rem 0); animation-name: pb-uncover-up; }
 
   /* An area in the menu of a phone: its room opens and closes */
   @media (max-width: 49.99rem) {
