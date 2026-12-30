@@ -58,7 +58,7 @@ If you choose more than the default and your device has less than 1 GB free, att
 
 The “Spaces” list shows the largest first. If there are more than 5, press “View all …” for the others. Press a space to see it or remove it.
 
-**For a kept space**, press “Remove” to take it off this device. Its pages and attachments stay on the server, but you can no longer open it without a connection. If it has changes that are not sent, you cannot remove it here. Press “View changes” to see them. Connect to the internet, and remove the space when they have been sent. A space that is no longer shared with you, or that the server no longer provides, cannot be removed here either; the app explains why. If it holds changes that can no longer be sent, press “Save as files”.
+**For a kept space**, press “Remove” to take it off this device. Its pages and attachments stay on the server, but you can no longer open it without a connection. If it has changes that are not sent, you cannot remove it here. Press “View changes” to see them. Connect to the internet, and remove the space when they have been sent. A space that is no longer shared with you, or that the server no longer provides, cannot be removed here either; the app explains why. If a space is no longer shared with you and holds changes that can no longer be sent, press “Save as files”.
 
 ## Content left by other accounts
 
