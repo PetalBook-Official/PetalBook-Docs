@@ -99,7 +99,7 @@ We may change these terms. We give at least 30 days’ notice before a material 
 
 ## 14. Contact
 
-- Email: contact@petalbook.app
+- Email: support@petalbook.app
 - You can write to us in English or Chinese. Authorities can use the same contact details.
 
 The structure of these terms draws on GitHub’s terms of service, published under CC0 1.0.

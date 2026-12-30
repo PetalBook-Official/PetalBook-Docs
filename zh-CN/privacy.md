@@ -190,7 +190,7 @@ title: 隐私政策
 
 ## 联系我们
 
-- 电子邮箱：contact@petalbook.app
+- 电子邮箱：support@petalbook.app
 
 中英文版本不一致时，以英文版本为准。
 

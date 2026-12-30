@@ -23,7 +23,7 @@ Send a written notice to our copyright agent:
 - Name or position: [to be filled in]
 - Mailing address: [to be filled in]
 - Phone: [to be filled in]
-- Email: contact@petalbook.app
+- Email: support@petalbook.app
 
 The notice must contain:
 
