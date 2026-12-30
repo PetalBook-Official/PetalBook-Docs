@@ -36,16 +36,18 @@ Images and files are generally stored as they are and may contain information su
 
 | Information | Details |
 | --- | --- |
-| Sign-in sessions | Browser type, sign-in method, start time, and time of last use |
-| Security records | Sign-ins, failed sign-ins, password changes, administrative actions, and similar events, with the time, username, and IP address. For a failed sign-in, the username or email address that was typed |
+| Sign-in sessions | Browser type, operating system, app version, sign-in method, start time, and time of last use; for apps, also the name of the device |
+| Security records | Sign-ins, failed sign-ins, password changes, administrative actions, and similar events, with the time, username, and IP address; for sign-ins and failed sign-ins, also the platform or browser type and the app version. For a failed sign-in, the username or email address that was typed |
 | Activity times | When you last used PetalBook and last opened each space |
 | Usage | Number of spaces, storage used, and similar figures |
+
+From the sign-in sessions, we also count how many people and devices use the service each day and over 7 and 30 days, by platform, browser type, and app version. Each sign-in counts as a device; no device identifier is assigned for this. The results are numbers only, without names, accounts, or IP addresses, and only site administrators can see them.
 
 If an organization or site administrator turns it on, records may also be kept of who opened a page or downloaded a file in a shared space, and when. This is not recorded in personal spaces.
 
 ### Readers of public pages
 
-Public pages can be read without an account. We set no cookies for readers and do not record visits. IP addresses are used only briefly, to limit requests that are too frequent. [to be confirmed: whether the hosting provider or proxy logs IP addresses, and for how long]
+Public pages can be read without an account. We set no cookies for readers and do not record who visits. For each public site, we count only how often pages are opened and how much is sent each day, with pictures and downloads also counted separately. Readers’ IP addresses are kept only in the server’s memory and are not stored: to limit requests that are too frequent, at most until the server restarts; and to limit how much one address adds to the figures for pictures and downloads, cleared every day. [to be confirmed: whether the hosting provider or proxy logs IP addresses, and for how long]
 
 Pages published to GitHub Pages are served by GitHub under its own privacy policy.
 
@@ -55,6 +57,7 @@ A public page may contain images from other sites. To show them, the reader’s 
 
 - to provide the service: storing and showing content, signing you in, working together, and sending notifications and reminders;
 - to protect accounts and the service: noticing unusual sign-ins, limiting abuse, and investigating problems;
+- to see how much the service is used, and on which platforms and app versions, so that we can maintain and improve it;
 - to handle reports, copyright complaints, and feedback;
 - to comply with the law.
 
@@ -66,6 +69,7 @@ Where the law asks for a legal basis, ours are:
 | --- | --- |
 | Providing the service | Performing our agreement with you |
 | Protecting accounts and the service, handling reports and feedback | The legitimate interests of us and other users: keeping the service secure and preventing abuse |
+| Counting how the service is used | Our legitimate interests: maintaining and improving the service |
 | Complying with the law, handling copyright complaints | Legal obligation, or the legitimate interests of us and rights holders |
 | Where the law requires consent | Your consent, which you can withdraw at any time without affecting earlier processing |
 
@@ -100,9 +104,11 @@ We share personal information only in these cases:
 | Information | Period |
 | --- | --- |
 | Account and content | Until you delete it |
-| Sign-in sessions | 30 days without use, or 90 days after sign-in |
+| Sign-in sessions | In a browser: 30 days without use, or 90 days after sign-in. In an app: until you sign out or have not used it for 90 days; the record of the device is then kept for 90 more days, or 400 if offline copies on it have to be removed |
 | Records of successful sign-ins | 30 days |
 | Failed sign-ins and other security records | [to be confirmed: 90 days; the setting has to be changed first] |
+| Counts of people and devices | 13 months |
+| Openings of public sites and amounts sent | 35 days |
 | Notifications | 180 days; 30 days once read |
 | Drop area | 7 days by default; you can change this. Pinned items are kept until you unpin or delete them |
 | Invitations | 30 days after they expire |
