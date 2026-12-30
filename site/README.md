@@ -31,8 +31,10 @@ Drafts (`draft: true`) and sections with nothing but drafts are left out.
 
 ## Pages on the official site
 
-The content rules, copyright complaints, terms and privacy policy are published by the official site in the folder of
-each language, such as `https://petalbook.app/en-US/terms/`: `content-rules/`, `copyright/`, `terms/` and `privacy/`.
+Copyright complaints, terms and privacy policy are published by the official site in the folder of
+each language, such as `https://petalbook.app/en-US/terms/`: `copyright/`, `terms/` and `privacy/`.
+The content rules are a page of the documentation, at `/docs/en-US/content-rules/` and `/docs/zh-CN/content-rules/`;
+`/docs/content-rules/` leads to the reader's language.
 Links to them lead there once the page is
 switched on under `elsewhere` in `site.json`; until then the build leaves out the link with its sentence or entry of a
 list, and a section with nothing else. Their text stays in this repository. The official site must give headings the same anchors as
