@@ -227,7 +227,7 @@
 - 文档单独一个仓库，即本仓库；其中的 Markdown 文件是唯一的来源（2026-12-10）。
 - 用 [Starlight](https://starlight.astro.build/zh-cn/) 生成静态网页，自带搜索和语言切换（2026-12-10）。
 - 文档和首页放在一起，同在 petalbook.app（2026-12-27，取代 docs.petalbook.app）。英文在 `/docs/en-US/`，中文在 `/docs/zh-CN/`；打开 `/docs/` 会转到读者的语言，认不出时用英文。没有默认为中文的地址。
-- 内容规则、隐私政策、服务条款和版权投诉也在 petalbook.app，地址是 `/en-US/terms/` 这样，文档链接过去；这几页的正文仍写在本仓库。产品本身在 web.petalbook.app。
+- 内容规则是文档中的一页（`/docs/content-rules/`，2026-12-29）。隐私政策、服务条款和版权投诉也在 petalbook.app，地址是 `/en-US/terms/` 这样，文档链接过去；这几页的正文仍写在本仓库。产品本身在 web.petalbook.app。
 - 用 Cloudflare Workers 的静态资源发布，取代 Cloudflare Pages：费用同为零，Cloudflare 建议新网站使用它，域名和设置都能写在文件里（2026-12-27，负责人已同意）。
 - 使用手册、管理、运行服务器和 API 教程写在这里；API 契约和设计文档与代码放在一起。
 

@@ -29,7 +29,7 @@ npm run preview
 
 ## 放在官网的页面
 
-内容规则、版权投诉、服务条款和隐私政策由官网发布在各语言的文件夹中，例如 `https://petalbook.app/zh-CN/terms/`；四个文件夹是 `content-rules/`、`copyright/`、`terms/` 和 `privacy/`。在 `site.json` 的 `elsewhere` 中打开某一页后，文档中的链接才会指向那里；没有打开时，构建会去掉这个链接所在的句子或列表项，以及因此变空的一节。正文仍保存在本仓库。有些链接指向某一节，所以官网生成的标题锚点必须与这里相同（`github-slugger`）。
+版权投诉、服务条款和隐私政策由官网发布在各语言的文件夹中，例如 `https://petalbook.app/zh-CN/terms/`；三个文件夹是 `copyright/`、`terms/` 和 `privacy/`。内容规则是文档中的一页，地址是 `/docs/en-US/content-rules/` 和 `/docs/zh-CN/content-rules/`；`/docs/content-rules/` 会转到读者的语言。在 `site.json` 的 `elsewhere` 中打开某一页后，文档中的链接才会指向那里；没有打开时，构建会去掉这个链接所在的句子或列表项，以及因此变空的一节。正文仍保存在本仓库。有些链接指向某一节，所以官网生成的标题锚点必须与这里相同（`github-slugger`）。
 
 ## 发布
 

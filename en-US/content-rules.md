@@ -4,7 +4,7 @@ title: Content rules
 
 [简体中文](../zh-CN/content-rules.md)
 
-This page explains what may not be published or shared on PetalBook, how to report it, what happens after a report, and how to object to a decision. The “Content rules” page in the app is a short version of this one.
+This page explains what may not be published or shared on PetalBook, how to report it, what happens after a report, and how to object to a decision. Depending on how the server is set up, “Content rules” in the app opens this page or a short version of it.
 
 ## What the rules cover
 
@@ -100,7 +100,7 @@ If someone is in danger, contact your local emergency services first. Administra
 
 If you find sexual content involving minors, report it. Do not save it or pass it on.
 
-**If an intimate image of you has been made public**, you can ask for its removal without an account. Write to the contact address at the bottom of the “Content rules” page and give:
+**If an intimate image of you has been made public**, you can ask for its removal without an account. Write to the contact address of the server the image is on. To find it, select “Report this page” at the bottom of the public page: the page that opens shows it. When you are signed in, it is also under “Contact” in the account menu (on a phone, under “Me”). In your message, give:
 
 - the address of the page the image is on;
 - a statement that it was published without your consent;
@@ -188,4 +188,4 @@ There is no separate form for objections and no deadline. The 72 hours above app
 
 ---
 
-Last updated: 2026-12-22
+Last updated: 2026-12-29
