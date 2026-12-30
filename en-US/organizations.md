@@ -26,7 +26,7 @@ Some organizations add people automatically: you become a member when you verify
 
 After you join an organization:
 
-- **On a computer**: press the name of the space at the top of the sidebar, then choose an organization under “Organizations”, or “Personal” to return to your own spaces.
+- **On a computer**: press the name of the space at the top of the sidebar, then the current organization (or “Personal”) at the top of the menu. Under “Switch organization”, choose an organization, or “Personal” to return to your own spaces.
 - **On a phone**: choose it under “Organizations” in “Me”.
 
 The list of spaces shows only those of the current organization (or “Personal”). A new space belongs to the organization you are in. A lock beside an organization means that it asks for a further verification first.

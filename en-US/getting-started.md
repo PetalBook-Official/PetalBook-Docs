@@ -14,7 +14,7 @@ You can use PetalBook in a browser, in a computer app, and in a phone app, with 
 
 A short tour opens by itself the first time you sign in. Press “Next” to go through it, or “Skip”. To see it again:
 
-- On a computer: the question-mark button “Help” at the bottom of the sidebar > “Take the tour”
+- On a computer: the account menu at the bottom of the sidebar > “Help” > “Take the tour”
 - On a phone: “Me” in the bottom bar, then “Take the tour” in the “Help” group
 
 You start in your personal space, which you can rename. It belongs to you alone, and you cannot add members to it. To work with others, create a [shared space](spaces.md).
@@ -31,7 +31,7 @@ It is a good idea to add a second way to sign in next; see [Manage how you sign 
 - “Quick note” and “Search pages”
 - “Home”, “Inbox”, “To-dos”, “Recent”, “Drop area”, and “Shared with me”
 - “Favorites” (once you have at least one), “Folders”, and “Tags”
-- the account menu (your picture and name), which holds “Settings” and “Sign out”; beside it, “Help” and the appearance button
+- the account menu (your picture and name), which holds “Settings”, “Help”, and “Sign out”; beside it, the appearance button
 
 **The bottom bar on a phone** holds “Home”, “Search”, “New”, “Activity”, and “Me”; it is put away while a page is open. Home has buttons for “Inbox”, “To-dos”, “Folders”, “Tags”, “Drop area”, and “Shared with me”. For “Recent”, press “All recent” beside “Continue writing”. To switch spaces, press the name of the space at the top of Home, or open “Me”, which also has “Settings”.
 
@@ -40,14 +40,14 @@ It is a good idea to add a second way to sign in next; see [Manage how you sign 
 Use a quick note when you have not decided where something belongs:
 
 1. Press “Quick note” in the sidebar. On a phone, press “New” in the bottom bar, then “Quick note”. You can also press Alt+Shift+N (Option+Shift+N on a Mac).
-2. Type your note. To add pictures, press “Add images”, or paste them.
+2. Type your note. To add pictures or other files, press “Add files”, or paste them.
 3. Press “Save to inbox”.
 
-To start over, press “Clear”, which removes the text you typed. In the window, it is the eraser icon beside “Add images”. The same button then becomes “Undo”, which brings the text back until you type again or leave.
+To start over, press “Clear”, which removes the text you typed. In the window, it is the eraser icon beside “Add files”. The same button then becomes “Undo”, which brings the text back until you type again or leave.
 
 The note becomes a page in the inbox of the current space. In a shared space, everyone who can read the space can see it.
 
-If you close the window without saving, the text stays on this device and is there the next time you open it. Pictures you picked are not kept.
+If you close the window without saving, the text stays on this device and is there the next time you open it. Files you picked are not kept.
 
 ## Create a page
 

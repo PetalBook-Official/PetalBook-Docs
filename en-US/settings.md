@@ -15,8 +15,8 @@ This page shows where to find a setting and where it applies.
 
 To open the settings of the current space directly:
 
-- **On a computer**: press the name of the space at the top of the sidebar and choose “Space settings” (“Space settings…” on a Mac).
-- **On a phone**: press “Me” in the bottom bar, press “⋯” beside the current space, and choose “Space settings”. You can also press the name of the space at the top of “Home” and choose it from the menu.
+- **On a computer**: press the name of the space at the top of the sidebar, then “Settings” (“Settings…” on a Mac) under the name of the current space.
+- **On a phone**: press “Me” in the bottom bar, press “⋯” beside the current space, and choose “Space settings”. You can also press the name of the space at the top of “Home”, then “Settings” in the menu.
 
 The “Space” group in settings shows the name of the space. To change another space, [switch to it](spaces.md#switch-spaces) first.
 

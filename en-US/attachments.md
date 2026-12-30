@@ -12,7 +12,7 @@ Adding, changing, and removing them requires permission to edit the page. Settin
 
 Place the cursor where the file belongs, then use one of these ways:
 
-- **Computer**: drag files into the text, or paste a screenshot. You can also press “Image” or “File” in the toolbar. If a narrow window does not show them, press “Insert” (+).
+- **Computer**: drag files into the text, or paste a screenshot. You can also press “Image” in the toolbar and choose “Upload…”, or press “File”. If a narrow window does not show them, press “Insert” (+).
 - **Phone**: tap the text, and in the bar above the keyboard press “Insert” (+), then choose “Image…” or “File…”.
 
 On any device, you can also type / on an empty line and choose “Image…” or “File…”. You can select several files at once.
@@ -22,6 +22,25 @@ A picture that browsers can show (such as PNG, JPEG, GIF, WebP, or SVG) appears 
 During an upload, “Uploading …” is shown where the file will go. **Do not leave the page before the upload is done**, or files that are not finished will not appear in it.
 
 In “Quick note”, press “Add files”, paste, or drop them. They are uploaded after you press “Save to inbox”. If a file cannot be uploaded, the text and the other files are still saved.
+
+## Add a picture by its link
+
+If a picture is already on the web, you can enter its address instead of uploading a file.
+
+1. Press “Image” in the toolbar and choose “Link…”, or type / on an empty line and choose “Image from link…”. On a phone, press “Insert” (+) in the bar above the keyboard, then choose “Image from link…”.
+2. In “Image from link”, enter the address. The description is optional.
+3. Press “Insert”.
+
+You can also paste `![description](https://example.com/picture.png)`: see [Markdown syntax](markdown.md#links-and-images).
+
+Use an address that starts with `https://`. A picture at an `http://` address may not appear.
+
+**Before you add one**:
+
+- The picture stays on the other website. The space holds only its address. If the picture is removed or moved there, it no longer appears in your page.
+- Each time the page is opened, the reader's browser asks that website for the picture, so the website can see the reader's IP address.
+
+To keep a picture, or to avoid this, download it and upload it instead.
 
 ## Which files you can add
 

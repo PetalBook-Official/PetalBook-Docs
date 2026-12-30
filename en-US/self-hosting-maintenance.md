@@ -54,7 +54,7 @@ The backup includes the database; you do not need a separate dump. For recovery 
 3. Stop the old server for good, so that two servers do not publish and send mail.
 4. Run `petalbook backup held --data ~/petalbook-restored` to see what is waiting, then `petalbook backup release --data ~/petalbook-restored`.
 
-With PostgreSQL, give `--database` to each of these commands.
+The restore exits with status 0 when everything was restored, 3 when something is missing or damaged, and 1 when nothing was restored. With PostgreSQL, give `--database` to each of these commands.
 
 Until released, the restored server does not send queued mail or reminders, publish, sync, or delete on its own. Waiting mail is dropped; `--send-mail` sends what is less than a day old.
 

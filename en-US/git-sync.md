@@ -99,7 +99,7 @@ Attachments can have a repository of their own, so that the main one stays small
 
 1. Under “Sync”, press “Attachments”.
 2. Enter the “Repository address” and a “Token”, then press “Connect”.
-3. To move files already in the space, press “Move existing attachments”, then “Move attachments”.
+3. To move files already in the space, press “Move attachments” under “Move existing attachments”.
 
 You can go on using the space during the move. If the connection drops, the move goes on by itself after a short time, from where it stopped, also after a restart of the server. If it still makes no progress after several tries, or if the token is refused, you see “The move failed”. Fix the cause and press “Try again”. Files that were already copied are not copied again.
 
