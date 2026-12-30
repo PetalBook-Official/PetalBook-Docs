@@ -5,6 +5,7 @@ import { addressOf, isElsewhere, isMissing, navigation, pagesOf, site } from './
 import { homeOf } from './addresses.mjs'
 
 const problems = []
+const images = (text) => [...text.matchAll(/!\[[^\]]*\]\((images\/[^)]+)\)/g)].map((m) => m[1])
 const headings = (text) => [...text.replace(/^```[\s\S]*?^```/gm, '').matchAll(/^(#{2,6}) (.+)$/gm)]
 const all = site.languages.map((language) => ({ language, pages: pagesOf(language) }))
 for (const g of navigation.groups) if (navigation.areas.filter((a) => a.groups.includes(g.id)).length !== 1) problems.push(`navigation.json: the section ${g.id} must be in one area`)
@@ -18,6 +19,7 @@ for (const { language, pages } of all) {
     if (!listed.includes(name)) problems.push(`${name}: not in navigation.json`)
     if (a.written !== b.written) problems.push(`${name}: written in one language only`)
     if (headings(a.text).map((h) => h[1]).join() !== headings(b.text).map((h) => h[1]).join()) problems.push(`${language.code}/${name}: headings differ between the languages`)
+    if (images(a.text).join() !== images(b.text).join()) problems.push(`${language.code}/${name}: pictures differ between the languages`)
   }
   // The rules and legal pages are on the official site, so their headings are compared with the source.
   for (const [name, { text, written }] of pages) {

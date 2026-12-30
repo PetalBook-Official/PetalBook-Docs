@@ -14,7 +14,7 @@ On a phone, press “Me” in the bottom bar, then “Settings”. On a computer
 
 The ring shows how much PetalBook uses on this device. Beside or below it, you usually see the share of the device’s storage and how much the device has available. Kinds that take nothing are not shown. “At least” means that something could not be counted.
 
-Kinds you can clear are listed under “Cache”, the others under “Kept on this device”.
+Caches, which you can clear, are listed under “Cache”, content left by other accounts under “Other accounts”, and the rest under “Kept on this device”.
 
 | Kind | What it is |
 | --- | --- |
@@ -22,6 +22,7 @@ Kinds you can clear are listed under “Cache”, the others under “Kept on th
 | “Recently opened pages” | Pages kept for reading offline. Cache |
 | “Kept spaces” | Text of the spaces kept on this device |
 | “Changes only on this device” | What is not on the server |
+| “Pages without an account” | Pages written in the phone app without an account |
 | “Content left by other accounts” | What other accounts that signed in here left on this device. See [Content left by other accounts](#content-left-by-other-accounts) |
 
 The app itself, its updates, and files you saved are not counted.

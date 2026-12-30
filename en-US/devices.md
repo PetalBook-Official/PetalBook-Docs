@@ -44,7 +44,7 @@ In a kept space you can:
 - read and search pages
 - edit, create, move, and delete pages, and create, move, and delete folders
 - add pictures and files, and open attachments already on the device
-- see, add, finish, and remove to-dos of the space, and to-dos without a page
+- see, add, edit, finish, and remove to-dos of the space, and to-dos without a page
 
 You need a connection to:
 
@@ -95,7 +95,7 @@ On a computer or tablet, open the account menu at the bottom of the sidebar. On 
 
 In a browser and in the computer app, signing out needs a connection. Without one, you stay signed in and nothing is deleted.
 
-If nothing is waiting to be sent, you are signed out. Otherwise you are asked what to do. The question names up to three items and only counts the others. In the app, when changes in kept spaces are among them, press “View changes” to see these names. To see all changes of a kept space, close the question, open “Settings” > “Storage”, and press the space, then “View changes”.
+If nothing is waiting to be sent, you are signed out. Otherwise you are asked what to do. The question names the first three items. Press “View all N” to see the others. In the app, when changes in kept spaces are among them, press “View changes” to see all of them.
 
 | Button | Where | What happens |
 | --- | --- | --- |

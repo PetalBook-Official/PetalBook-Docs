@@ -10,7 +10,8 @@ Open “Administration” > “Storage & sync”. Some steps are under “Admini
 
 ## Check storage use
 
-- **Usage** (“Usage and waits” for an organization): disk, spaces, and pages of each person and organization, measured in the background, so the figures can lag.
+- **Usage**: disk, spaces, and pages of each person. Site administrators also see those of each organization. They are measured in the background, so the figures can lag.
+- **Usage and waits** (only in an organization): what the organization uses in all, and the spaces that are waiting.
 - **Storage management**: what is stored on the server and where spaces are.
 - **Budget** (site): how much of the disk budget is in use and by what.
 

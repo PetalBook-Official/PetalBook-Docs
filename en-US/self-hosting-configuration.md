@@ -28,8 +28,12 @@ Set `--public-url` for any server that others use. It decides the links in mail 
 1. Keep the server on `127.0.0.1` or a private network.
 2. Let the proxy serve HTTPS and set `--public-url` to that address.
 3. Have the proxy pass on the original `Host` header and set `X-Forwarded-For`.
-4. Give the proxy's address with `--trusted-proxy` (an address or a CIDR range), so that sign-in limits count the real client.
+4. Give the proxy's address with `--trusted-proxy` (an address or a CIDR range). For a proxy on the same machine, this is usually `--trusted-proxy 127.0.0.1`. For several, repeat the option or separate them with commas.
 5. Allow request bodies at least as large as your import limit.
+
+**Behind a proxy, `--trusted-proxy` is required.** Without it, the server takes every request as coming from the proxy's address. Everyone then shares one set of sign-in limits, and a few wrong passwords can keep others from signing in for a while. Give only the addresses of your own proxies: the client address that a listed address reports is believed.
+
+To check it, sign in once from another network, then open “Administration” > “Audit log” and look at the “IP” of that sign-in (for IPv6, only the /64 prefix is shown). If it is the proxy's address (such as `127.0.0.1` or an address of the container network) and not your public address, the option is missing, its address is wrong, or the proxy does not set `X-Forwarded-For`.
 
 ## Run in a container
 

@@ -54,7 +54,7 @@ petalbook backup create --data ~/petalbook-data --database postgres://petalbook:
 3. 永久停止原服务器，避免两个服务器同时发布和发信。
 4. 运行 `petalbook backup held --data ~/petalbook-restored` 查看积压的事项，再运行 `petalbook backup release --data ~/petalbook-restored` 放行。
 
-使用 PostgreSQL 时，以上每条命令都要带 `--database`。
+恢复命令的退出状态 0 表示完整恢复，3 表示已恢复但有内容缺失或损坏，1 表示没有恢复。使用 PostgreSQL 时，以上每条命令都要带 `--database`。
 
 放行之前，恢复出的服务器不会自行发送排队的邮件和提醒，也不会发布、同步或删除。积压的邮件会丢弃；加上 `--send-mail` 可发送一天以内的邮件。
 

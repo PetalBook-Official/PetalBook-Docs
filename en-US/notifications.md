@@ -60,7 +60,7 @@ Once they are on, your browser shows a notice for a new update while a PetalBook
 
 Each browser needs its own permission. By default, a notice shows only how many updates are new. To show what they say, turn on “Show what the update is about”. **People near you may then see names of spaces and people.**
 
-The phone and computer apps do not have this setting. When you are signed in, they do not show system notifications.
+The phone and computer apps do not have this setting. When you are signed in, an Android app that offers “Keep on this device” shows [reminders of to-dos](todos.md#how-a-reminder-reaches-you) as system notifications, and no other updates. The apps for iPhone, iPad, and computers show no system notifications.
 
 ## Browser notifications do not appear
 

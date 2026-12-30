@@ -12,7 +12,7 @@ Organization administrators can do everything here; site administrators can also
 
 1. Open “Users” > “Invites” and press “Add”.
 2. To invite one person, choose “Invite link”, set the “Role” and “Days valid” (1 to 30, 7 by default), and press “Create invite”.
-3. To add many people, choose “Import CSV”. The columns are email or username, role, name, and groups (separate several with semicolons). Press “Check”, then “Add”.
+3. To add many people, choose “Import CSV”. The columns are email or username, role, name, and groups (separate several with semicolons). Press “Check”, then “Add N rows” (N is the number of rows).
 
 A link works once and is shown only once. People who already have an account are put into the groups; a new email address is invited. Invitations from a CSV file are sent by email if mail is set up; otherwise, copy each link and send it yourself. You can revoke an open invitation in the list.
 
@@ -27,7 +27,7 @@ The “Users” page shows how many people are waiting. A denied person is told 
 
 ## Change roles, suspend, and remove members
 
-On “Users” > “Members”:
+On “Users” > “All users”:
 
 - Change the role in the list: administrator, member, or viewer. See [Roles and permissions](permissions.md#organization-roles).
 - Choose “Suspend” in the member's menu to stop their access for a time, and “Lift the suspension” to restore it.
@@ -62,7 +62,7 @@ Open “Spaces” and use the menu of a space:
 | Action | What it does |
 | --- | --- |
 | “Transfer ownership…” | The new owner takes over; the previous owners become editors |
-| “Disable” | Nobody can open or change the space; drafts are kept |
+| “Disable…” | Nobody can open or change the space; drafts are kept |
 | “Take public pages down…” | The space's public pages stop being served |
 | “View contents…” | See [View a space you are not a member of](admin-approvals-and-audit.md#view-a-space-you-are-not-a-member-of) |
 | “Export…” | See [Export spaces and user data](admin-approvals-and-audit.md#export-spaces-and-user-data) |
@@ -75,10 +75,14 @@ A deleted space is kept for 30 days by default. To bring it back, open “Spaces
 At their first sign-in, new people can get a copy of a space in a “Getting started” folder of their personal space.
 
 1. Open “Settings” > “Welcome pages”.
-2. Choose a “Template space”. You can pick only a shared space that you can read. A template holds at most 200 pages and 50 MB of attachments.
-3. Press “Save”.
+2. Choose a “Template space”. You can pick only a shared space that you can read. A template holds at most 200 pages and 50 MB of attachments. If it has a folder for each language, the limits apply to each of these folders.
+3. Press “Save N” (N is the number of changes).
 
 A site administrator can lock one template for every organization. Under “Settings” > “Daily text”, the organization can set up interfaces and lines of its own, or borrow the site's, if the site allows it.
+
+## View public traffic
+
+Open “Statistics” to see how much was sent for each public site of the organization, and how often its pages were opened. See [View statistics](admin-site.md#view-statistics) for what the figures mean.
 
 ## Respond to feedback
 

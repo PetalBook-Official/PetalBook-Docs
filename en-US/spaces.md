@@ -29,7 +29,7 @@ Site administrators, who run the server, can view any space, including personal 
 
 In the list on a computer, or in “All spaces”, press the pin beside a space to pin it. You can pin up to 20. With more than 10 spaces, pinned spaces come first in the list; under “Me” on a phone, they are also listed ahead of others. Pins change only the lists that you see.
 
-“Rename this space…” and “Space settings” are at the bottom of the list of spaces on a computer. On a phone, press “⋯” beside the current space under “Me”, or press the name of the space at the top of “Home”. On a Mac, “Space settings” reads “Space settings…”.
+The buttons for the space settings and for inviting people are under the name of the current space in the space menu: see [Open settings](settings.md#open-settings).
 
 ## Create a shared space
 
@@ -66,7 +66,7 @@ A space always has at least one owner. An organization can add roles of its own.
 
 Owners of the space can do this, except while the space is read only:
 
-- **Name**: choose “Rename this space…”.
+- **Name**: open “Space settings” > “General”, change “Space name”, and press “Save”.
 - **Icon**: open “Space settings” > “General”, and under “Icon” choose an emoji or a built-in icon, or upload an image.
 
 “Space settings” also covers sync, publishing, import and export, and more. Members who do not manage the space can only view some of it.
@@ -126,6 +126,6 @@ To leave an organization, open “Settings” > “Organizations” and choose �
 
 The space can be edited again once usage is back within the limit. The server measures usage from time to time, so after you delete pages this can take a few hours.
 
-The usage of a space counts for its first owner; a space of an organization also counts toward the total of the organization. “Cloud” in “Settings” > “Storage” shows only what counts for you; if the first owner is someone else, ask them.
+The usage of a space counts for its first owner; a space of an organization also counts toward the total of the organization. “Settings” > “Storage” shows only what counts for you (in the apps, choose “Cloud”); if the first owner is someone else, ask them.
 
 Related pages: [Sharing and members](sharing.md), [Your account](accounts.md), [Write your first page](getting-started.md).

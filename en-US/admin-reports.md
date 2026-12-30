@@ -13,7 +13,7 @@ Open “Administration” > “Reports”. Site administrators handle reports to
 1. Choose “Open”. The reports due soonest are first, and late ones are marked “Overdue”.
 2. Open a report to see the reason, how many times it was reported, what reporters wrote, and earlier reports.
 
-Nobody handles a report about themselves or about a space they own. Reports of child safety are due at once.
+Nobody handles a report about themselves or about a space they own. The only exception is a site with a single administrator, who still handles such reports sent to the site. Reports of child safety are due at once.
 
 ## Check the copy of reported content
 

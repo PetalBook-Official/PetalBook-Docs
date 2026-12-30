@@ -10,7 +10,7 @@ A personal space cannot have members. To let someone see only one page, see [Sha
 
 To add, invite, or remove members, or to change their roles, you must be an owner of the space or have a role that includes managing members. Everyone who can read the space can see the list of members.
 
-The list is under “Space settings” > “Members”. On a computer, “Space settings” (“Space settings…” on a Mac) is at the bottom of the list of spaces at the top of the sidebar. On a phone, press “Me” in the bottom bar, then “⋯” beside the current space. If “Add” or “Invite” is missing, you do not have permission to manage members, or this is your personal space.
+The list is under “Space settings” > “Members”. See [Open settings](settings.md#open-settings) for how to open them. If “Add” or “Invite” is missing, you do not have permission to manage members, or this is your personal space.
 
 ## Add members
 
@@ -44,6 +44,7 @@ There is a limit on looking up people you do not know by username and on invitin
 
 ### Other ways to add people
 
+- **From the space menu**: press the name of the space at the top of the sidebar, then “Invite…” or “Add people…” under the name of the current space.
 - **From Home**: press “Share” at the top right, then “Add people by name or username”. Here the role is “Viewer” by default.
 - **Many people at once**: choose “Import CSV” in the “Add” or “Invite” window. Write one person on each line: the username or email address, a comma, and the role, for example `bob,viewer`. The role is `owner`, `editor`, or `viewer`. Press “Check”, review the result, then press “Add N rows”.
 
@@ -130,7 +131,7 @@ A copy has the page as it is now, without later changes. Open “Share” and ch
 
 - **“PDF” or “Print or save as PDF”**: laid out as it prints. If your app cannot make or print one, the choice is not there.
 - **“Markdown” or “HTML”**: the page as last saved.
-- **“Text”**: the title and the text without formatting.
+- **“Text”**: the title and the text without formatting. It is not offered if your browser or app cannot open the share panel of the system.
 - **“Attachments”**: files used in the page, up to 20 at a time and 100 MB together.
 
 What you can do with it depends on where you use PetalBook:

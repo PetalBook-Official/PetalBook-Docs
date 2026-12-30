@@ -81,11 +81,11 @@ Favorites are visible only to you. Each space holds at most 200.
 
 To remove a favorite, press the star again, or choose “Remove from favorites” in the menu.
 
-Favorites appear on “Home”, and on a computer also under “Favorites” in the sidebar. Drag them, or use the “Move up” and “Move down” arrows, to change the order. Moving or renaming an item in the app does not affect favorites. An item marked “Unavailable” no longer exists. Press “Clear” (×) to remove it.
+Favorites appear on “Home”, and on a computer also under “Favorites” in the sidebar. Drag them to change the order; on a touch screen, press and hold first. Moving or renaming an item in the app does not affect favorites. An item marked “Unavailable” no longer exists. Press “Clear” (×) to remove it.
 
 ## Pin pages in a folder
 
-Pinned pages come first in their folder, for every member of the space. Choose “Pin to top” in the menu of a page in a list, or in the ⋯ menu at the top right of an open page. Choose “Unpin” to undo it. Change the order with the “Move up” and “Move down” arrows beside the pages.
+Pinned pages come first in their folder, for every member of the space. Choose “Pin to top” in the menu of a page in a list, or in the ⋯ menu at the top right of an open page. Choose “Unpin” to undo it. If you can edit, drag the pages to change their order, or choose “Move up” or “Move down” in the menu of a page in the list.
 
 A folder holds at most 20 pinned pages. Folders cannot be pinned. A page moved to another folder is no longer pinned. Pinned pages are not shown first while you filter, sort by hand, or use a layout other than list or cards.
 

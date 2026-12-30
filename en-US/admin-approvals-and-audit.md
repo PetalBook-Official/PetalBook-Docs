@@ -57,7 +57,7 @@ Site administrators set this under “Settings” > “Records”:
 | Audit rows kept in all | 100,000 |
 | Days rows of the optional categories are kept | 30 |
 
-By default a row is removed only when it is both older than the days and beyond the newest rows. You can set the days for each category. Another setting, “Days the audit rows of views and exports are kept at least”, can only be made stricter by organizations.
+By default a row is removed only when it is both older than the days and beyond the newest rows. Rows of the optional categories (sign-ins that succeeded, reads, downloads, and API calls) are also removed when they are older than “Days rows of the optional categories are kept”. You can set the days for each category. Another setting, “Days the audit rows of views and exports are kept at least”, can only be made stricter by organizations.
 
 **Note**: “Purge rows…” in the menu of the log deletes records at once, whatever these settings say. Deleted records cannot be restored.
 
