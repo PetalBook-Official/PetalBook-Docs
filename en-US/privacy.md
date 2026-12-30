@@ -190,7 +190,7 @@ We give at least 30 days’ notice before a material change takes effect, and up
 
 ## Contact
 
-- Email: contact@petalbook.app
+- Email: support@petalbook.app
 
 If the English and Chinese versions differ, the English version applies.
 
