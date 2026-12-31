@@ -113,15 +113,15 @@ To leave an organization, open “Settings” > “Organizations” and choose �
 | What you see | Reason | What you can do |
 | --- | --- | --- |
 | You can read, but there is no “New” and no other message | Your role in the space or in the organization is viewer | Ask an owner of the space to change your role. If you still cannot edit, ask an organization administrator to change your role in the organization |
-| A message that the space is read only, naming the disk or page limit | A usage limit is exceeded | See below |
-| The space is read-only and needs a repository of its own | The server requires the space to be connected to an external Git repository (a place that keeps files and their history), and its last day has passed | An owner [connects one](git-sync.md#when-a-repository-of-your-own-is-required). Nothing is deleted |
+| “Read-only: … over disk limit.” or “Read-only: … over page limit.” | A usage limit is exceeded | See below |
+| “Read-only until a repository is connected.” or “Read-only until the owner connects a repository.” | The server requires the space to be connected to an external Git repository (a place that keeps files and their history), and its last day has passed | An owner [connects one](git-sync.md#when-a-repository-of-your-own-is-required). Nothing is deleted |
 | “Disabled” | An administrator disabled the space, and nobody can open it | Contact the administrator |
 | “Archived” | The space has not been used for a long time | Open it and wait until its content is restored |
 
 **When a usage limit is exceeded**, you can still read, search, export, and delete pages. Text you are editing is kept as a draft. What you can do:
 
 - **Page limit exceeded**: delete pages that are not needed.
-- **Disk limit exceeded**: ask an administrator to delete a space that is no longer needed, or have an owner of the space open “What you can do” in the message, press “Sync settings”, and move the space to storage of their own. Deleting only pages does not reduce disk use, because history is kept.
+- **Disk limit exceeded**: ask an administrator to delete a space that is no longer needed, or have an owner of the space press “Options” in the notice, press “Sync settings”, and move the space to storage of their own. Deleting only pages does not reduce disk use, because history is kept.
 - **Either limit**: ask an administrator to raise it.
 
 The space can be edited again once usage is back within the limit. The server measures usage from time to time, so after you delete pages this can take a few hours.

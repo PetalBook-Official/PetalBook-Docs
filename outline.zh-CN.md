@@ -119,6 +119,7 @@
 | `devices` | 没有网络时使用 PetalBook | 已写 |
 | `without-account` | 不登录账号使用 PetalBook | 已写，草稿：手机应用的正式版打开此功能后发布 |
 | `device-storage` | 设备上的存储空间 | 已写 |
+| `android-apk` | 在 Android 上安装 APK | 已写，草稿：官网提供 APK 时发布，官网 `site.json` 的 `apkGuide` 同时打开 |
 
 ### 场景教程
 

@@ -21,7 +21,7 @@
     { "id": "data", "zh-CN": "数据", "en-US": "Your data",
       "pages": ["history", "import", "export", "git-sync", "api-and-mcp"] },
     { "id": "settings", "zh-CN": "设置和设备", "en-US": "Settings and devices",
-      "pages": ["settings", "usage", "devices", "without-account", "device-storage"] },
+      "pages": ["settings", "usage", "devices", "without-account", "device-storage", "android-apk"] },
     { "id": "guides", "zh-CN": "场景教程", "en-US": "Guides",
       "pages": ["guide-personal-notes", "guide-team-wiki", "guide-public-site"] },
     { "id": "admin", "zh-CN": "管理", "en-US": "Administration",

@@ -105,5 +105,6 @@ The message gives the reason. Common ones are that the file is over the limit fo
 - “PetalBook was updated. Load it again.”: press “Load again”.
 - Changes were not sent, and the message ends with “this version of the app is too old. Update the app.”: update the app. Unsent changes are still on the device. **Do not delete the app**, or they are lost.
 - A computer app says “A new version is ready”: press “Restart to update” at the bottom of the sidebar. In a narrow window, it is under “Me”.
+- “Made by a newer version, so it can only be viewed here.”: a newer version of PetalBook created the page. You can read it, and edit it after you update the app.
 
 Related pages: [Get help and send feedback](support.md), [Use PetalBook without a connection](devices.md), [Your account](accounts.md).

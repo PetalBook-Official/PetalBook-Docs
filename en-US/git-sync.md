@@ -18,11 +18,14 @@ A site can require spaces to be kept in a Git repository of their own. A space t
 
 A notice at the top gives the last day. Everyone in the space sees it. Until then you can work as usual.
 
-Owners have the button “Connect repository” in the notice. Other members are asked to contact the owner. The notice can be closed; it comes back the next day.
+- **Owners** see “No repository: read-only after …” and the button “Connect”.
+- **Other members** see “Read-only after … unless the owner connects a repository.”
+
+The notice can be closed; it comes back the next day.
 
 ### After the last day
 
-The space is read only. The notice at the top says why, and it cannot be closed.
+The space is read only. The notice at the top cannot be closed: owners see “Read-only until a repository is connected.”, and other members see “Read-only until the owner connects a repository.”
 
 - **Still works**: opening, reading, and searching pages. Text you type is kept as a draft. Connecting a repository.
 - **Does not work**: saving versions, and creating, changing, moving, or deleting pages and files.
@@ -33,7 +36,7 @@ There is no button to ask for more time. An administrator can give all spaces mo
 
 ### Connect step by step
 
-Press “Connect repository” in the notice. You can also choose “Help” in the account menu (on a phone, under “Me”), then “Connect your own repository, step by step”. The guide lists the steps and ticks those that are done:
+Press “Connect” in the notice. You can also choose “Help” in the account menu (on a phone, under “Me”), then “Connect your own repository, step by step”. The guide lists the steps and ticks those that are done:
 
 1. **Connect your account** on the platform, for example GitHub: press “Connect” and authorize PetalBook there.
 2. **Choose a repository**: press “Open sync settings”, then “Change” and “Your own repository”, and follow [Connect a repository](#connect-a-repository).
