@@ -25,6 +25,7 @@ The “Space” group in settings shows the name of the space. To change another
 | Section | What it holds |
 | --- | --- |
 | “Profile” | Name, username, email, picture, your groups, a copy of your account data, and account deletion. See [Accounts](accounts.md#change-your-profile) |
+| “Notifications” | Notifications on this device, what you are notified about, and whether notices show details. See [Activity](notifications.md) |
 | “Security” | Sign-in methods, and “Signed-in devices”, where you can see your other devices and sign them out. See [Manage how you sign in](accounts.md#manage-how-you-sign-in) |
 | “Blocked people” | Block or unblock other people |
 | “API tokens” | Tokens and apps that let other programs use your account |
@@ -45,7 +46,6 @@ These settings are under “Preferences” and are saved automatically.
 | “A click on a page in a list opens” | The full page or a side peek. On a phone the full page always opens | Your account |
 | “Default page width” | “Standard”, “Wide”, or “Full”. A page that sets its own width keeps it. On a phone all three look the same | Your account |
 | “Default edit mode” | Opens pages in “Visual”, “Markdown source”, or “Side by side”. “Side by side” needs a wide window. Changing the mode in the editor also changes this | This device |
-| “Browser notifications” | See [Turn on browser notifications](notifications.md#turn-on-browser-notifications). Shown only in the web version | This browser |
 | “Varied greetings” | When off, the home page shows only a plain greeting | This device |
 
 In a browser, “this device” means the browser you are using.
@@ -87,6 +87,5 @@ Settings for managing a site or an organization are not here. They are under “
 | You cannot import files or export the space | Importing needs permission to edit, and the space must not be read-only. An administrator may have restricted exporting |
 | Name, icon, or inbox cannot be changed | You are not an owner. While [the space is read-only](spaces.md#a-space-cannot-be-edited), the name and icon cannot be changed either |
 | “Clean up attachments automatically” cannot be changed | You are not an owner, or an organization or site administrator set or restricted it |
-| No “Browser notifications” | You are using the computer or phone app |
 
 Related pages: [Accounts](accounts.md), [Spaces](spaces.md), [Storage on your device](device-storage.md).

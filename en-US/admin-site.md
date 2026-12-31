@@ -25,6 +25,22 @@ The server must have a public address (see [Configure a server](self-hosting-con
 
 Until mail is on, email verification, password reset, and open registration cannot send anything. “None” as the encryption is accepted only for a mail relay on the server itself.
 
+## Set up push notifications
+
+Push services carry [notifications](notifications.md) to phones and browsers when PetalBook is closed. Open “Push”. Each service has its own row.
+
+| Row | What to enter |
+| --- | --- |
+| “Web” | Nothing: the server makes the key itself |
+| “Google” | The service account key (the .json file) of the Firebase project that the Android app was built with |
+| “Apple (production)”, “Apple (development)” | The key (the .p8 file), “Key ID”, “Team ID”, and “App ID” |
+
+Press “Add” or “Replace” in a row, fill in the form, and press “Save”. You may be asked to verify your identity again. A saved key is encrypted and never shown again. After “Remove”, nothing is pushed to those devices.
+
+“Send test notification” sends one to your own devices and shows what each push service answered. “Announcements not delivered” counts devices that an urgent announcement did not reach within 24 hours, counted since the server started.
+
+The server must be able to reach the push services. What passes through them is described in [What a notice shows](notifications.md#what-a-notice-shows).
+
 ## Set up sign-in and security
 
 Open “Sign-in & security”. You may be asked to verify your identity again.
@@ -109,7 +125,7 @@ Both lists can be searched and filtered, and downloaded with “Export CSV”.
 Open “System status”.
 
 - **Status**: what needs a look (such as failing mail or low storage), the queues, the scheduled work with its last and next run, and information about the server. The record of scheduled work starts again when the server restarts.
-- **Background jobs**: exports, moves, merges, and other jobs, with their state and why one did not finish. Jobs that ended are kept for 30 days. A job interrupted by a restart does not go on by itself.
+- **Background jobs**: exports, moves, merges, and other jobs, with their state and why one did not finish. Jobs that ended are kept for 30 days. After a restart, exports, moves, repository connections, and purges from the recycle bin go on by themselves; an export is tried at most three times. A bulk action is marked as interrupted, and a restore from the recycle bin is undone.
 
 If registration is open or a space is public, the “Status” tab also warns about a missing contact address or terms of service.
 

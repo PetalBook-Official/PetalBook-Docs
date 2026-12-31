@@ -45,6 +45,8 @@ Nobody can approve their own request, and a request lapses after 24 hours. After
 1. For a space, choose “Export…” in its menu under “Spaces”; several spaces can be selected together. For a person, open them and press “Export this person’s data…”.
 2. When it is ready, download it under “Exports”.
 
+**What an export of a person holds**: the spaces that the person owns alone, with no other members. Organization administrators get those of their organization, never the personal space. Site administrators also get the personal space. Spaces that others are in are not included; export them under “Spaces”. The person's account data is not part of the export.
+
 The file is a zip with the files of the spaces and the addresses of their remote repositories, without passwords or tokens. Other people's drafts that are not saved as a version are left out. Files are removed after 7 days by default.
 
 ## Set how long audit records are kept
