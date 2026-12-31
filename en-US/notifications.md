@@ -52,24 +52,53 @@ You usually see only the few types that match your role and the features you use
 
 ## Turn on browser notifications
 
-Once they are on, your browser shows a notice for a new update while a PetalBook tab is open and you are not looking at it. It may take about a minute. Nothing appears after you close every tab.
+A browser notification can tell you about a new update. In most browsers it also arrives when no PetalBook tab is open.
 
-1. [Open “Settings”](settings.md#open-settings) > “Preferences” and find “Browser notifications”.
-2. Turn on the switch and press “Continue”.
+1. [Open “Settings”](settings.md#open-settings) > “Notifications”.
+2. Under “This device”, press “Turn on” beside “Notifications when closed”.
 3. Choose to allow notifications when the browser asks.
 
-Each browser needs its own permission. By default, a notice shows only how many updates are new. To show what they say, turn on “Show what the update is about”. **People near you may then see names of spaces and people.**
+The first time you press the bell “Activity” (on a phone, “Activity” in the bottom bar), the browser may also ask. Where the browser allows notifications, they stay on until you turn them off. Each browser needs its own permission.
 
-The phone and computer apps do not have this setting. When you are signed in, an Android app that offers “Keep on this device” shows [reminders of to-dos](todos.md#how-a-reminder-reaches-you) as system notifications, and no other updates. The apps for iPhone, iPad, and computers show no system notifications.
+If the row is called “Browser notifications” and says “On, while open”, notices appear only while a PetalBook tab is open and you are not looking at it; they can take about a minute. This is so for browsers that cannot receive notifications when closed. On an iPhone or iPad, add PetalBook to the Home Screen first and turn notifications on there.
 
-## Browser notifications do not appear
+## Notifications on your phone
 
-- Check that the switch says “On” and that a PetalBook tab is open.
-- Nothing appears while you are looking at the app.
-- If a message says that the browser refused notifications, allow them in the site settings next to the address bar, load the page again, then turn on the switch.
-- If a message says that the browser does not support notifications, or that they need https, you cannot use them with this browser or address.
-- Check that your operating system lets the browser show notifications, and whether do not disturb is on.
-- Phone browsers usually show nothing, even with the switch on. If you need reminders, use [email reminders](todos.md#how-a-reminder-reaches-you).
+The Android app can receive notifications while it is closed, if you are signed in, the phone has Google services, and the server is set up for it. From Android 13, the app asks once for permission after you first sign in. You can also turn them on in “Settings” > “Notifications” with “Turn on”. If it says “Off in system settings”, allow notifications for PetalBook in the system settings. If it says that the device cannot receive notifications, to-do reminders that the phone schedules itself still appear.
+
+The apps for iPhone, iPad, and computers show no system notifications.
+
+## Choose what to be notified about
+
+Under “Settings” > “Notifications” > “What to notify about”, turn each group on or off. The choice applies to every device you are signed in on.
+
+| Group | Includes | At first |
+| --- | --- | --- |
+| “Shares, invitations and mentions” | Invitations, pages shared with you, and mentions | On |
+| “To-do reminders” | [Reminders](todos.md) of to-dos | On |
+| “Account and security” | Changes to your account, administrators' actions that concern you, and similar events | On |
+| “Urgent announcements” | Announcements marked as urgent | On |
+| “Other notifications” | Everything else, such as sync, usage limits, and exports | Off |
+
+Turning “To-do reminders” off also stops the reminders that your phones schedule themselves. Problems in pages and attachments are shown only in Activity. These groups decide what reaches a closed app or browser; Activity still shows everything.
+
+## What a notice shows
+
+With “Show details” on, which is the default, a notice says who and what. With it off, it says only the kind, such as “New share or invitation”. A to-do always shows its name and space.
+
+The details are encrypted for your device, so the services that carry notices (run by Apple, Google, and browser makers) cannot read them. They can see that a notice was sent to a device, when, and its kind.
+
+**People near you may see names of spaces and people on your screen.** Whether a locked screen shows the details or only the kind depends on the settings of your device.
+
+## A notification does not arrive
+
+- Check that the group is on under “What to notify about”, and that the device says “On” under “This device”.
+- An update that you read within a few seconds is not sent. Beyond 20 notices an hour, you get one general notice; reminders and account notices are not held back.
+- A notice is kept for a device that is off for up to 24 hours, a reminder for one hour after its time.
+- If a message says that the browser blocked notifications, allow them in the site settings next to the address bar, then turn them on again.
+- If the row says “This server only notifies while open”, keep a PetalBook tab open.
+- Check that your operating system lets the browser or app show notifications, and whether do not disturb is on.
+- If you need a reminder on a device without notifications, use [email reminders](todos.md#how-a-reminder-reaches-you).
 
 ## How long updates are kept
 

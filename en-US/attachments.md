@@ -111,6 +111,25 @@ When an upload fails, a message names the file and the reason, and nothing is in
 
 If you added a file in the app without a connection and the space does not take it, the file stays on your device and the app gives the reason. You can save it elsewhere, put it in the drop area, or remove it from the page. If an administrator allows the type later, the file is sent by itself.
 
+## Where attachments are kept
+
+This depends on the space. Its owners see the place under “Space settings” > “Sync”, in the “Attachments” row.
+
+| Shown as | Where the files are | A removed file |
+| --- | --- | --- |
+| “PetalBook server” | On the server, outside the version history. This is the case for a space made on the server without a Git repository of its own | Is deleted after 30 days |
+| “Stored with the notes” | In the Git repository of the space | Stays in the history |
+| “Separate repository” | In a [second Git repository](git-sync.md#store-attachments-separately) | Stays in the history of that repository |
+| “Site's bucket” | In a storage bucket of the site | Is deleted after 30 days |
+
+For files kept on the PetalBook server:
+
+- The same file added more than once in a space takes room only once.
+- They count toward the [disk limit](usage.md), also when the pages of the space are in a repository of your own.
+- A file removed by a cleanup can be restored for 30 days and does not count during that time. “Restorable attachments” in the same place shows how much such files take. Restoring one needs free room again.
+- After the 30 days the file is deleted permanently. Earlier versions of pages that used it can no longer show it.
+- When a space is deleted, its files are kept as long as the space is in the recycle bin.
+
 ## Clean up unused attachments
 
 A file that no page or draft refers to stays in the space until it is cleaned up. This includes the attachments of deleted pages. Only those who manage the space, usually its owners, can clean up. A file is listed once it has been in the space for 7 days.
@@ -124,7 +143,7 @@ A file that no page or draft refers to stays in the space until it is cleaned up
 
 To restore files, press “Recently removed” on the “Problems” page, select them, and press “Restore … files”.
 
-A cleanup usually does not reduce the disk usage of the space, because its history keeps the files.
+Whether a cleanup frees room depends on [where the attachments are kept](#where-attachments-are-kept). Files on the PetalBook server stop counting toward the disk limit when they are removed. Files in a Git repository usually stay in its history, so the usage does not go down. You can also clean up while a space is read-only because it is over a limit.
 
 To clean up automatically, those who manage the space can turn on “Clean up every day” under “Clean up attachments automatically” in “Space settings” > “General”. It is off by default. When it is on, unused attachments that have been in the space long enough (30 days by default) are removed, and the owners of the space are notified. These removals can also be undone for 30 days. If organization or site administrators have set this for everyone, you cannot change it here.
 

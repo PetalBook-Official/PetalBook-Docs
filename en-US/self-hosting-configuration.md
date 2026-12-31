@@ -67,6 +67,12 @@ CREATE DATABASE petalbook OWNER petalbook TEMPLATE template0 ENCODING 'UTF8' LC_
 
 Prefer the environment variable, so that the password does not appear in the list of processes.
 
+## Where attachments are kept
+
+Attachments of spaces without a Git repository of their own are files in `attachments/` in the data directory. Include this folder when you plan disk space. If you put it on a separate disk, make sure that the disk is mounted before the server starts: while the folder is missing or empty, these attachments cannot be read, added, or removed. Text is not affected. The folder belongs to one database.
+
+To keep attachments in an S3-compatible bucket instead, see [Keep attachments in a bucket](admin-storage.md#keep-attachments-in-a-bucket). Which types of files people can add is a [setting in the app](admin-storage.md#choose-which-files-can-be-attached).
+
 ## Change the upload and import limits
 
 | Option | Meaning | Default | Highest |

@@ -41,6 +41,8 @@ Open “Share” and choose “Send a copy”, then “Print or save as PDF”, 
 
 A large folder or space, for example with more than 2,000 files or 64 MB, cannot be downloaded directly. Press “Generate in the background”. You are notified when it is ready. If a single page is too large, export its folder, or the whole space if the page is at the top level.
 
+If the server restarts while the file is being made, it starts again by itself. After three tries it fails.
+
 1. Open “Settings” and choose “Import & export”.
 2. Under “My exports”, press “Download”.
 

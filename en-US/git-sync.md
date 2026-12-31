@@ -6,7 +6,7 @@ title: Sync with a Git repository
 
 This page explains how to keep the files of a space in step with a Git repository of your own.
 
-Sync works both ways. Changes saved in PetalBook are sent to the repository, and changes made in the repository come back. The repository holds pages as Markdown files in folders, attachments under `assets/`, and space settings in `.petalbook/`. Drafts not yet saved as a version and empty folders are not written.
+Sync works both ways. Changes saved in PetalBook are sent to the repository, and changes made in the repository come back. The repository holds pages as Markdown files in folders, attachments under `assets/` (unless they are [kept elsewhere](attachments.md#where-attachments-are-kept)), and space settings in `.petalbook/`. Drafts not yet saved as a version and empty folders are not written.
 
 Only an owner of the space can set this up, under “Space settings” > “Sync”. A personal space can be connected too.
 
@@ -25,6 +25,10 @@ Only an owner of the space can set this up, under “Space settings” > “Sync
 4. Enter the “Repository address” (an `https://` or SSH address without a password) and the “Branch” (empty means `main`).
 5. Press “Connect”. A long connection continues in the background, and you can leave the page.
 
+Under the address, the page lists the Git services that are accepted here. A host that cannot send file contents on demand is refused by default, and nothing is connected; an administrator [can allow it](admin-storage.md#hosts-that-cannot-send-contents-on-demand). Bitbucket access keys can only read and cannot be used.
+
+If the attachments of the space are kept on the PetalBook server, they do not go into this repository. They either move to a second repository, named after the first with `-assets` at the end, or stay on the server until you connect one. In the second case, the page says so; press “Confirm and connect”.
+
 If you know the values, choose “Advanced: fill in directly”. An administrator may allow only some hosts.
 
 A space kept in the organization’s or the site’s storage must first be moved to “This server”. After a move, it may be some time before the space can be moved again. If attachments are stored separately, move them back into the space first.
@@ -40,6 +44,8 @@ A space kept in the organization’s or the site’s storage must first be moved
 | “My GitHub connection” | Syncs as you; it stops if you disconnect, lose the right to manage the space, or the connection expires |
 
 3. Choose from the list, or enter `owner/name`, then finish the steps.
+
+If an administrator added a GitLab or Gitea host, you can connect your account there under “Settings” > “Connected accounts” too, and then sync new spaces or spaces you already have to it.
 
 When you create a new space, you can also choose “Sync to GitHub” under “Where it is stored”. Enter the “Owner” and “Name on GitHub”; “Private” is selected at first. By default, attachments go to a second repository, see [Store attachments separately](#store-attachments-separately).
 
@@ -61,7 +67,7 @@ Changes made elsewhere arrive at once when the host notifies the server, and oth
 1. Press “Manage”, then “Disconnect”.
 2. Confirm with “Disconnect”.
 
-The space is then kept on the server only, with its pages and history. The saved token or key is deleted, and the repository is not touched. A repository provided by the organization’s or the site’s storage cannot be disconnected this way. It may also be refused if an administrator requires a repository. If attachments are stored separately, first move them back into the space and disconnect their repository.
+The space is then kept on the server only, with its pages and history. The saved token or key is deleted, and the repository is not touched. A repository provided by the organization’s or the site’s storage cannot be disconnected this way. It may also be refused if an administrator requires a repository. If attachments are stored separately, first move them back and disconnect their repository.
 
 ## The space and the repository both have content
 
@@ -95,14 +101,14 @@ Attachments can have a repository of their own, so that the main one stays small
 
 **A new space** that you create with “Sync to GitHub” does this by default: “Sync attachments to a place of their own” is selected, and a second repository is created, named after the first with `-assets` at the end. Clear the checkbox to keep attachments with the pages. If the site has a bucket for attachments, you choose under “Where attachments go” instead.
 
-**A space that you connect to a repository of your own** keeps its attachments in that repository until you connect a second one:
+**A space that you connected to a repository of your own** can have a second one added later. Until then, its attachments stay where they are: on the PetalBook server, or in the repository of the space.
 
 1. Under “Sync”, press “Attachments”.
 2. Enter the “Repository address” and a “Token”, then press “Connect”.
-3. To move files already in the space, press “Move attachments” under “Move existing attachments”.
+3. Files on the PetalBook server now move by themselves. To move files that are in the repository of the space, press “Move attachments” under “Move existing attachments”.
 
 You can go on using the space during the move. If the connection drops, the move goes on by itself after a short time, from where it stopped, also after a restart of the server. If it still makes no progress after several tries, or if the token is refused, you see “The move failed”. Fix the cause and press “Try again”. Files that were already copied are not copied again.
 
-To go back, use “Move attachments back into the space”. This does not go on by itself after a failure: press “Try again”. After a move, it may be some time before attachments can be moved again. When the attachment repository cannot be reached, attachments that are not cached show a placeholder, and uploads wait.
+To bring the attachments back from a second repository, use “Move attachments back to the PetalBook server”; they then count toward your usage there. That repository stays unchanged, and you can then disconnect it. From a site’s bucket, use “Move attachments back into the space”; this one does not go on by itself after a failure, so press “Try again”. After a move, it may be some time before attachments can be moved again. When the attachment repository cannot be reached, attachments that are not cached show a placeholder, and uploads wait.
 
 Related pages: [Spaces](spaces.md), [Images and attachments](attachments.md), [Troubleshooting](troubleshooting.md#a-space-cannot-be-edited-or-synced).

@@ -46,6 +46,23 @@ The rule applies to everyone, administrators included, and to files added from t
 
 **Note**: unless all types are allowed, the server also refuses some files whose content clearly does not match the extension. This is not a protection against harmful files.
 
+## Add Git services
+
+Site administrators only. People can connect a space to any Git server by address. For an account they connect once, set up the service under “Storage & sync” > “Connections”: GitHub through a GitHub App, and GitLab, Gitea, Forgejo, or Codeberg under “Hosts”.
+
+1. On the Git service, create an OAuth application. Its callback address is shown in PetalBook once you have entered an ID.
+2. In PetalBook, press “Add a host” and choose the “Kind of host”.
+3. Enter the “Id”, “Host”, and optionally “Name people see”, then the “Client ID” and “Client secret” of the application.
+4. Save. The server checks the host before it keeps anything.
+
+The server needs a public address, and the list of allowed hosts on “Rules” must include the host. People then connect their account under “Settings” > “Connected accounts”.
+
+## Hosts that cannot send contents on demand
+
+To save room, the server fetches old versions of files from a remote repository only when someone asks for them. Some Git hosts cannot do this. By default, connecting a space to such a host is refused. A host that has not been checked yet is checked when a space is connected. Spaces that are already connected go on working.
+
+To allow these hosts, set “Remotes that cannot sync partially” under “Settings” > “Storage” to “Allow: clone it in full”. The server then keeps a complete copy of each such repository, which takes more room. The site and each organization can set the value. For a host added under “Hosts”, its card shows under “Partial sync” whether it can.
+
 ## Connect your organization's GitHub
 
 The site must have a GitHub App set up under “Connections”.
@@ -74,14 +91,14 @@ Under “Settings” > “Storage”, set “Where attachments go”. The site a
 | “In the space's own repository” | Together with the pages |
 | “In the site's bucket” | In the [bucket](#keep-attachments-in-a-bucket), if one is set up |
 
-Existing spaces do not change. Their owners can [move the attachments](git-sync.md#store-attachments-separately).
+This does not apply to a space without a repository: its attachments are on the PetalBook server. Existing spaces do not change. Their owners can [move the attachments](git-sync.md#store-attachments-separately).
 
 ## Change where existing spaces are stored
 
 1. Open “Storage & sync” > “To move”.
 2. Press “Move” beside a space, or “Move all”.
 
-Notes, drafts, links, and favorites stay as they are, and the old repositories are left unchanged.
+Notes, drafts, links, and favorites stay as they are, and the old repositories are left unchanged. If the attachments of a space are on the PetalBook server and would stay there, you are asked to confirm this.
 
 ## Set server storage rules and budget
 
@@ -111,6 +128,6 @@ Site administrators only. The bucket can be any S3-compatible storage.
 3. Press “Save and check”. The keys are never shown again.
 4. Set “Where attachments go” to “In the site's bucket” under “Settings” > “Storage”, or let owners move their space in its sync settings.
 
-The bucket is not part of a server backup; protect it separately.
+A file removed from a space is deleted from the bucket 30 days later. The bucket and attachment repositories are not part of a [server backup](self-hosting-maintenance.md#what-to-back-up); protect them separately.
 
 Related pages: [Usage and limits](usage.md), [Manage the site](admin-site.md), [Back up and check a server](self-hosting-maintenance.md).
