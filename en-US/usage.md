@@ -45,7 +45,7 @@ What you can do:
 
 - **Page limit**: delete pages that are not needed. **Deleted pages cannot be recovered in the app**, so [export](export.md) what you want to keep first.
 - **Disk limit**: deleting pages does not reduce disk use, because history is kept. If the attachments of a space are kept on the PetalBook server, [clean up unused attachments](attachments.md#clean-up-unused-attachments): removed files no longer count. You can also ask an administrator to delete a space that is no longer needed; its disk use is released at once.
-- **Either limit**: ask an administrator to raise it. “What you can do” in the bar lists further ways.
+- **Either limit**: ask an administrator to raise it. “Options” in the notice lists further ways.
 
 Pages are counted again at the next measurement, which can take a few hours. Once usage is within the limit, the spaces can be edited again.
 
