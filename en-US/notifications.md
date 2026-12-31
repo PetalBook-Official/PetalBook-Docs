@@ -66,8 +66,6 @@ If the row is called “Browser notifications” and says “On, while open”, 
 
 The Android app can receive notifications while it is closed, if you are signed in, the phone has Google services, and the server is set up for it. From Android 13, the app asks once for permission after you first sign in. You can also turn them on in “Settings” > “Notifications” with “Turn on”. If it says “Off in system settings”, allow notifications for PetalBook in the system settings. If it says that the device cannot receive notifications, to-do reminders that the phone schedules itself still appear.
 
-The apps for iPhone, iPad, and computers show no system notifications.
-
 ## Choose what to be notified about
 
 Under “Settings” > “Notifications” > “What to notify about”, turn each group on or off. The choice applies to every device you are signed in on.

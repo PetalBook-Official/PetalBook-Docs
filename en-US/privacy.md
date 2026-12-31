@@ -92,6 +92,7 @@ We share personal information only in these cases:
   | --- | --- | --- |
   | Servers and storage | [to be filled in] | [to be filled in] |
   | Sending email | [to be filled in] | [to be filled in] |
+  | Push notifications (only to devices where you turned them on; the content is encrypted and these companies cannot read it, they see only which device a notification goes to, when, and its category) | Apple, Google, browser makers | [to be filled in] |
   | Captcha | [to be filled in; remove if not used] | [to be filled in] |
 
 - **At your request**: the Git host, sign-in method, or API program you connect, or pages you publish to GitHub Pages.
@@ -120,7 +121,7 @@ We share personal information only in these cases:
 | Deleted spaces | 30 days in the recycle bin, then removed |
 | Backups | [to be filled in] |
 
-Deleted pages and attachments are removed from the space but stay in its version history until the whole space is removed. [if object storage is used: attachments stored there are deleted 30 days after they are removed and are not in the version history]
+Deleted pages are removed from the space but stay in its version history until the whole space is removed. Attachments kept on the PetalBook server are deleted 30 days after they are removed and are not in the version history. Attachments kept in the Git repository of the space stay in its version history.
 
 ### Deleting your account
 
