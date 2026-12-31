@@ -4,11 +4,11 @@ title: Sharing and members
 
 [简体中文](../zh-CN/sharing.md)
 
-To use a set of notes with other people, create a [shared space](spaces.md#create-a-shared-space) and make them members.
+To use a set of notes with other people, create a [shared space](spaces.md#create-a-shared-space) and make them members. You can also let people use a whole space without making them members: see [Share a whole space](#share-a-whole-space).
 
 A personal space cannot have members. To let someone see only one page, see [Share a single page](#share-a-single-page). To send a page or save content from another app, see [Send a copy of a page](#send-a-copy-of-a-page) and [Save content from other apps](#save-content-from-other-apps).
 
-To add, invite, or remove members, or to change their roles, you must be an owner of the space or have a role that includes managing members. Everyone who can read the space can see the list of members.
+To add, invite, or remove members, or to change their roles, you must be an owner of the space or have a role that includes managing members. People who can read the space can see the list of members, except those who have the space only by its link.
 
 The list is under “Space settings” > “Members”. See [Open settings](settings.md#open-settings) for how to open them. If “Add” or “Invite” is missing, you do not have permission to manage members, or this is your personal space.
 
@@ -81,12 +81,90 @@ If you give up your own ownership, you are asked to confirm, and only another ow
 After that:
 
 - The person can no longer open the space as a member. If a group they are in is also in the space, they still have access through the group.
+- If the space is [open to the organization](#open-the-space-to-your-organization), or the person opened [its link](#open-the-space-by-a-link), they can still open it that way. To stop that, change “General access” or block them.
 - The person can still open pages that were shared with them by name. To end that, see [Share a single page](#share-a-single-page).
 - What they saved to pages stays in the space.
 - Drafts of theirs that were not yet saved as a version are not written to the page and are not deleted. They are saved to the page only if the person can edit the space again.
 - When an administrator exports the space, the text of these drafts and the attachments that only they use are left out. If the export includes the full history, the attachments are in it.
 
 To leave a space yourself, see [Leave a space](spaces.md#leave-a-space).
+
+## Share a whole space
+
+You can let people who are not members read a whole shared space, or read and edit it. This covers all its pages, also pages added later. A personal space cannot be opened this way.
+
+To change it, open “Share” at the top right of Home, or “Space settings” > “Members”, and find “General access”. You must be allowed to manage members. For a link, you must also be allowed to manage the space. Owners can do both.
+
+### Who may open the space
+
+The first choice says who, the second what they can do: “Can read” or “Can edit”.
+
+| Choice | Who can use the space besides its members |
+| --- | --- |
+| “Members of the space only” | Nobody |
+| “Everyone in …” | Everyone in the organization of the space. Not there if the space belongs to no organization |
+| “Anyone signed in with the link” | Anyone with an account on this server who has the link, and everyone in the organization of the space |
+
+Nobody can open a whole space without signing in. A person whose organization role is “Viewer” can only read the organization’s spaces, also with “Can edit”.
+
+When you let more people in, or let them do more, you are asked to confirm. When you narrow the access, it takes effect at once.
+
+When you create a space in an organization, you can choose its general access there too, except the link. The administrator decides what a new space starts with.
+
+### Open the space to your organization
+
+Choose “Everyone in …”, then confirm with “Open” (to read) or “Allow” (to edit). People in the organization can open the space by its address, which “Copy link” copies. They can also find it in “All spaces”, under “Open to the organization”. It does not appear in their list of spaces until they add it.
+
+### Open the space by a link
+
+1. Choose “Anyone signed in with the link”.
+2. Confirm with “Turn on link” (to read) or “Allow” (to edit).
+3. Press “Copy link” in the window opened by “Share”, and send the link to people.
+
+**Note**: a link can be passed on to others.
+
+In that window you can also:
+
+- set when the link stops working, under “Ends”
+- press “Replace link”: the current link stops working, also for people who already opened it
+- see who opened the link, and press “Block” for someone who should no longer open the space by any link of it. What they have as a member stays
+
+If you choose a narrower access, the link is gone. If you turn a link on again later, it is a new one.
+
+### What people who come by the link can do
+
+They sign in and open the link. A notice at the top says whether they can read or edit by the link. They are told that the people who manage the sharing can see that they opened it. People in the organization of the space are not listed there.
+
+| With | They can |
+| --- | --- |
+| “Can read” | Read and search all pages and open their attachments. They do not see the history |
+| “Can edit” | Also add, change, move, and delete pages and folders, manage tags and views, upload files, and see the history |
+
+They do **not** see the list of members and groups, where the space is stored and how it syncs, its publishing, or its settings. They cannot export or import the space. Whether they can print or copy a page follows the [export setting](export.md) of the space. They see the name of who last edited a page.
+
+The link does not work with API tokens or AI tools, and the space cannot be kept on a device for offline use.
+
+### Add a space to your list
+
+Opening a space does not add it to your list. To add it, press “Add to my spaces” in the notice at the top. It then appears in your list of spaces and in [searches of all spaces](search.md#search-all-spaces). If you belong to an organization, a space of another organization that you came to by a link is listed under “Personal”. Adding a space does not make you a member.
+
+To take it out of your list, press “Remove from my spaces” in “All spaces”.
+
+Spaces you opened by a link are also under “Shared with me”. There, “Remove from my list” gives up what the link gave you. Open the link again to get it back.
+
+### Limits on changes through a link
+
+People who edit through a link, and are not members or in the organization of the space, have limits:
+
+- In one space, each person can make 60 changes an hour and add 100 MB a day. A change is one saved page, folder, or setting.
+- Deleting or moving a page counts as 5 changes. Renaming or removing a tag counts once for each page that has it.
+- Across all spaces and pages shared by link, one person can make 200 changes an hour and add 200 MB a day. All such people together can make 600 changes an hour and add 500 MB a day in one space.
+- One action can delete or move at most 12 pages, and change the properties or tags of at most 60.
+- When the storage of the space is 90% full, they can no longer save changes.
+
+When a limit is reached, the message says so. Text is kept and saved later. If an action has too many pages, choose fewer pages.
+
+Administrators can limit who may open spaces and pages, and who may edit; see [Limit how spaces and pages are shared](admin-organization.md#limit-how-spaces-and-pages-are-shared). If a choice cannot be picked, the list says why.
 
 ## Share a single page
 
@@ -108,7 +186,7 @@ Open “Share” and stay on “Share a link”. “General access” decides wh
 
 | Choice | Who can open the page |
 | --- | --- |
-| “Only people with access” | Members of the space and people added to the page |
+| “Only people with access” | People who can read the space, and people added to the page |
 | “Everyone in …” | Everyone in the organization of the space. Not there if the space belongs to no organization |
 | “Anyone signed in with the link” | Anyone with an account on this server who has the link |
 | “Anyone with the link” | Anyone who has the link, without signing in. They can only read |

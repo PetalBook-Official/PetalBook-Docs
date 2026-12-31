@@ -61,7 +61,7 @@ The server needs a public address, and the list of allowed hosts on “Rules” 
 
 To save room, the server fetches old versions of files from a remote repository only when someone asks for them. Some Git hosts cannot do this. By default, connecting a space to such a host is refused. A host that has not been checked yet is checked when a space is connected. Spaces that are already connected go on working.
 
-To allow these hosts, set “Remotes that cannot sync partially” under “Settings” > “Storage” to “Allow: clone it in full”. The server then keeps a complete copy of each such repository, which takes more room. The site and each organization can set the value. For a host added under “Hosts”, its card shows under “Partial sync” whether it can.
+To allow these hosts, set “Remotes that cannot sync partially” under “Settings” > “Storage” to “Allow: clone it in full”. The server then keeps a complete copy of each such repository, which takes more room. The site and each organization can set the value. For a host added under “Hosts”, its card shows under “Partial sync” whether it can. Spaces that are [required to have a repository](#require-repositories-of-their-own) cannot use such a host, whatever this setting says.
 
 ## Connect your organization's GitHub
 
@@ -98,16 +98,56 @@ This does not apply to a space without a repository: its attachments are on the 
 1. Open “Storage & sync” > “To move”.
 2. Press “Move” beside a space, or “Move all”.
 
-Notes, drafts, links, and favorites stay as they are, and the old repositories are left unchanged. If the attachments of a space are on the PetalBook server and would stay there, you are asked to confirm this.
+Notes, drafts, links, and favorites stay as they are, and the old repositories are left unchanged. While [repositories are required](#require-repositories-of-their-own), a space in a repository of its own cannot move back to this server or the site’s storage. If the attachments of a space are on the PetalBook server and would stay there, you are asked to confirm this.
 
 ## Set server storage rules and budget
 
 Site administrators only.
 
-- On “Rules”, you can require spaces to follow a remote repository (applies to new spaces or all spaces, with a grace period), list the allowed hosts, and limit the size of spaces kept only on the server. After the grace period such a space becomes read only; nothing is deleted.
+- On “Rules”, you can [require repositories of their own](#require-repositories-of-their-own), list the allowed hosts, and limit the size of spaces kept only on the server.
 - On “Budget”, set the most disk the server may use. By default it is 80% of the disk. As use approaches it, the server first reclaims what affects people least; at the critical level new attachments and new spaces are paused. Saving text always works.
 
 A space that exists only on the server is its only copy and is never removed.
+
+## Require repositories of their own
+
+A space in a repository of its own has a copy outside the server. Site administrators set how strongly this is asked for. Set up a platform under “Connections” first; see [Add Git services](#add-git-services). Where new spaces may sync must also allow a person’s own repository or the organization’s storage.
+
+Open “Settings” > “Storage” and set “Requirement for repositories of one’s own”. You can also set “Requirement” under “Storage & sync” > “Rules”; there, “All spaces use their own repository” is listed only once it is already set.
+
+### The four levels
+
+| Level | What it means |
+| --- | --- |
+| “Unified storage” | Nothing is asked or suggested. Anyone can still connect a repository |
+| “Recommend your own repository” (default) | Connecting is offered first and can be skipped |
+| “New spaces use their own repository” | Spaces made from now on need one. Spaces that exist stay as they are |
+| “All spaces use their own repository” | Existing spaces need one too, within the grace period |
+
+Spaces in a repository of their own or in the organization’s storage meet the rule. Spaces on this server or in the site’s storage do not.
+
+Beside the level you can set the “Platform” (“Any allowed host”, or one platform only). With one platform, spaces must be connected through its account connection; an address with a key or token does not count. Under the last two levels, hosts that cannot send file contents on demand are refused for new connections, whatever the [setting](#hosts-that-cannot-send-contents-on-demand) says.
+
+### The grace period and the last day
+
+“Grace period (days)” is 30 by default, from 0 to 365. A space has that many days from the latest of: when it was made, when the rule started, and when it lost its repository. For an account made ahead of time, the days of its personal space count from the first sign-in. With 0 days, a new space must be connected when it is created.
+
+After the last day the space is read only until it is connected. Nothing is deleted. What members see is described in [When a repository of your own is required](git-sync.md#when-a-repository-of-your-own-is-required).
+
+Under the last two levels, a space in a repository of its own cannot go back to the server or the site’s storage, also by moving it here.
+
+### More time and exemptions
+
+- **More time for everyone**: raise “Grace period (days)”. This moves all last days, and spaces whose new day is in the future can be written again. A lower number moves them earlier.
+- **One person**: under “Users” > “All users”, open the person, turn on “Remote exempt”, and save. The spaces they own are not asked.
+- **One space**: under “Spaces”, choose “Leave out of the remote requirement” in its menu. “Apply the remote requirement” undoes it.
+- **Everyone, ending the rule**: choose one of the first two levels. Read-only spaces can be written again at once. If you require repositories again later, the spaces that exist then stay as they are under “New spaces use their own repository”.
+
+Only site administrators can do these. There is no extension for a single space. The “Rules” tab shows how many spaces are in their grace period, past their deadline, and exempt. In “Spaces”, you can filter for “Past their deadline for a remote”.
+
+### An organization’s own rule
+
+See [Require repositories in your organization](admin-organization.md#require-repositories-in-your-organization).
 
 ## Set up the site storage organization
 

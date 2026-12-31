@@ -10,6 +10,43 @@ Sync works both ways. Changes saved in PetalBook are sent to the repository, and
 
 Only an owner of the space can set this up, under “Space settings” > “Sync”. A personal space can be connected too.
 
+## When a repository of your own is required
+
+A site can require spaces to be kept in a Git repository of their own. A space that already is, or is kept in the organization’s storage, meets this. A space kept on the PetalBook server or in the site’s storage does not.
+
+### Until the last day
+
+A notice at the top gives the last day. Everyone in the space sees it. Until then you can work as usual.
+
+Owners have the button “Connect repository” in the notice. Other members are asked to contact the owner. The notice can be closed; it comes back the next day.
+
+### After the last day
+
+The space is read only. The notice at the top says why, and it cannot be closed.
+
+- **Still works**: opening, reading, and searching pages. Text you type is kept as a draft. Connecting a repository.
+- **Does not work**: saving versions, and creating, changing, moving, or deleting pages and files.
+
+**Nothing is deleted**, neither on that day nor later. Connect the space and you can write again at once.
+
+There is no button to ask for more time. An administrator can give all spaces more time, or exempt you or one space; see [More time and exemptions](admin-storage.md#more-time-and-exemptions).
+
+### Connect step by step
+
+Press “Connect repository” in the notice. You can also choose “Help” in the account menu (on a phone, under “Me”), then “Connect your own repository, step by step”. The guide lists the steps and ticks those that are done:
+
+1. **Connect your account** on the platform, for example GitHub: press “Connect” and authorize PetalBook there.
+2. **Choose a repository**: press “Open sync settings”, then “Change” and “Your own repository”, and follow [Connect a repository](#connect-a-repository).
+3. **Wait for the first sync.** This happens by itself.
+
+If the guide names a platform, such as GitHub, the repository must be there and be connected [through GitHub](#connect-through-github). A deploy key or a token does not count then. Otherwise you can give a repository address without connecting an account: go to step 2.
+
+A new space needs a repository too. Choose one under “Where it is stored”. A new space without one gets a last day. If the site gives no days, you have to connect it while you create it.
+
+### Once it is connected
+
+Under this rule, a space in a repository of its own cannot go back to the PetalBook server or the site’s storage, and cannot be disconnected. You can connect it to another repository with “Manage” and then “Edit connection settings”.
+
 ## Connect a repository
 
 1. Open “Sync”. Press “Change” and choose “Your own repository”.
@@ -25,7 +62,7 @@ Only an owner of the space can set this up, under “Space settings” > “Sync
 4. Enter the “Repository address” (an `https://` or SSH address without a password) and the “Branch” (empty means `main`).
 5. Press “Connect”. A long connection continues in the background, and you can leave the page.
 
-Under the address, the page lists the Git services that are accepted here. A host that cannot send file contents on demand is refused by default, and nothing is connected; an administrator [can allow it](admin-storage.md#hosts-that-cannot-send-contents-on-demand). Bitbucket access keys can only read and cannot be used.
+Under the address, the page lists the Git services that are accepted here. A host that cannot send file contents on demand is refused by default, and nothing is connected; an administrator [can allow it](admin-storage.md#hosts-that-cannot-send-contents-on-demand), except for spaces that are [required to have a repository](#when-a-repository-of-your-own-is-required). Bitbucket access keys can only read and cannot be used.
 
 If the attachments of the space are kept on the PetalBook server, they do not go into this repository. They either move to a second repository, named after the first with `-assets` at the end, or stay on the server until you connect one. In the second case, the page says so; press “Confirm and connect”.
 
@@ -67,7 +104,7 @@ Changes made elsewhere arrive at once when the host notifies the server, and oth
 1. Press “Manage”, then “Disconnect”.
 2. Confirm with “Disconnect”.
 
-The space is then kept on the server only, with its pages and history. The saved token or key is deleted, and the repository is not touched. A repository provided by the organization’s or the site’s storage cannot be disconnected this way. It may also be refused if an administrator requires a repository. If attachments are stored separately, first move them back and disconnect their repository.
+The space is then kept on the server only, with its pages and history. The saved token or key is deleted, and the repository is not touched. A repository provided by the organization’s or the site’s storage cannot be disconnected this way. It is also refused while [a repository of your own is required](#once-it-is-connected). If attachments are stored separately, first move them back and disconnect their repository.
 
 ## The space and the repository both have content
 
@@ -94,6 +131,19 @@ If the branch no longer contains what the server last synced, the space is pause
 - Press “Accept the remote’s history”, then “Accept”.
 
 **Note**: accepting removes from the space the commits (saved changes) that are on the server but not in the repository. Drafts are kept; where the page changed, you choose which copy to keep when you open it.
+
+## Start again with a new repository
+
+If the old repository is gone, for example deleted, or its access was taken away, connect the space to a new, empty repository. Usually its history moves there too.
+
+Sometimes some earlier versions are not on the PetalBook server and can no longer be fetched. Then the new repository is not connected at first, and the button “Start again from the current version” appears:
+
+1. Press it.
+2. Read “Start again from the current version?” and press “Start again”.
+
+All current pages, attachments in the space, settings, and drafts stay. **Earlier versions are lost, and this cannot be undone.** The history starts again from the current version.
+
+The button appears only if the old repository says it is not there or refuses the access. If it just cannot be reached, try again later. The new repository must be empty. A repository that was only renamed or moved on the platform is usually found again by itself when it is connected through GitHub.
 
 ## Store attachments separately
 

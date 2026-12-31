@@ -21,6 +21,7 @@ See and change them under “Space settings” > “Members”; the steps are in
 | Manage tags and views, upload attachments, import | ✓ | ✓ | — |
 | Add and remove members and groups, change roles | ✓ | — | — |
 | Share a single page with chosen people | ✓ | — | — |
+| Open the whole space to others ([general access](sharing.md#share-a-whole-space)) | ✓ | — | — |
 | Change the space name and icon, page types, and templates | ✓ | — | — |
 | Set up sync and publishing, make pages public | ✓ | — | — |
 

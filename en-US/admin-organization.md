@@ -63,12 +63,36 @@ Open “Spaces” and use the menu of a space:
 | --- | --- |
 | “Transfer ownership…” | The new owner takes over; the previous owners become editors |
 | “Disable…” | Nobody can open or change the space; drafts are kept |
-| “Take public pages down…” | The space's public pages stop being served |
+| “Take public pages down…” | The space's public pages stop being served, and links to the space and its pages stop working |
 | “View contents…” | See [View a space you are not a member of](admin-approvals-and-audit.md#view-a-space-you-are-not-a-member-of) |
 | “Export…” | See [Export spaces and user data](admin-approvals-and-audit.md#export-spaces-and-user-data) |
 | “Delete…” | Moves the space to the recycle bin |
 
 A deleted space is kept for 30 days by default. To bring it back, open “Spaces” > “Deleted” and press “Restore”. Only site administrators can purge it earlier. Personal spaces are not listed for organization administrators.
+
+## Limit how spaces and pages are shared
+
+Open “Settings” > “Features” and find “Sharing”. A site administrator sets the values for the whole site; an organization administrator can only make them stricter for the organization.
+
+| Setting | Values, loosest first |
+| --- | --- |
+| “Who spaces and pages may be opened to” | “Anyone with the link” (default), “Anyone signed in, with the link”, “Everyone in the organization”, “Members of the space only” |
+| “Who may be allowed to edit” | “Anyone signed in, with the link” (default), “Everyone in the organization”, “Members of the space only” |
+| “General access of a new space” | “Everyone in the organization can edit”, “Everyone in the organization can read”, “Members of the space only” (default) |
+
+- A space is never open without signing in, so the first two values of the first setting are the same for a [whole space](sharing.md#share-a-whole-space). “Everyone in the organization” stops space links for people outside it. “Members of the space only” closes all spaces and pages to everyone else.
+- Where editing is no longer allowed, those people can still read.
+- A tighter limit acts at once. What was chosen is kept and counts again when the limit is lifted.
+- “General access of a new space” only sets how new spaces start. If it is locked, every space of the organization has that access. If it is locked or restricted in any way, whole spaces cannot be shared by link.
+- An administrator who is not a member of a space can only narrow its access. To widen it, take the space over first.
+
+## Require repositories in your organization
+
+Open “Settings” > “Storage”, find “Requirement for repositories of one’s own”, turn off “Use the value of the level above”, and save. The organization has one choice, “Own repository required”:
+
+- New spaces need a repository from the start. Where the organization has a [storage target](admin-storage.md#store-new-spaces-in-your-github-organization), that meets it.
+- Spaces that have a repository of their own do not go back to the server.
+- Existing spaces without one get no last day. Only the [site's rule](admin-storage.md#require-repositories-of-their-own) sets last days and exemptions.
 
 ## Set up welcome pages and daily text
 
