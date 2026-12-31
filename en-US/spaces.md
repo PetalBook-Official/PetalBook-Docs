@@ -13,7 +13,7 @@ Use different spaces for different things, such as your own notes and your team�
 | | Personal space | Shared space |
 | --- | --- | --- |
 | How many | One per account, created automatically | You can create them, up to a limit; see [Create a shared space](#create-a-shared-space) |
-| Who sees it | Only you; if you [share a single page](sharing.md#share-a-single-page), those people see only that page (for administrators, see below) | The members of the space (for administrators, see below) |
+| Who sees it | Only you; if you [share a single page](sharing.md#share-a-single-page), those people see only that page (for administrators, see below) | The members of the space, and those it is [opened to](sharing.md#share-a-whole-space) (for administrators, see below) |
 | Can have members | No | Yes |
 | Can be left | No | Yes |
 | When it is deleted | Together with your account | When an administrator deletes it; a space that only you are in is also deleted when you delete your account or leave its organization |
@@ -77,7 +77,7 @@ Owners of the space can do this, except while the space is read only:
 2. Open “More actions” in your own row and choose “Leave space…”.
 3. Press “Leave”.
 
-You can no longer open the space, unless a group you are in still has access. The pages you wrote stay. To come back, an owner of the space has to add or invite you again.
+You can no longer open the space, unless a group you are in still has access, or the space is [open to you in another way](sharing.md#share-a-whole-space). The pages you wrote stay. To come back, an owner of the space has to add or invite you again.
 
 You cannot leave directly if:
 
@@ -114,7 +114,7 @@ To leave an organization, open “Settings” > “Organizations” and choose �
 | --- | --- | --- |
 | You can read, but there is no “New” and no other message | Your role in the space or in the organization is viewer | Ask an owner of the space to change your role. If you still cannot edit, ask an organization administrator to change your role in the organization |
 | A message that the space is read only, naming the disk or page limit | A usage limit is exceeded | See below |
-| A message that the space is read only, naming a remote repository | The server requires the space to be connected to an external Git repository (a place that keeps files and their history), and it is not yet | Ask an owner of the space to connect one as the message says, or contact an administrator |
+| The space is read-only and needs a repository of its own | The server requires the space to be connected to an external Git repository (a place that keeps files and their history), and its last day has passed | An owner [connects one](git-sync.md#when-a-repository-of-your-own-is-required). Nothing is deleted |
 | “Disabled” | An administrator disabled the space, and nobody can open it | Contact the administrator |
 | “Archived” | The space has not been used for a long time | Open it and wait until its content is restored |
 

@@ -79,7 +79,7 @@ A rule set for an organization takes precedence over its plan, and the plan over
 
 ## Move a space to another organization, or merge organizations
 
-- **Move a space**: under “Spaces”, choose “Move to another organization…” in its menu. Read what the move does, choose a new owner if asked, and press “Move”. The space keeps its address. People outside the target lose access, and group grants are dropped.
+- **Move a space**: under “Spaces”, choose “Move to another organization…” in its menu. Read what the move does, choose a new owner if asked, and press “Move”. The space keeps its address. People outside the target lose access, and group grants are dropped. Its general access goes back to members only, and its links stop working.
 - **Merge**: on the organization's “Danger zone” tab, press “Merge”, choose the target, and read the list of what moves and what does not. Sign-in providers, domains, hosts, settings, custom roles, and storage targets are not carried over. The merged organization is disabled and goes to the recycle bin.
 
 ## Set up links

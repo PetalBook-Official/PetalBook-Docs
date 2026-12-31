@@ -6,7 +6,7 @@ title: Export and print
 
 This page explains how to download a page, a folder, or a whole space as files, and how to print.
 
-By default, anyone who can read a space can export from it. Administrators can limit this to those who manage the space, or allow nobody to export. If you may not export, the choices for folders and spaces are hidden, and “Send a copy” of a page only gives the reason. You then cannot print pages or save them as PDF either. Pages opened from “Shared with me” cannot be downloaded as files. Exporting requires a connection.
+By default, anyone who can read a space can export from it, except people who have it only by [its link](sharing.md#open-the-space-by-a-link). Administrators can limit this to those who manage the space, or allow nobody to export. If you may not export, the choices for folders and spaces are hidden, and “Send a copy” of a page only gives the reason. You then cannot print pages or save them as PDF either. Pages opened from “Shared with me” cannot be downloaded as files. Exporting requires a connection.
 
 **An export holds content that has been saved as a version. It includes nobody’s drafts and no earlier versions.** Templates, the to-do list, and space settings are not included either. Before you export, you can press “Save version” on the pages concerned.
 

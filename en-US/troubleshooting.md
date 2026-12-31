@@ -80,7 +80,7 @@ If “Text that could not be saved” appears, press “Copy” and paste the te
 
 - **“This page was not found. It may have been deleted.”**: see [Delete pages and folders](organize.md#delete-pages-and-folders).
 - **“Unsaved text from this page is still on this device”**: press “Restore as a new page” to get the text back.
-- **“This space does not exist, or you are not a member of it.”**: check that you are signed in to the right account, then ask an owner of the space.
+- **“This space does not exist, or you are not a member of it.”**: check that you are signed in to the right account, then ask an owner of the space. If you had the space by a link, the link may have ended or been replaced, or your access was removed.
 - **It is not in a list or in search**: see [the search checks](search.md#you-cannot-find-a-page).
 
 ## A button is missing
