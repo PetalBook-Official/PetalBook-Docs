@@ -36,7 +36,7 @@ There is no button to ask for more time. An administrator can give all spaces mo
 
 ### When attachments are past the last day
 
-Attachments can have their own requirement and last day. When only attachments are late, pages can be edited as before, but attachments cannot be added or replaced. If you try to add one and you can manage the space, you see “Connect an attachment repository first.” and the button “Connect”. Removing attachments, reading, and exporting are not affected. Connect an [attachment repository](#store-attachments-separately); once the files are there, you can add attachments again. If the site accepts only one platform, a repository connected with an address and a token does not count: do not connect one that way, but move the attachments from the [card on the home page](#move-several-spaces-at-once).
+Attachments can have their own requirement and last day. When only attachments are late, pages can be edited as before, but attachments cannot be added or replaced. If you try to add one and you can manage the space, you see “Connect an attachment repository first.” and the button “Connect”. Removing attachments, reading, and exporting are not affected. Connect an [attachment repository](#store-attachments-separately); once the files are there, you can add attachments again. If the site accepts only one platform, the attachment repository has to be connected through an account there, and the window offers only that way. A repository that is already connected with an address and a token does not count: [change how it is connected](#change-the-attachment-repository), or move the attachments from the [card on the home page](#move-several-spaces-at-once).
 
 ### Move several spaces at once
 
@@ -181,7 +181,7 @@ Attachments can have a repository of their own, so that the main one stays small
 **A space that you connected to a repository of your own** can have a second one added later. Until then, its attachments stay where they are: on the PetalBook server, or in the repository of the space.
 
 1. Under “Sync”, press “Attachments”.
-2. Enter the “Repository address” and a “Token”, then press “Connect”.
+2. Choose “Through an account” and enter the “Repository (owner/name)” or choose it from the list. Or choose “Address and token” and enter both. Then press “Connect”. If the site accepts only one platform, you can only connect through an account there.
 3. Files on the PetalBook server now move by themselves. To move files that are in the repository of the space, press “Move attachments” under “Move existing attachments”.
 
 You can go on using the space during the move. If the connection drops, the move goes on by itself after a short time, from where it stopped, also after a restart of the server. If it still makes no progress after several tries, or if the token is refused, you see “The move failed”. Fix the cause and press “Try again”. Files that were already copied are not copied again.
@@ -193,9 +193,11 @@ To bring the attachments back from a second repository, use “Move attachments 
 ### Change the attachment repository
 
 1. Under “Sync”, press “Attachments”, then “Change repository”.
-2. Enter the new “Repository address” and a “Token”, then press “Change”. The new repository must be empty.
+2. Enter the new repository as you do [when you connect one](#store-attachments-separately), then press “Change”. The new repository must be empty.
 
-The space switches only after every file is copied and checked; the old repository is not touched. Its history is not copied: files removed earlier, except those a cleanup removed in the last 30 days, are only there, so keep it if you may need them. If the change stops, press “Retry”. A space created at the organization’s or the site’s storage target cannot change its repository.
+If you enter the repository in use, only the way it is connected changes, and no file moves.
+
+With another repository, the space switches only after every file is copied and checked; the old repository is not touched. Its history is not copied: files removed earlier, except those a cleanup removed in the last 30 days, are only there, so keep it if you may need them. If the change stops, press “Retry”. A space created at the organization’s or the site’s storage target cannot change its repository.
 
 ### When the old repository cannot be read
 
