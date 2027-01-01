@@ -90,7 +90,7 @@ Where there is “Settings” > “Connected accounts”, it connects code platf
 
 If you see a device you do not know, sign it out and change your password.
 
-This does not affect other programs that you allowed to use your account. To stop those, open “Settings” > “API tokens”, press “Revoke” for a token, and “Disconnect” for an app under “Connected apps”. Before you sign out of an app that still has unsent changes, see [Sign out](devices.md#sign-out).
+This does not affect other programs that you allowed to use your account. To stop those, open “Settings” > “Third-party apps and tokens”, press “Revoke” for a token, and “Disconnect” for an app under “Connected apps”. Before you sign out of an app that still has unsent changes, see [Sign out](devices.md#sign-out).
 
 ## Change your profile
 
@@ -105,7 +105,7 @@ You can also change the language before signing in, at the bottom of the sign-in
 
 ## Download your account data
 
-Press “Request a copy” under “Copy of my account data” in “Settings” > “Profile”. You are notified when the file is ready, and it is kept for 7 days by default. You can request a copy once every 24 hours; if the previous copy is still there, delete it first.
+Press “Request a copy” under “Copy of my account data” in “Settings” > “Profile”, then “Request a copy” again in the dialog. You are notified when the file is ready, and it is kept for 7 days by default. You can request a copy once every 24 hours; if the previous copy is still there, delete it first.
 
 The copy does not include the pages in your spaces. Export those from “Import & export” in the settings of each space.
 

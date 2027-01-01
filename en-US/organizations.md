@@ -49,6 +49,7 @@ Organization administrators can:
 - view the shared spaces of the organization, read only, after giving a reason
 - export the shared spaces of the organization, without the text of other people’s drafts that are not saved as a version, but possibly with attachments used in those drafts
 - view the app as you, as described in the next section
+- [see and end](admin-organization.md#limit-and-disconnect-third-party-apps-and-tokens) your app connections and API tokens bound to the organization
 
 These functions do not show them your personal space. Viewing and exporting are recorded in the audit log, and by default you are not notified. For what each role can do, see [Roles and permissions](permissions.md#organization-roles).
 

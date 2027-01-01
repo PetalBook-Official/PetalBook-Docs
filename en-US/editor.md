@@ -16,7 +16,7 @@ On a computer and other wide screens, a toolbar sits above the body; tools that 
 2. Keep typing to filter the list, for example `table`.
 3. Choose what to insert.
 
-You can insert a table, a divider, an image (uploaded, or by its address with “Image from link…”), a file, a link to a page, a footnote, an inline formula, a formula block, and today’s date. The list also has headings, lists, a quote, and a code block, which change the paragraph that has the cursor. For images and files, see [Images and attachments](attachments.md). To link to another page, you can also type `[[`.
+You can insert a table, a divider, an image (uploaded, or by its address with “Image from link…”), a file, a link to a page, a footnote, an inline formula, a formula block, and today’s date. The list also has headings, lists, a quote, a [callout](#use-callouts), and a code block, which change the paragraph that has the cursor. For images and files, see [Images and attachments](attachments.md). To link to another page, you can also type `[[`.
 
 ## Format text and paragraphs
 
@@ -26,7 +26,17 @@ You can insert a table, a divider, an image (uploaded, or by its address with �
 - **Links**: select text, press “Link”, enter the address, and press “OK”. You can also press Ctrl+K (⌘K on a Mac). Put the cursor in a link to change its address, open it, or remove the link.
 - “Clear formatting” removes bold, italic, strikethrough, and inline code. Links stay.
 
-You can also type Markdown, for example `#`, `-`, or `>` at the start of a line, followed by a space. To reverse a change, press “Undo”.
+You can also type [Markdown](markdown.md#where-you-can-use-markdown), for example `#` and a space at the start of a line. To reverse a change, press “Undo”.
+
+## Use callouts
+
+A callout is a quote with a name and a color, used to draw the reader’s attention to a passage. There are five kinds: “Note”, “Tip”, “Important”, “Warning”, and “Caution”.
+
+- **Insert**: type `/` and choose “Callout”; you get a “Note”. Type the name of a kind, for example `/warning`, to insert that kind directly. “Turn into” for a paragraph also offers “Callout”.
+- **Change the kind**: in the callout, type `/` and choose another kind, or choose it under its “Turn into”.
+- **Back to a quote**: choose “Quote” in the same places.
+
+On a computer, “Turn into” is in the [menu of the block handle](#move-blocks-or-turn-them-into-another-type); on a phone, it is under “Actions for this block”.
 
 ## Move blocks or turn them into another type
 
@@ -35,7 +45,7 @@ A paragraph, a heading, a list item, a table, or a quote is each one block.
 On a computer, move the pointer over a block. Two buttons appear to its left:
 
 - “+”: add a block below and open the list of what to insert.
-- The handle: drag it to move the block, or click it to open a menu with “Turn into”, “Duplicate”, “Move up”, “Move down”, and “Delete”. “Turn into” applies to paragraphs, headings, and list items.
+- The handle: drag it to move the block, or click it to open a menu with “Turn into”, “Duplicate”, “Move up”, “Move down”, and “Delete”. “Turn into” applies to paragraphs, headings, list items, and quotes.
 
 You can also press Ctrl+Shift+↑ or ↓ (⌘⇧↑ or ↓ on a Mac) to move the block that has the cursor. “More” at the end of the toolbar also has “Move up”, “Move down”, “Duplicate”, and “Delete”; use these on a tablet without a mouse.
 

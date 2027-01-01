@@ -106,6 +106,7 @@ To always keep the original: open “Settings” > “Preferences” and, under 
 | The space is read-only because it is over a usage limit | See [A space cannot be edited](spaces.md#a-space-cannot-be-edited) |
 | The space has reached its storage limit on the server | Contact an administrator |
 | You can only read the space | Ask an owner of the space to change your role |
+| Attachments need a repository of their own, and the space has none yet or the last day has passed | Ask an owner of the space to [connect an attachment repository](git-sync.md#when-attachments-are-past-the-last-day) |
 
 When an upload fails, a message names the file and the reason, and nothing is inserted in the page.
 

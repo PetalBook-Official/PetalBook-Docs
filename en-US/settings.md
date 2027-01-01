@@ -25,13 +25,12 @@ The “Space” group in settings shows the name of the space. To change another
 | Section | What it holds |
 | --- | --- |
 | “Profile” | Name, username, email, picture, your groups, a copy of your account data, and account deletion. See [Accounts](accounts.md#change-your-profile) |
+| “Preferences” | Appearance, language, and editor, see [below](#appearance-language-and-editor) |
 | “Notifications” | Notifications on this device, what you are notified about, and whether notices show details. See [Activity](notifications.md) |
-| “Security” | Sign-in methods, and “Signed-in devices”, where you can see your other devices and sign them out. See [Manage how you sign in](accounts.md#manage-how-you-sign-in) |
-| “Blocked people” | Block or unblock other people |
-| “API tokens” | Tokens and apps that let other programs use your account |
+| “Security” | Sign-in methods, [signed-in devices](accounts.md#signed-in-devices), and “Blocked people” (block or unblock) |
+| “Third-party apps and tokens” | Tokens and apps that let other programs use your account. See [Third-party apps and tokens](api-and-mcp.md) |
 | “Connected accounts” | Accounts on code platforms such as GitHub |
-| “Organizations” | The organizations you belong to. See [Spaces and organizations](spaces.md#spaces-and-organizations) |
-| “Groups” | Members of the groups you administer. See [Your groups](sharing.md#see-and-manage-your-groups) |
+| “Organizations” | The organizations you belong to or can join, see [Spaces and organizations](spaces.md#spaces-and-organizations); also [the groups you administer](sharing.md#see-and-manage-your-groups) |
 
 ## Appearance, language, and editor
 
@@ -54,13 +53,12 @@ You can also switch between light and dark elsewhere: on a computer, with the ap
 
 ## The current space
 
-**Changes here affect every member of the space.** Most of them can be changed only by an [owner](spaces.md#roles-of-members).
+**Changes here affect every member of the space.** Most of them can be changed only by an [owner](spaces.md#roles-of-members). Where a setting has a “Save” button, it appears only after a change, and goes again when you take the change back.
 
 | Section | What it holds |
 | --- | --- |
-| “General” | Space name, icon, inbox folder, “See the problems”, and “Clean up attachments automatically” |
+| “General” | Space name, icon, inbox folder, permissions of “Third-party apps” (owners only), “See the problems”, “Clean up attachments automatically”, and the source of the daily text on the home page (the “Home” part, owners only) |
 | “Types”, “Templates” | Page types and templates for new pages. View only unless you manage the space |
-| “Home” | Where the daily text on the home page comes from. Shown to owners only |
 | “Members” | See the members or leave the space; owners add and remove members and change roles |
 | “Sync” | Where the space is stored, and its sync with a Git repository. Only owners can see and change this |
 | “Publishing” | Publish pages of the space as a public website. Only owners can change this |
@@ -78,11 +76,11 @@ Settings for managing a site or an organization are not here. They are under “
 
 | What you see | Possible reason |
 | --- | --- |
-| No “Groups” | You do not administer any group |
+| No “Groups you administer” under “Organizations” | You do not administer any group |
 | No “Connected accounts” | The server has no code platform set up for connecting |
-| No “API tokens” | An administrator turned the feature off, and you have no existing tokens or connected apps |
+| No “Third-party apps and tokens” | An administrator turned the feature off, and you have no existing tokens or connected apps |
 | No “Publishing” | This space does not allow publishing and has nothing published |
-| No “Home” under “Space” | You are not an owner of this space |
+| No “Home” part under “General” | You are not an owner of this space |
 | Only “General”, “Members”, and “Sync” under “Space” | An administrator disabled this space |
 | You cannot import files or export the space | Importing needs permission to edit, and the space must not be read-only. An administrator may have restricted exporting |
 | Name, icon, or inbox cannot be changed | You are not an owner. While [the space is read-only](spaces.md#a-space-cannot-be-edited), the name and icon cannot be changed either |

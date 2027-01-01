@@ -34,7 +34,7 @@ In the title, the properties, and the body, `{{date}}`, `{{time}}`, and `{{datet
 
 ## Set default templates
 
-- **Folder**: choose “Set default template…” in the menu of the folder, choose a template, and press “OK”. Or, under “Default templates” in “Templates”, choose a folder and a template and press “Set as default”.
+- **Folder**: choose “Set default template…” in the menu of the folder, choose a template, and press “OK”. Or, under “Default templates” in “Templates”, press “Set a default for a folder”, choose a folder and a template, and press “Set as default”; “Remove” takes it off.
 - **Quick notes**: under “Default templates”, choose a template for “Quick notes”.
 
 A folder default applies to that folder only, not to its subfolders. The top level cannot have a default template.

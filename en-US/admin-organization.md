@@ -86,13 +86,35 @@ Open “Settings” > “Features” and find “Sharing”. A site administrato
 - “General access of a new space” only sets how new spaces start. If it is locked, every space of the organization has that access. If it is locked or restricted in any way, whole spaces cannot be shared by link.
 - An administrator who is not a member of a space can only narrow its access. To widen it, take the space over first.
 
+## Limit and disconnect third-party apps and tokens
+
+In the administration, open “Third-party apps and tokens” under “Configuration” in the sidebar. Each change is saved at once, and counts only for app connections and API tokens bound to this organization.
+
+| Setting | Choices | Default |
+| --- | --- | --- |
+| “Third-party app permissions” | “Off”, “Read only”, “Read and write” | “Read and write” |
+| “Allowed apps” | “All” or “Only listed”; there is also a “Not allowed” list | “All” |
+| “A connection lasts” (from its authorization) | “No limit”, 30, 90, 180, or 365 days | “No limit” |
+| “What API tokens may do” | “Off”, “Read only”, “Read and write” | “Read and write” |
+| “Longest age” (from the day a token is made) | “No limit”, 30, 90, 180, or 365 days | “No limit” |
+
+- The “Allowed” list appears once you choose “Only listed”. In the “Allowed” or “Not allowed” list, press “Add” and enter the site address of the app, or tick “Apps on people’s own devices”. With “Only listed”, an API token can no longer connect an MCP client either; direct use of the API is not affected.
+- By default, these can only be the same as the site's or stricter. A setting that the site's limit leaves no choice in is not shown; with both apps and tokens turned off by the site, there is no such page. Press “Use the site’s value” to undo a value of your own.
+- A limit does not delete existing connections or tokens: what goes beyond it is refused at once, and works again when the limit is loosened. A token past its time also works again once the limit is loosened. An app connection is removed 90 days after it was last renewed, and does not come back after that. To end access for good, disconnect the app or revoke the token.
+- [Those who manage a space](api-and-mcp.md#limit-and-remove-apps-in-a-space) can tighten what apps may do in that space.
+
+The following cannot be undone: an app then has to be authorized again, and a token has to be created again. The people concerned are notified. When an organization administrator does this, the connections and tokens of site administrators, and of people with more rights than the one acting, are kept.
+
+- **“Connected apps”**: one row for each app. In its menu, choose “See people” (to disconnect one person from it, or all of that person's apps), “Disconnect everybody”, or “Do not allow this app” (which disconnects it and adds it to the “Not allowed” list). The menu beside the title of the list has “Find a person” and “Disconnect everything”.
+- **“API tokens”**: in the “Tokens” list, choose “Revoke” for one token, “Revoke all of this person’s tokens”, or “Revoke all”.
+
 ## Require repositories in your organization
 
-Open “Settings” > “Storage”, find “Requirement for repositories of one’s own”, turn off “Use the value of the level above”, and save. The organization has one choice, “Own repository required”:
+Open “Settings” > “Storage”, open the line “Requirement for repositories of one’s own”, turn off “Use the value of the level above”, and press “Save N”. The organization has one choice, “Own repository required”:
 
 - New spaces need a repository from the start. Where the organization has a [storage target](admin-storage.md#store-new-spaces-in-your-github-organization), that meets it.
 - Spaces that have a repository of their own do not go back to the server.
-- Existing spaces without one get no last day. Only the [site's rule](admin-storage.md#require-repositories-of-their-own) sets last days and exemptions.
+- Existing spaces without one get no last day. Only the [site's rule](admin-own-repositories.md) sets last days and exemptions.
 
 ## Set up welcome pages and daily text
 
@@ -102,7 +124,7 @@ At their first sign-in, new people can get a copy of a space in a “Getting sta
 2. Choose a “Template space”. You can pick only a shared space that you can read. A template holds at most 200 pages and 50 MB of attachments. If it has a folder for each language, the limits apply to each of these folders.
 3. Press “Save N” (N is the number of changes).
 
-A site administrator can lock one template for every organization. Under “Settings” > “Daily text”, the organization can set up interfaces and lines of its own, or borrow the site's, if the site allows it.
+A site administrator can lock one template for every organization. Under “Settings” > “Daily text”, the organization can set up interfaces of its own, or borrow the site's, if the site allows it.
 
 ## View public traffic
 
@@ -118,9 +140,10 @@ Feedback is kept for 365 days.
 ## Change the organization's settings
 
 1. Open “Settings” and choose a tab, such as “Features”, “Limits”, “Access”, “Storage”, or “People”.
-2. Change the values and press “Save N” (N is the number of changes).
+2. Each setting is one line. Use a switch on the line itself; for other values, open the line.
+3. Press “Save N” (N is the number of changes).
 
-A setting with “Use the value of the level above” turned on follows the site. A setting the site has locked cannot be changed, and some can only be made stricter.
+A setting with “Use the value of the level above” turned on follows the site. An organization's administrator sees only what can be changed: settings that the site has locked, or that leave one choice, are not shown, and some can only be made stricter.
 
 Under “Storage”, “Allowed attachment types” decides which files people can add to the organization's spaces. By default these are the types a page can show. See [Choose which files can be attached](admin-storage.md#choose-which-files-can-be-attached).
 

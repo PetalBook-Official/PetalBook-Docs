@@ -108,7 +108,7 @@
 | `import` | 导入 Markdown | 已写 |
 | `export` | 导出和打印 | 已写 |
 | `git-sync` | 与 Git 仓库同步 | 待写 |
-| `api-and-mcp` | API 令牌和 MCP | 待写 |
+| `api-and-mcp` | 第三方应用与令牌 | 待写 |
 
 ### 设置和设备
 
@@ -139,6 +139,7 @@
 | `admin-reports` | 处理举报 | 待写 |
 | `admin-site` | 管理站点 | 待写 |
 | `admin-storage` | 管理存储 | 待写 |
+| `admin-own-repositories` | 要求使用自己的仓库 | 待写 |
 
 ### 运行服务器
 
@@ -194,7 +195,7 @@
 | 8 | `settings`、`usage`、`devices`、`shortcuts` | |
 | 9 | `sharing`、`organizations`、`permissions`、`public-pages` | 放在后面，等按组织和通过链接共享完成，以免重写 |
 | 10 | `git-sync`、`api-and-mcp` | |
-| 11 | `admin-organization`、`admin-sign-in`、`admin-approvals-and-audit`、`admin-reports`、`admin-site`、`admin-storage` | |
+| 11 | `admin-organization`、`admin-sign-in`、`admin-approvals-and-audit`、`admin-reports`、`admin-site`、`admin-storage`、`admin-own-repositories` | |
 | 12 | `self-hosting`、`self-hosting-configuration`、`self-hosting-maintenance`、`command-line` | |
 | 13 | `troubleshooting`、`support`、三篇场景教程 | 其他页面写完后，才知道哪些问题需要汇总；教程链接到已写好的页面 |
 | 14 | `desktop-app`、`mobile-apps` | 等待桌面应用和手机应用完成；写完后，在 `index`、`devices` 和 `troubleshooting` 中补上链接 |

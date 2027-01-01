@@ -11,7 +11,7 @@ Only site administrators can do this, under “Administration”, in the account
 ## Set defaults and what lower levels can change
 
 1. Open “Settings” and choose a tab: “Features”, “Limits”, “Access”, “Storage”, “People”, or “Records”.
-2. Change a value. Under “Can lower levels change it”, choose whether organizations and people may change it freely, only make it stricter, choose among listed values, or not change it.
+2. Change a value (a switch is on the line itself; for other values, open the line). In the open line, under “Can lower levels change it”, choose whether organizations and people may change it freely, only make it stricter, choose among listed values, or not change it.
 3. Press “Save N” (N is the number of changes).
 
 ## Set up mail
@@ -47,7 +47,16 @@ Open “Sign-in & security”. You may be asked to verify your identity again.
 
 - **Sign-in**: the layout of the sign-in page, passkeys, captcha, lockout, and limits. By default the captcha is the built-in image and is not asked anywhere, and lockout is off.
 - **Providers**: press “Add a provider” for OpenID Connect, SAML, GitHub, or OAuth 2.0, then “Test sign-in” before enabling it.
-- **Machine access**: allow or refuse API tokens, and see and revoke the tokens on the server.
+- **Third-party apps and tokens**: see the next section.
+
+## Limit third-party apps and tokens
+
+Open “Sign-in & security” > “Third-party apps and tokens”. The settings and the ways to disconnect and revoke are the same as on [an organization's page](admin-organization.md#limit-and-disconnect-third-party-apps-and-tokens), but here they set the values for the whole site, and list every app connection and token on the server, personal ones and those of every organization.
+
+The levels narrow in turn: site, organization, space (a space limits only what apps do through MCP).
+
+- By default, a lower level can only be the same as the one above or stricter. To let organizations decide a permission or a time limit themselves, open that setting under “Settings” > “Features” and change “Can lower levels change it”. [Plans and organization rules](#set-plans-and-organization-rules) can also set a value for single organizations.
+- The app lists of the site and of an organization apply together: an app must not be in the “Not allowed” list of either, and must be in each list that is set to “Only listed”. An organization cannot admit an app that the site refuses.
 
 ## Manage accounts and requests to join
 

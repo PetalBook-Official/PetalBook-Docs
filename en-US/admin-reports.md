@@ -53,13 +53,13 @@ Press “Hold” to keep a report and its copies longer than the normal time, an
 
 ## Set the response time and contact address
 
-Under “Administration” > “Settings”, on the “Records” tab:
+Under “Administration” > “Settings”, on the “Records” tab, open each line to change it:
 
 | Setting | Default |
 | --- | --- |
 | Hours in which reports are to be closed | 72 (1 to 720) |
 | Days a closed report is kept | 180 (30 to 3650) |
-| Contact address (email or https page) | Empty |
+| Contact address (an email address or an https page) | Empty |
 | Word filter for public text and names | Refuse (organizations can only be stricter) |
 
 The words of the filter are managed on the “Word filter” tab of “Reports”.

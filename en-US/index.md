@@ -64,7 +64,7 @@ You can do this without signing in: see [Contact an administrator](support.md#co
 **Settings and devices**
 
 - [Settings](settings.md): appearance, language, editor, and space settings
-- [API tokens and MCP](api-and-mcp.md): let other programs use your notes
+- [Third-party apps and tokens](api-and-mcp.md): let other programs use your notes
 - [Usage and limits](usage.md): check your usage, and what to do over a limit
 - [Keyboard shortcuts](shortcuts.md): work faster on a computer
 - [Use PetalBook without a connection](devices.md): read and write offline

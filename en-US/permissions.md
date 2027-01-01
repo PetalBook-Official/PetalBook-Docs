@@ -24,6 +24,7 @@ See and change them under “Space settings” > “Members”; the steps are in
 | Open the whole space to others ([general access](sharing.md#share-a-whole-space)) | ✓ | — | — |
 | Change the space name and icon, page types, and templates | ✓ | — | — |
 | Set up sync and publishing, make pages public | ✓ | — | — |
+| [Limit and remove third-party apps in the space](api-and-mcp.md#limit-and-remove-apps-in-a-space) | ✓ | — | — |
 
 You are the only person in your personal space: you own it, and it cannot have members. While a space is read only (for example over a usage limit), actions that write are not available; see [Spaces](spaces.md). Administrators can limit exporting to those who manage a space, or turn it off.
 
@@ -41,12 +42,13 @@ You are the only person in your personal space: you own it, and it cannot have m
 | Take over, transfer, and delete spaces, see and restore spaces in the recycle bin | ✓ | — | — |
 | View space content read only, view as a member, export | ✓ | — | — |
 | See usage and the audit log | ✓ | — | — |
+| [Limit and disconnect third-party apps, and revoke tokens](admin-organization.md#limit-and-disconnect-third-party-apps-and-tokens) | ✓ | — | — |
 
 **With the organization role “Viewer”, you can at most read in every space of that organization**, even where a space makes you “Editor” or “Owner”.
 
 Taking over a space requires a reason and notifies the previous owners. After a takeover or transfer, the previous owners become “Editor”. Some administrative functions may not be turned on for an organization. For what administrators can see, see [Organizations](organizations.md#what-organization-administrators-can-see).
 
-A group administrator is not a separate organization role, and can only add and remove the people of that group. If the site or the organization allows it, they can also appoint and remove its other administrators.
+A group administrator is not a separate organization role, and can only add and remove the people of the groups they administer, under “Groups you administer” in “Settings” > “Organizations”. If the site or the organization allows it, they can also appoint and remove its other administrators.
 
 ## Custom roles
 
