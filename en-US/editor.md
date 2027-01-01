@@ -76,7 +76,7 @@ Press the “Edit mode” button at the top right of the page. In a wide window,
 
 The app remembers the mode you used last on this device. You can also change “Default edit mode” under “Settings” > “Preferences”. When you make a change in “Visual”, the Markdown of the body is rewritten in one consistent style. For example, a list that uses `*` changes to `-`. The content stays the same.
 
-In the two modes that show the source, a space owner can also select “Edit the header as YAML too (advanced)”. The header holds the title, tags, and other details of the page. If it has an error, fix it or press “Discard these changes” before switching back to “Visual”.
+In the two modes that show the source, a space owner can also select “Edit the header as YAML too (advanced)”. The header holds the title, tags, and other details of the page. If it has an error, fix it or press “Discard changes” before switching back to “Visual”.
 
 ## Open a page beside a list
 
@@ -97,7 +97,7 @@ To open pages beside the list with a single click, go to “Settings” > “Pre
 
 ## Resolve an editing conflict
 
-When you and someone else change the same page at the same time, changes in different places are usually merged automatically. The save status icon at the top of the page then changes; press it to read “This page was also changed while you were editing. Those changes are merged in here.”
+When you and someone else change the same page at the same time, changes in different places are usually merged automatically. The save status icon at the top of the page then changes. Press it to see whose changes were merged, for example “Merged with changes by …” with a name, or “Merged with your own changes made elsewhere.” If the app cannot tell whose they were, or you have the page only through a link or because it was shared with you by name, it reads “This page was also changed while you were editing. Those changes are merged in here.”
 
 When the changes cannot be merged, or you wrote different drafts on two devices, a dialog shows the two copies. You can close it for now. To open it again, press the save status icon, and then “Resolve”.
 

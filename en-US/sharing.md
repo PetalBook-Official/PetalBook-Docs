@@ -191,6 +191,8 @@ Open “Share” and stay on “Share a link”. “General access” decides wh
 | “Anyone signed in with the link” | Anyone with an account on this server who has the link |
 | “Anyone with the link” | Anyone who has the link, without signing in. They can only read |
 
+For “Everyone in …” and “Anyone signed in with the link”, also choose “Can read” or “Can edit” in the field beside it (below it on a phone). “Anyone with the link” can only read. Before more people can open the page or do more with it, you are asked to confirm. People who edit only through this choice cannot change the title of the page.
+
 Only people who manage the space, usually its owners, can choose the two kinds of link. This includes you in your personal space. All choices are available by default, but an administrator can limit them.
 
 Press “Copy link” to copy the address. Where your device can pass content to other apps, “Send link” is there too (see the table in the next section). Copying or sending the address does not change who can open the page.
@@ -217,8 +219,9 @@ What you can do with it depends on where you use PetalBook:
 | Where | Link | Copy |
 | --- | --- | --- |
 | Android app | “Send link” opens the share sheet of the system | “Send” passes a PDF, a Markdown or HTML file, text, or attachments to another app. Markdown and HTML can also be downloaded |
+| iPhone and iPad app | “Send link” opens the share sheet of the system | “Send” passes a Markdown or HTML file, text, or attachments to another app. Markdown and HTML can also be downloaded. The app offers no PDF |
 | Browser that can open the share sheet of the system | “Send link” | “Send” passes text. Markdown and HTML are downloaded. For a PDF, press “Open print view” |
-| Other browsers, the computer app, and the iPhone app | “Copy link” | Markdown and HTML are downloaded. For a PDF, press “Open print view”, if it is there |
+| Other browsers and the computer app | “Copy link” | Markdown and HTML are downloaded. For a PDF, press “Open print view”, if it is there |
 
 If your organization does not allow exporting from the space, “Send a copy” shows only “Your organization does not allow exporting from this space.” You then cannot send, download, or print the page. You can still share a link. A page that you can open only because it was shared with you by a link or by name cannot be sent as a copy.
 
@@ -226,7 +229,7 @@ For folders and whole spaces, see [Export and print](export.md).
 
 ## Save content from other apps
 
-In the Android app, you can save text, links, pictures, and other files from another app in PetalBook. The iPhone app and the computer app do not offer this.
+In the Android app, you can save text, links, pictures, and other files from another app in PetalBook. The iPhone and iPad app and the computer app do not offer this.
 
 1. In the other app, choose to share, then choose PetalBook.
 2. Check the content. You can add text or remove files.

@@ -96,22 +96,24 @@ Each person can have up to 1,000 open to-dos. Only the latest 200 completed ones
 | Way | When |
 | --- | --- |
 | An update in [Activity](notifications.md) | Always |
-| Browser notification | You [turned it on](notifications.md#turn-on-browser-notifications), and “To-do reminders” is on. Some browsers show it only while a PetalBook tab is open |
-| System notification of the Android app | You are signed in, PetalBook may send notifications, and the app offers “Keep on this device” or [receives notifications from the server](notifications.md#notifications-on-your-phone). The app need not be open at that time |
+| Browser notification | You [turned it on](notifications.md#turn-on-browser-notifications), and “To-do reminders” is on. In most browsers it also arrives when no PetalBook tab is open |
+| Notification of the phone app (Android, iPhone, iPad) | You are signed in, PetalBook may send notifications, and the app offers “Keep on this device” or [receives notifications from the server](notifications.md#notifications-on-your-phone). The app need not be open at that time |
+| System notification of the computer app | “System notifications” is on under “Settings” > “Notifications” (it is at first), and the app is running. None appears while a PetalBook window is in front. It can appear up to a minute after the time |
 | Email | “Also send me an email” is selected, the primary email address of your account is verified, the server can send email, and no administrator turned it off |
 
-When you first set a time, Android may ask whether PetalBook may send notifications: allow it. If the “To-dos” page says “Reminders may arrive up to an hour late.”, press “Allow Exact Times” and turn it on in the system settings. After you set or change a reminder on another device, open the app on the phone once, so that the phone reminds you at the new time.
+When you first set a time, the phone may ask whether PetalBook may send notifications: allow it. If the “To-dos” page says “Reminders may arrive up to an hour late.”, press “Allow Exact Times” and turn it on in the system settings (Android). After you set or change a reminder on another device, open the app on the phone once, so that the phone reminds you at the new time.
 
 An app that offers “Keep on this device” schedules reminders on the phone, so they also appear without a connection. The server sends a phone only what the phone cannot know yet, so no reminder comes twice.
 
-The apps for iPhone, iPad, and computers do not show system notifications. If you need a reminder outside the app on these devices, use email.
+If your device cannot show a notification while PetalBook is closed, use email.
 
 ## A reminder did not arrive
 
 - The to-do was completed or removed before the time, or you lost access to the space.
 - “To-do reminders” is off under “Settings” > “Notifications”.
 - Browser notification: see [A notification does not arrive](notifications.md#a-notification-does-not-arrive).
-- Android app: if the “To-dos” page says “Notifications are turned off for PetalBook, so reminders do not appear.”, press “Open Settings” and turn them on. After a force stop in the system settings, no reminder appears until you open the app again.
+- Phone app: if the “To-dos” page says “Notifications are turned off for PetalBook, so reminders do not appear.”, press “Open Settings” and turn them on. On Android, after a force stop in the system settings, no reminder appears until you open the app again.
+- Computer app: it shows system notifications only while it is running, and none while a PetalBook window is in front. Check that “System notifications” is on, and that your system allows PetalBook to show notifications.
 - Email: check your spam folder, and whether [the email address of your account](accounts.md#change-your-profile) is verified. If the time picker says that email reminders are turned off, an administrator of the site or the organization turned them off.
 - A reminder that is more than an hour late, for example because the server was down, is sent only in the app.
 - You get at most 20 reminder emails an hour. Further reminders appear only in the app. Reminders that are due together usually share one email.
