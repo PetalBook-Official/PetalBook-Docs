@@ -92,7 +92,7 @@ If “Text that could not be saved” appears, press “Copy” and paste the te
 
 ## A space cannot be edited or synced
 
-If a space is read-only, disabled, or archived, see [A space cannot be edited](spaces.md#a-space-cannot-be-edited).
+If a space is read-only, disabled, or archived, see [A space cannot be edited](spaces.md#a-space-cannot-be-edited). If the notice asks for a repository, see [When a repository of your own is required](git-sync.md#when-a-repository-of-your-own-is-required).
 
 “Unreachable”, “Paused”, or “Problem” beside the name of a space means that syncing with an outside Git repository (a place that keeps files and their history) has a problem. The name is at the top of the sidebar on a computer, and under “Me” on a phone. Tell an owner of the space. An owner presses the sign to open the sync settings.
 

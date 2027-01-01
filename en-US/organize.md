@@ -30,6 +30,13 @@ After moving from a list or by dragging, you can press “Undo” before the mes
 
 Links to the pages keep working after a move or a rename. You can only move within the current space. A folder cannot be moved into itself. If the destination already has a folder with the same name, the move is refused: folders are not merged.
 
+## Duplicate a page
+
+Open the page and choose “Duplicate” in the ⋯ menu at the top right. You need permission to edit. The copy is made in the same folder, with “(copy)” after its title, and opens.
+
+- The copy has the text, tags, sources, properties, icon, and cover, including changes not yet saved as a version. Attachments are not stored a second time: both pages use the same file.
+- The copy is a new page: it has its own creation date and history, and it is not public. Sharing set on the original page, favorites, and pins are not carried over.
+
 ## Delete pages and folders
 
 **Deleted content cannot be brought back in the app. There is no trash.** The page files remain in the Git history of the space (the record of its files), but the app has no way to restore a deleted page. Drafts that were not saved as a version, including those of other people, are deleted too, and are not in the history.

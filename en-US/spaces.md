@@ -69,7 +69,7 @@ Owners of the space can do this, except while the space is read only:
 - **Name**: open “Space settings” > “General”, change “Space name”, and press “Save”.
 - **Icon**: open “Space settings” > “General”, and under “Icon” choose an emoji or a built-in icon, or upload an image.
 
-“Space settings” also covers sync, publishing, import and export, and more. Members who do not manage the space can only view some of it.
+“Space settings” also covers sync, publishing, import and export, and more. Members who do not manage the space can only view some of it. Under “General”, owners can also limit what third-party apps may do in the space, or remove them from it; see [Third-party apps and tokens](api-and-mcp.md#limit-and-remove-apps-in-a-space).
 
 ## Leave a space
 

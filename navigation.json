@@ -25,7 +25,7 @@
     { "id": "guides", "zh-CN": "场景教程", "en-US": "Guides",
       "pages": ["guide-personal-notes", "guide-team-wiki", "guide-public-site"] },
     { "id": "admin", "zh-CN": "管理", "en-US": "Administration",
-      "pages": ["admin-organization", "admin-sign-in", "admin-approvals-and-audit", "admin-reports", "admin-site", "admin-storage"] },
+      "pages": ["admin-organization", "admin-sign-in", "admin-approvals-and-audit", "admin-reports", "admin-site", "admin-storage", "admin-own-repositories"] },
     { "id": "hosting", "zh-CN": "运行服务器", "en-US": "Run a server",
       "pages": ["self-hosting", "self-hosting-configuration", "self-hosting-maintenance", "command-line"] },
     { "id": "help", "zh-CN": "参考和帮助", "en-US": "Reference and help",

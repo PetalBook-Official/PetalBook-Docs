@@ -87,4 +87,4 @@ Add `--user NAME` to choose one person’s draft. In single-user mode, use `--sp
 - `./petalbook --version` prints the version.
 - `./petalbook version -v` also shows the version of the web app and related details.
 
-Related pages: [API tokens and MCP](api-and-mcp.md), [Your account](accounts.md), [Sync with a Git repository](git-sync.md).
+Related pages: [Third-party apps and tokens](api-and-mcp.md), [Your account](accounts.md), [Sync with a Git repository](git-sync.md).

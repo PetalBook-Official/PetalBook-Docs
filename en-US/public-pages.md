@@ -14,7 +14,7 @@ You must be an owner of the space, or have a role that includes managing the spa
 ## Set up publishing for a space
 
 1. Open “Space settings” > “Publishing”. For where to find “Space settings”, see [Spaces](spaces.md).
-2. Turn on “Serve public pages from this server”.
+2. Turn on “Serve public pages from this server”. The settings below appear once it is on.
 3. Enter “The space’s public name” (1 to 63 lowercase letters, digits, or “-”). It determines the public address and must be unique on the server.
 4. If needed, set “Public title”, “Home page” (by default the list of public pages), “Header fields shown”, and “Group the list by folder”.
 5. Press “Save”.

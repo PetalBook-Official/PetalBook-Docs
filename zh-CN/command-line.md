@@ -87,4 +87,4 @@ docker run --rm -v petalbook-data:/data petalbook user list --data /data
 - `./petalbook --version` 显示版本号。
 - `./petalbook version -v` 还显示网页应用的版本等详情。
 
-相关页面：[API 令牌和 MCP](api-and-mcp.md)、[账号](accounts.md)、[与 Git 仓库同步](git-sync.md)。
+相关页面：[第三方应用与令牌](api-and-mcp.md)、[账号](accounts.md)、[与 Git 仓库同步](git-sync.md)。

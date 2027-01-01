@@ -142,7 +142,7 @@ They sign in and open the link. A notice at the top says whether they can read o
 
 They do **not** see the list of members and groups, where the space is stored and how it syncs, its publishing, or its settings. They cannot export or import the space. Whether they can print or copy a page follows the [export setting](export.md) of the space. They see the name of who last edited a page.
 
-The link does not work with API tokens or AI tools, and the space cannot be kept on a device for offline use.
+The link does not work with API tokens or third-party apps, and the space cannot be kept on a device for offline use.
 
 ### Add a space to your list
 
@@ -258,7 +258,7 @@ Press “Show everyone” to see each person who can reach the space, and whethe
 
 Open “Settings” > “Profile”. “My groups” lists the groups you are in. An ordinary member of a group cannot leave it; contact an administrator.
 
-If you administer a group, “Settings” also has “Groups”, where you can see its people and the spaces it is in. For a local group you can also press “Add” to add people, or choose “Remove” in a person’s “More actions”. A group synced from sign-in cannot be changed by hand.
+If you administer a group, “Settings” > “Organizations” also has “Groups you administer”, where you can see its people and the spaces it is in. For a local group you can also press “Add” to add people, or choose “Remove” in a person’s “More actions”. A group synced from sign-in cannot be changed by hand.
 
 **Note**: here, “Remove” and “Leave this group” take effect at once, without asking. The access the person had through the group ends.
 

@@ -10,7 +10,7 @@ You do not need Markdown to write: every format is also available from buttons a
 
 ## Where you can use Markdown
 
-- **Visual mode**: type `#`, `-`, `1.`, `>` and so on at the start of a line, followed by a space, or type `**` around words. The format applies at once.
+- **Visual mode**: most of the syntax on this page takes effect as you type it, for example `#`, `-`, `1.`, or `>` at the start of a line followed by a space, or `**` around words. To keep what you typed, press Backspace right away; for a table made with Enter, use “Undo”. Nothing is converted in code, and a table cell cannot hold lists, tasks, callouts, or tables.
 - **Pasting**: text that looks like Markdown is pasted with its formatting. To paste it as it is, press Ctrl+Shift+V (⌘⇧V on a Mac, ⌥⇧⌘V in Safari).
 - **“Markdown source” and “Side by side” modes**: you edit the source, and all the syntax below works. “Side by side” is available only in a wide window. See [Edit a page](editor.md).
 - **Template body**: see [Page types and templates](types-and-templates.md).
@@ -21,7 +21,7 @@ You do not need Markdown to write: every format is also available from buttons a
 # Heading 1
 ## Heading 2
 
-**bold**  *italic*  ~~strikethrough~~  `inline code`
+**bold**  *italic*  ***bold italic***  ~~strikethrough~~  `inline code`
 
 - bulleted list
 1. numbered list
@@ -33,7 +33,18 @@ You do not need Markdown to write: every format is also available from buttons a
 ---
 ```
 
-Headings go down to level six (`######`); the menus offer levels one to four. `---` is a divider. To make a task in visual mode, type `[ ]` and a space at the start of a line.
+Headings go down to level six (`######`); the menus offer levels one to four. `---` is a divider. A numbered list can also start with `1)`. To make a task in visual mode, type `- [ ] ` (or `[ ] `) at the start of a line; `[x]` marks it finished.
+
+## Callouts
+
+```markdown
+> [!NOTE]
+> Something the reader should notice.
+```
+
+A quote is shown as a callout when its first line is one of these markers and nothing else, in upper or lower case: `[!NOTE]` “Note”, `[!TIP]` “Tip”, `[!IMPORTANT]` “Important”, `[!WARNING]` “Warning”, `[!CAUTION]` “Caution”. With other words on the same line it stays an ordinary quote. In visual mode, type `>` and a space, then the marker and a space. To insert one from the menus, see [Use callouts](editor.md#use-callouts).
+
+GitHub, public pages, and exported HTML show callouts too. Programs that do not support them show an ordinary quote whose first line is the marker.
 
 ## Links and images
 
@@ -42,7 +53,7 @@ Headings go down to level six (`######`); the menus offer levels one to four. `-
 ![description](https://example.com/picture.png)
 ```
 
-Typing `[text](address)` by hand in visual mode does not create a link: use the “Link” button, or paste the whole link. To link to another page, it is easier to type `[[` and choose the page: see [Page links](links.md). To upload pictures or use pictures on other websites, see [Images and attachments](attachments.md#add-a-picture-by-its-link).
+A link can have a title: `[link text](https://example.com "title")`. In visual mode, the link is made when you type the closing bracket; an address that cannot be used in a link stays as text. To link to another page, it is easier to type `[[` and choose the page: see [Page links](links.md). To upload pictures or use pictures on other websites, see [Images and attachments](attachments.md#add-a-picture-by-its-link).
 
 ## Tables
 
@@ -52,7 +63,7 @@ Typing `[text](address)` by hand in visual mode does not create a link: use the 
 | Apples | 3<br>(to check) |
 ```
 
-The first row is the header, colons set the alignment, and `<br>` breaks a line inside a cell. Typing bars by hand in visual mode does not create a table: insert “Table”, or paste the whole table.
+The first row is the header, colons set the alignment, and `<br>` breaks a line inside a cell. In visual mode, type `| Name | Count |` (two columns or more) on a line and press Enter to make a table with those headings.
 
 ## Code and diagrams
 
@@ -89,13 +100,12 @@ A sentence that needs a note.[^1]
 [^1]: The note.
 ```
 
-In visual mode, choose “Footnote” in the list of things to insert. The note is written at the end of the page.
+In visual mode, type `[^1]` after some text (numbers only), or choose “Footnote” in the list of things to insert. The note is written at the end of the page; if that number already has a note, only another reference is added.
 
 ## Syntax the editor does not render
 
 - HTML tags have no effect. They are shown as code, and nothing is lost.
 - `==highlight==`, `^superscript^`, `~subscript~`, emoji codes such as `:smile:`, and `[TOC]` appear as plain text.
-- `> [!NOTE]` appears as an ordinary quote.
 - `[[Page name]]` written in the source does not become a link.
 - There is no underline.
 

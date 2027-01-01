@@ -64,7 +64,7 @@ PetalBook 是一个笔记应用，可以写自己的笔记，也可以和他人�
 **设置和设备**
 
 - [设置](settings.md)：外观、语言、编辑器和空间设置
-- [API 令牌和 MCP](api-and-mcp.md)：让其他程序使用你的笔记
+- [第三方应用与令牌](api-and-mcp.md)：让其他程序使用你的笔记
 - [用量和上限](usage.md)：查看用量，处理超出上限
 - [键盘快捷键](shortcuts.md)：在电脑上更快地操作
 - [没有网络时使用 PetalBook](devices.md)：离线阅读和编辑
