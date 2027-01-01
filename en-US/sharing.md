@@ -189,9 +189,9 @@ Open “Share” and stay on “Share a link”. “General access” decides wh
 | “Only people with access” | People who can read the space, and people added to the page |
 | “Everyone in …” | Everyone in the organization of the space. Not there if the space belongs to no organization |
 | “Anyone signed in with the link” | Anyone with an account on this server who has the link |
-| “Anyone with the link” | Anyone who has the link, without signing in. They can only read |
+| “Anyone with the link” | Anyone who has the link, without signing in |
 
-For “Everyone in …” and “Anyone signed in with the link”, also choose “Can read” or “Can edit” in the field beside it (below it on a phone). “Anyone with the link” can only read. Before more people can open the page or do more with it, you are asked to confirm. People who edit only through this choice cannot change the title of the page.
+When you choose anything that lets other people in, also choose “Can read” or “Can edit” in the field beside it (below it on a phone). “Anyone with the link” can only read, unless a site administrator has allowed more; see [Let people edit without signing in](#let-people-edit-without-signing-in). Before more people can open the page or do more with it, you are asked to confirm. People who edit only through this choice cannot change the title of the page.
 
 Only people who manage the space, usually its owners, can choose the two kinds of link. This includes you in your personal space. All choices are available by default, but an administrator can limit them.
 
@@ -204,6 +204,34 @@ For a link you can also:
 - see who opened it while signed in, and press “Block” for someone who should no longer open the page by a link
 
 **Note**: a link can be passed on. People who open the page by it can also open the files the page uses.
+
+### Let people edit without signing in
+
+When a site administrator has turned on “Editing pages without signing in”, you can let people who have no account (guests) change the text of a page. It is off by default, and an organization can decide against it.
+
+1. Open “Share” and choose “Anyone with the link” under “General access”.
+2. Choose “Can edit” in the field beside it, and confirm.
+
+This is not possible for a page on the public site, or for a page in a space that is connected to a remote repository. A whole space always needs signing in.
+
+Guests first see the page to read, and press “Edit” to change it. When many people are editing, they answer a question about a picture first.
+
+- Guests can only change the text. They cannot change the title or the properties, or add files.
+- Guests cannot add pictures from other sites, or add or change diagrams.
+- Their changes are written into the page by themselves after they stop typing. When the page is busy, this can take longer.
+- In the history, the author of these changes is “Guest”.
+
+People with an account who sign in and open the same link can edit too, under their own name.
+
+To stop this, choose “Can read” or a narrower access. It takes effect at once.
+
+### Texts from guests that were not written
+
+When the text of a guest conflicts with a change by somebody else, or the guest may no longer edit before it is written, it does not go into the page. It is not deleted at once either. The guest can open the page again in the same browser and copy it.
+
+People who can edit the page see a notice at the top of it. Press “View” to open “Texts from guests”, then press one to read and copy it. Add what you need to the page yourself. “Space settings” > “Publishing” lists the texts of the whole space by page. Each text is kept for 30 days and shows the date on which it is deleted.
+
+When too many texts are waiting, editing by guests pauses on the page or in the whole space. No text is lost. It resumes once some are deleted. It also pauses when guests have written as much into one page as they may; press “Resume editing by guests” in “Texts from guests” to go on.
 
 ## Send a copy of a page
 
