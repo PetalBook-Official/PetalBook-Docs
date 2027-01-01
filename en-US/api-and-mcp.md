@@ -89,6 +89,21 @@ Those who can manage a space (in a personal space, its owner) do this under “S
 
 A removed connection no longer reaches the space (one that had no other space ends), and its owner is notified. To restore it, the app has to be authorized again.
 
+## What organizations and site administrators can see and limit
+
+In the administration, organization administrators open “Third-party apps and tokens” under “Configuration”, and site administrators open “Sign-in & security” > “Third-party apps and tokens”. An organization's administrators see only the connections and tokens bound to their organization. Site administrators see all of them on the server, including those of personal accounts.
+
+| | What they see |
+| --- | --- |
+| Connected apps | For each app: its address, the names it gives itself, how many people use it, and when it was last used |
+| The people using an app | Each person's name and username, what that connection can do now, and when it was last used |
+| API tokens | The name of each token, its owner, its access, when it expires, and when it was last used. Not the token itself |
+
+- **Limit**: they can turn third-party apps or tokens off or allow reading only, allow only the apps on a list or block some, and set how long a connection or a token lasts. By default, the site's limit applies to every organization, and an organization's to its spaces. A limit does not delete anything: connections and tokens work again when it is loosened, if they have not ended meanwhile.
+- **Disconnect**: they can disconnect one person, everybody using an app, or all connections, block an app, and revoke tokens. Ended connections and revoked tokens cannot be brought back; a blocked app can be allowed again. You are notified in [Activity](notifications.md).
+
+The steps are in [Manage your organization](admin-organization.md#limit-and-disconnect-third-party-apps-and-tokens) and [Manage the site](admin-site.md#limit-third-party-apps-and-tokens). Those who manage a space see, under “View apps”, each app that reaches it, who uses it, what it can do there, and when it was last used, but not the other spaces of the connection.
+
 ## When you cannot create a token or connect an app
 
 | What you see | What to do |
@@ -101,7 +116,5 @@ A removed connection no longer reaches the space (one that had no other space en
 | The limit of 50 tokens is reached | Revoke tokens you no longer use |
 | “Needs to be created again”, or “Sign in through single sign-on first” | Verify through the organization's single sign-on, then create or connect again |
 | The approval request has expired | Start connecting again from the app |
-
-For how administrators set these limits, see [Manage your organization](admin-organization.md#limit-and-disconnect-third-party-apps-and-tokens).
 
 Related pages: [Settings](settings.md), [Roles and permissions](permissions.md), [Your account](accounts.md).
