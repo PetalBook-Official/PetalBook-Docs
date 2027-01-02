@@ -2,7 +2,7 @@
   "name": "petalbook-docs-site",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.12" },
+  "engines": { "node": ">=22.18" },
   "scripts": {
     "build": "node tools/pages.mjs && astro build && node tools/finish.mjs && node tools/check.mjs",
     "preview": "astro preview --host 127.0.0.1"
@@ -10,8 +10,10 @@
   "dependencies": {
     "@astrojs/starlight": "0.43.4",
     "@expo-google-fonts/noto-sans-sc": "0.4.4",
+    "@expo-google-fonts/noto-sans-tc": "0.4.4",
     "astro": "7.5.3",
     "github-slugger": "2.0.0",
+    "opencc-js": "1.4.2",
     "subset-font": "2.10.0"
   }
 }

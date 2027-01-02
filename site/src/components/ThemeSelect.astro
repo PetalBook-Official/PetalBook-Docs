@@ -1,10 +1,10 @@
 ---
 import Icon from './Icon.astro'
-const zh = Astro.locals.starlightRoute.lang?.startsWith('zh')
-const items = [['light', zh ? '浅色' : 'Light'], ['dark', zh ? '深色' : 'Dark'], ['auto', zh ? '跟随系统' : 'System']]
+const { t } = Astro.locals
+const items = [['light', t('petalbook.light')], ['dark', t('petalbook.dark')], ['auto', t('petalbook.system')]]
 ---
 <details class="pb-drop pb-theme">
-  <summary title={zh ? '外观' : 'Appearance'}><Icon name="light" class="pb-is-light" /><Icon name="dark" class="pb-is-dark" /><span class="sr-only">{zh ? '外观' : 'Appearance'}</span></summary>
+  <summary title={t('petalbook.appearance')}><Icon name="light" class="pb-is-light" /><Icon name="dark" class="pb-is-dark" /><span class="sr-only">{t('petalbook.appearance')}</span></summary>
   <ul class="pb-panel" role="list">
     {items.map(([v, label]) => <li><button type="button" data-set-theme={v}><Icon name={v} />{label}<Icon name="check" class="pb-check" /></button></li>)}
   </ul>

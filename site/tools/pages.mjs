@@ -1,6 +1,7 @@
 // Writes the pages for the build from the documentation, which is not changed.
-import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs'
-import { addressOf, isElsewhere, isMissing, pagesOf, site } from './docs.mjs'
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { addressOf, isElsewhere, isMissing, navigation, pagesOf, site } from './docs.mjs'
+import { taiwan, taiwanValue } from './taiwan.mjs'
 
 const out = 'src/content/docs'
 
@@ -13,7 +14,7 @@ const withoutMissing = (text) => {
   return text
     .replace(new RegExp(`^- ${link}.*\\n`, 'gm'), '')
     .replace(/^#{2,6} .+\n+(?=#{2,6} |$(?![\s\S]))/gm, (heading, at, all) => /^#{2} /.test(heading) && /^\n*#{3} /.test(all.slice(at + heading.length)) ? heading : '')
-    .replace(new RegExp(`^((?:相关页面：|Related pages: ).*?)(?:、|, )?${link}`, 'gm'), '$1')
+    .replace(new RegExp(`^((?:相关页面：|相關頁面：|Related pages: ).*?)(?:、|, )?${link}`, 'gm'), '$1')
     .replace(new RegExp(`(?:(?<=[。？！])|(?<=[.?!] )|^)[^。？！\\n]*?${link}[^。.\\n]*(?:。| ?\\. ?|$)`, 'gm'), (part) => {
       // Only the last sentence of the match has the link.
       const at = part.search(new RegExp(link)), start = Math.max(part.lastIndexOf('. ', at) + 2, 0)
@@ -26,8 +27,10 @@ rmSync(out, { recursive: true, force: true })
 for (const language of site.languages) {
   const to = `${out}/${language.code}`
   mkdirSync(to, { recursive: true })
-  const images = `../${language.code}/images`
-  if (existsSync(images)) cpSync(images, `${to}/images`, { recursive: true })
+  // A language made from another has its own pictures, and those of the other where it has none.
+  for (const code of [language.from, language.code]) {
+    if (code && existsSync(`../${code}/images`)) cpSync(`../${code}/images`, `${to}/images`, { recursive: true })
+  }
   for (const [name, page] of pagesOf(language)) {
     if (!page.written || isElsewhere(name)) continue
     let text = withoutMissing(page.text)
@@ -39,6 +42,7 @@ for (const language of site.languages) {
     writeFileSync(`${to}/${name}.md`, text)
   }
 }
+const lost = '**找不到此页面。** 地址可能有误，或者页面已移动。请使用上方的搜索，或前往'
 writeFileSync(`${out}/404.md`, `---
 title: Page not found
 tableOfContents: false
@@ -49,7 +53,19 @@ The address may be wrong, or the page has moved. Search above, or go to the [sta
 
 <div lang="zh-CN">
 
-**找不到此页面。** 地址可能有误，或者页面已移动。请使用上方的搜索，或前往[文档首页](${site.base}/zh-CN/)。
+${lost}[文档首页](${site.base}/zh-CN/)。
+
+</div>
+
+<div lang="zh-TW">
+
+${taiwan(lost)}[文件首頁](${site.base}/zh-TW/)。
 
 </div>
 `)
+
+// What else the site shows in words: the sections and the texts of its own parts.
+mkdirSync('src/generated', { recursive: true })
+writeFileSync('src/generated/navigation.json', JSON.stringify(navigation))
+const texts = 'src/content/i18n'
+writeFileSync(`${texts}/zh-TW.json`, JSON.stringify(taiwanValue(JSON.parse(readFileSync(`${texts}/zh-CN.json`, 'utf8'))), null, 2) + '\n')

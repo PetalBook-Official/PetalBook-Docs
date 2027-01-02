@@ -1,8 +1,7 @@
 ---
 import { addressOf, site } from '../../tools/addresses.mjs'
 import Icon from './Icon.astro'
-const zh = Astro.locals.starlightRoute.lang === 'zh-CN'
 // Until there is a product to open, the first page of the guide.
-const to = site.product || addressOf({ code: zh ? 'zh-CN' : 'en-US' }, 'getting-started')
+const to = site.product || addressOf({ code: Astro.locals.starlightRoute.lang }, 'getting-started')
 ---
-<a class="pb-open-product" href={to}>{zh ? '开始使用 PetalBook' : 'Get started'}<Icon name="next" /></a>
+<a class="pb-open-product" href={to}>{Astro.locals.t('petalbook.open')}<Icon name="next" /></a>
