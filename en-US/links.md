@@ -54,6 +54,6 @@ When you rename or move a page or a folder in the app, links to those pages are 
 - **The target page was deleted**: links to it stop working and are shown in a different style. On a computer, resting the pointer on one shows “This page cannot be found; it may have been deleted or moved away.” Deleting a page does not change the pages that link to it. Remove those links, or point them to another page.
 - **The target heading was renamed or removed**: the link still opens the page, but at the top. It is shown in a lighter style. Insert the link again with the new heading.
 
-To find all such links in a space, open “General” for the current space in [Settings](settings.md), press “See the problems”, and look at “Broken links” and “Broken heading links”.
+To find all such links in a space, open “General” for the current space in [Settings](settings.md), press the “Problems” row, and look at “Broken links” and “Broken heading links”.
 
 Related pages: [Edit a page](editor.md), [Organize pages](organize.md), [Markdown syntax](markdown.md).

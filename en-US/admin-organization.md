@@ -20,7 +20,7 @@ A link works once and is shown only once. People who already have an account are
 
 People can ask to join when “New members wait for an administrator” is on (off by default), or when a [verified email domain](admin-sign-in.md#claim-and-verify-an-email-domain) requires approval.
 
-1. Open “Settings” > “Sign-in” and find “Requests to join”.
+1. Open “Sign-in & security” > “Single sign-on and domains” and find “Requests to join”.
 2. Press “Approve” or “Deny”.
 
 The “Users” page shows how many people are waiting. A denied person is told by email.
@@ -72,12 +72,12 @@ A deleted space is kept for 30 days by default. To bring it back, open “Spaces
 
 ## Limit how spaces and pages are shared
 
-Open “Settings” > “Features” and find “Sharing”. A site administrator sets the values for the whole site; an organization administrator can only make them stricter for the organization.
+Open “Spaces” > “Settings”. A site administrator sets the values for the whole site; an organization administrator can only make them stricter for the organization.
 
 | Setting | Values, loosest first |
 | --- | --- |
-| “Who spaces and pages may be opened to” | “Anyone with the link” (default), “Anyone signed in, with the link”, “Everyone in the organization”, “Members of the space only” |
-| “Who may be allowed to edit” | “Anyone signed in, with the link” (default), “Everyone in the organization”, “Members of the space only” |
+| “Who spaces and pages may be opened to” | “Anyone with the link” (default), “Anyone signed in with the link”, “Everyone in the organization”, “Members of the space only” |
+| “Who may be allowed to edit” | “Anyone signed in with the link” (default), “Everyone in the organization”, “Members of the space only” |
 | “General access of a new space” | “Everyone in the organization can edit”, “Everyone in the organization can read”, “Members of the space only” (default) |
 
 - A space is never open without signing in, so the first two values of the first setting are the same for a [whole space](sharing.md#share-a-whole-space). “Everyone in the organization” stops space links for people outside it. “Members of the space only” closes all spaces and pages to everyone else.
@@ -88,18 +88,20 @@ Open “Settings” > “Features” and find “Sharing”. A site administrato
 
 ## Limit and disconnect third-party apps and tokens
 
-In the administration, open “Third-party apps and tokens” under “Configuration” in the sidebar. Each change is saved at once, and counts only for app connections and API tokens bound to this organization.
+Open “Sign-in & security”. These settings count only for app connections and API tokens bound to this organization.
+
+“Allowed apps” is on the “Third-party apps and tokens” tab, where each change is saved at once. The others are on the “Settings” tab under “Third-party apps and tokens”; press “Save N” after you change them.
 
 | Setting | Choices | Default |
 | --- | --- | --- |
-| “Third-party app permissions” | “Off”, “Read only”, “Read and write” | “Read and write” |
+| “What third-party apps may do” | “Off”, “Read only”, “Read and write” | “Read and write” |
 | “Allowed apps” | “All” or “Only listed”; there is also a “Not allowed” list | “All” |
-| “A connection lasts” (from its authorization) | “No limit”, 30, 90, 180, or 365 days | “No limit” |
+| “Disconnect third-party apps after” (from the authorization) | “No limit”, 30, 90, 180, or 365 days | “No limit” |
 | “What API tokens may do” | “Off”, “Read only”, “Read and write” | “Read and write” |
-| “Longest age” (from the day a token is made) | “No limit”, 30, 90, 180, or 365 days | “No limit” |
+| “API tokens expire after” (from the day a token is made) | “No limit”, 30, 90, 180, or 365 days | “No limit” |
 
 - The “Allowed” list appears once you choose “Only listed”. In the “Allowed” or “Not allowed” list, press “Add” and enter the site address of the app, or tick “Apps on people’s own devices”. With “Only listed”, an API token can no longer connect an MCP client either; direct use of the API is not affected.
-- By default, these can only be the same as the site's or stricter. A setting that the site's limit leaves no choice in is not shown; with both apps and tokens turned off by the site, there is no such page. Press “Use the site’s value” to undo a value of your own.
+- By default, these can only be the same as the site's or stricter. A setting that the site's limit leaves no choice in is not shown; with both apps and tokens turned off by the site, there is no “Third-party apps and tokens” tab. To undo a value of your own, turn on “Use the site's setting” for it on the “Settings” tab; for “Allowed apps”, press “Use the site’s value” below it.
 - A limit does not delete existing connections or tokens: what goes beyond it is refused at once, and works again when the limit is loosened. A token past its time also works again once the limit is loosened. An app connection is removed 90 days after it was last renewed, and does not come back after that. To end access for good, disconnect the app or revoke the token.
 - [Those who manage a space](api-and-mcp.md#limit-and-remove-apps-in-a-space) can tighten what apps may do in that space.
 
@@ -110,7 +112,7 @@ The following cannot be undone: an app then has to be authorized again, and a to
 
 ## Require repositories in your organization
 
-Open “Settings” > “Storage”, open the line “Requirement for repositories of one’s own”, turn off “Use the value of the level above”, and press “Save N”. The organization has one choice, “Own repository required”:
+Open “Storage & sync” > “Settings” and, in “Own repositories”, open the line “Must spaces use their own repository”, turn off “Use the site's setting”, and press “Save N”. The organization has one choice, “Own repository required”:
 
 - New spaces need a repository from the start. Where the organization has a [storage target](admin-storage.md#store-new-spaces-in-your-github-organization), that meets it.
 - Spaces that have a repository of their own do not go back to the server.
@@ -120,11 +122,11 @@ Open “Settings” > “Storage”, open the line “Requirement for repositori
 
 At their first sign-in, new people can get a copy of a space in a “Getting started” folder of their personal space.
 
-1. Open “Settings” > “Welcome pages”.
+1. Open “Users” > “Welcome pages”.
 2. Choose a “Template space”. You can pick only a shared space that you can read. A template holds at most 200 pages and 50 MB of attachments. If it has a folder for each language, the limits apply to each of these folders.
 3. Press “Save N” (N is the number of changes).
 
-A site administrator can lock one template for every organization. Under “Settings” > “Daily text”, the organization can set up interfaces of its own, or borrow the site's, if the site allows it.
+A site administrator can lock one template for every organization. Under “Settings” > “Daily text”, the organization can set up interfaces of its own, or use the site's, if the site allows it.
 
 ## View public traffic
 
@@ -139,14 +141,14 @@ Feedback is kept for 365 days.
 
 ## Change the organization's settings
 
-1. Open “Settings” and choose a tab, such as “Features”, “Limits”, “Access”, “Storage”, or “People”.
-2. Each setting is one line. Use a switch on the line itself; for other values, open the line.
+1. Open the page for what you want to change, such as “Users”, “Spaces”, “Storage & sync”, or “Sign-in & security”, and choose its “Settings” tab. The terms of service, privacy policy, and contact address are under “Settings” > “General” in the sidebar.
+2. Each setting is one line. Use a switch on the line itself; for other values, open the line. Some settings are in groups; open the group first.
 3. Press “Save N” (N is the number of changes).
 
-A setting with “Use the value of the level above” turned on follows the site. An organization's administrator sees only what can be changed: settings that the site has locked, or that leave one choice, are not shown, and some can only be made stricter.
+A setting with “Use the site's setting” turned on follows the site. An organization's administrator sees only what can be changed: settings that the site has locked, or that leave one choice, are not shown, and some can only be made stricter. A page with nothing to change has no “Settings” tab.
 
-Under “Storage”, “Allowed attachment types” decides which files people can add to the organization's spaces. By default these are the types a page can show. See [Choose which files can be attached](admin-storage.md#choose-which-files-can-be-attached).
+Under “Storage & sync” > “Settings”, “Allowed attachment types” decides which files people can add to the organization's spaces. By default these are the types a page can show. See [Choose which files can be attached](admin-storage.md#choose-which-files-can-be-attached).
 
-The organization's logo is under “People” (PNG, JPEG, WebP, or GIF, at most 1 MB). Only a site administrator can rename, disable, or delete an organization.
+The organization's logo is under “Settings” > “General” in the sidebar (PNG, JPEG, WebP, or GIF, at most 1 MB). Only a site administrator can rename, disable, or delete an organization.
 
 Related pages: [Sign-in, addresses, and mail for an organization](admin-sign-in.md), [Roles and permissions](permissions.md), [Organizations](organizations.md).

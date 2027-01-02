@@ -71,9 +71,9 @@ To open “Settings” on a computer, press your picture and name at the bottom 
 “Sign-in methods” in “Settings” > “Security” lists how you can sign in. Keep at least two, so that you can still sign in if one stops working.
 
 - **Add**: press “Add a sign-in method”, then choose “Passkey”, “Password” (if the account has none), or an account to link. You can link one account per provider.
-- **Change the password**: choose “Change password…” in the menu of the password.
-- **Passkeys**: a passkey is kept on your device or in your password manager. Its menu has “Rename…” and “Delete…”.
-- **Unlink**: choose “Remove…” in the menu of a linked account. A password can be changed but not removed. You cannot remove your only way to sign in; add another first.
+- **Change the password**: press the “Password” row, then “Change password…”.
+- **Passkeys**: a passkey is kept on your device or in your password manager. Press its row for “Rename…” and “Delete…”.
+- **Unlink**: press the row of a linked account, then “Remove…”. A password can be changed but not removed. You cannot remove your only way to sign in; add another first.
 
 Changing or setting a password signs out your other devices. You may be asked to verify your identity again before sensitive changes.
 
@@ -83,9 +83,9 @@ Where there is “Settings” > “Connected accounts”, it connects code platf
 
 ## Signed-in devices
 
-“Signed-in devices” in “Settings” > “Security” lists your sessions that are still valid. The one you are using is marked “This device”, and each shows when it signed in and was last used.
+“Signed-in devices” in “Settings” > “Security” lists your sessions that are still valid. The one you are using is marked “This device”; the others show when they were last used. Press a row to see exactly when it signed in and was last used.
 
-- To sign out one device, press “Sign out” on its row and confirm.
+- To sign out one device, press its row, then “Sign out”, and confirm.
 - To sign out all the others, press “Sign out all other devices”.
 
 If you see a device you do not know, sign it out and change your password.
@@ -96,16 +96,16 @@ This does not affect other programs that you allowed to use your account. To sto
 
 In “Settings” > “Profile”:
 
-- “Edit profile” changes your name, username, email address, and interface language. You can change the username once every 30 days; the first change of a generated username does not count. Afterwards, sign in with the new one.
+- Press the “Name”, “Username”, “Email”, or “Language” row to open “Edit profile”, where you change them. You can change the username once every 30 days; the first change of a generated username does not count. Afterwards, sign in with the new one.
 - A new email address takes effect only after you open the link sent to it; until then the old address is still used. If the server cannot send email, you cannot change the address yourself.
-- Where there is an “Email addresses” section, “Add an address” adds more addresses, and “Make primary” chooses the one that gets notices.
+- Where there is an “Email addresses” section, “Add an address” adds more addresses. Press the row of a verified address, then “Make primary”, to choose the one that gets notices.
 - Press your picture to upload an image. To go back to initials, use the “Picture options” menu beside it.
 
 You can also change the language before signing in, at the bottom of the sign-in page.
 
 ## Download your account data
 
-Press “Request a copy” under “Copy of my account data” in “Settings” > “Profile”, then “Request a copy” again in the dialog. You are notified when the file is ready, and it is kept for 7 days by default. You can request a copy once every 24 hours; if the previous copy is still there, delete it first.
+Press “Request a copy” in the “Copy of my account data” row in “Settings” > “Profile”, then “Request a copy” again in the dialog. You are notified when the file is ready, and it is kept for 7 days by default. You can request a copy once every 24 hours; if the previous copy is still there, delete it first.
 
 The copy does not include the pages in your spaces. Export those from “Import & export” in the settings of each space.
 
@@ -113,7 +113,7 @@ The copy does not include the pages in your spaces. Export those from “Import 
 
 **A deleted account cannot be restored. Export what you want to keep first, and download the files to your own device.** Once you request the deletion you are signed out and can no longer download exports kept on the server.
 
-1. Open “Settings” > “Profile” and press “Delete account” at the bottom.
+1. Open “Settings” > “Profile”, open the “Delete account” row at the bottom, and press the “Delete account” button in it.
 2. Check which spaces will be deleted and which will be handed over.
 3. Choose “Delete in 7 days” or “Delete now”.
 4. Type your username, and verify your identity if asked.

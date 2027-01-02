@@ -4,7 +4,7 @@ title: Settings
 
 [简体中文](../zh-CN/settings.md)
 
-Settings have three parts: “Account” concerns only you; “Space” belongs to the current space, and changes there apply to its members; “PetalBook” is about the app itself and the space it takes on your device.
+Settings have three parts: “Account” concerns only you; “Space settings” belongs to the current space, and changes there apply to its members; “PetalBook” is about the app itself and the storage you use.
 
 This page shows where to find a setting and where it applies.
 
@@ -13,12 +13,14 @@ This page shows where to find a setting and where it applies.
 - **On a computer**: press your picture and name at the bottom of the sidebar, then choose “Settings” (“Settings…” on a Mac). Press the close button at the top right, or Esc, to close.
 - **On a phone**: press “Me” in the bottom bar, choose “Settings”, then choose a section from the list. “Profile” is at the top of the list, shown as your picture and name.
 
+“Search settings” above the list finds a setting by its name. “Sign out” is at the bottom of the list, see [Sign out](devices.md#sign-out).
+
 To open the settings of the current space directly:
 
 - **On a computer**: press the name of the space at the top of the sidebar, then “Settings” (“Settings…” on a Mac) under the name of the current space.
 - **On a phone**: press “Me” in the bottom bar, press “⋯” beside the current space, and choose “Space settings”. You can also press the name of the space at the top of “Home”, then “Settings” in the menu.
 
-The “Space” group in settings shows the name of the space. To change another space, [switch to it](spaces.md#switch-spaces) first.
+When settings are already open, press the “Space settings” row in the list. The sections of the current space open under it; press it again to fold them away. The row shows the name of the current space. To change another space, [switch to it](spaces.md#switch-spaces) first.
 
 ## Account
 
@@ -26,8 +28,8 @@ The “Space” group in settings shows the name of the space. To change another
 | --- | --- |
 | “Profile” | Name, username, email, picture, your groups, a copy of your account data, and account deletion. See [Accounts](accounts.md#change-your-profile) |
 | “Preferences” | Appearance, language, and editor, see [below](#appearance-language-and-editor) |
-| “Notifications” | Notifications on this device, what you are notified about, and whether notices show details. See [Activity](notifications.md) |
-| “Security” | Sign-in methods, [signed-in devices](accounts.md#signed-in-devices), and “Blocked people” (block or unblock) |
+| “Notifications” | Notifications on “This device”, “What to notify about”, and “Show details”. See [Activity](notifications.md) |
+| “Security” | “Sign-in methods”, [signed-in devices](accounts.md#signed-in-devices), and “Blocked people” (block or unblock) |
 | “Third-party apps and tokens” | Tokens and apps that let other programs use your account. See [Third-party apps and tokens](api-and-mcp.md) |
 | “Connected accounts” | Accounts on code platforms such as GitHub |
 | “Organizations” | The organizations you belong to or can join, see [Spaces and organizations](spaces.md#spaces-and-organizations); also [the groups you administer](sharing.md#see-and-manage-your-groups) |
@@ -53,11 +55,11 @@ You can also switch between light and dark elsewhere: on a computer, with the ap
 
 ## The current space
 
-**Changes here affect every member of the space.** Most of them can be changed only by an [owner](spaces.md#roles-of-members). Where a setting has a “Save” button, it appears only after a change, and goes again when you take the change back.
+**Changes here affect every member of the space.** Most of them can be changed only by an [owner](spaces.md#roles-of-members). Under “General” each setting is a row with its current value at the right; press a row that can be changed to open it. Where a setting has a “Save” button, it appears only after a change, and goes again when you take the change back.
 
 | Section | What it holds |
 | --- | --- |
-| “General” | Space name, icon, inbox folder, permissions of “Third-party apps” (owners only), “See the problems”, “Clean up attachments automatically”, and the source of the daily text on the home page (the “Home” part, owners only) |
+| “General” | “Space name”, “Icon”, “Inbox”, permissions of “Third-party apps” (owners only), “Problems”, “Clean up attachments automatically”, and the source of the daily text on the home page (“Home”, owners only) |
 | “Types”, “Templates” | Page types and templates for new pages. View only unless you manage the space |
 | “Members” | See the members or leave the space; owners add and remove members and change roles |
 | “Sync” | Where the space is stored, and its sync with a Git repository. Only owners can see and change this |
@@ -81,7 +83,7 @@ Settings for managing a site or an organization are not here. They are under “
 | No “Third-party apps and tokens” | An administrator turned the feature off, and you have no existing tokens or connected apps |
 | No “Publishing” | This space does not allow publishing and has nothing published |
 | No “Home” part under “General” | You are not an owner of this space |
-| Only “General”, “Members”, and “Sync” under “Space” | An administrator disabled this space |
+| Only “General”, “Members”, and “Sync” under “Space settings” | An administrator disabled this space |
 | You cannot import files or export the space | Importing needs permission to edit, and the space must not be read-only. An administrator may have restricted exporting |
 | Name, icon, or inbox cannot be changed | You are not an owner. While [the space is read-only](spaces.md#a-space-cannot-be-edited), the name and icon cannot be changed either |
 | “Clean up attachments automatically” cannot be changed | You are not an owner, or an organization or site administrator set or restricted it |

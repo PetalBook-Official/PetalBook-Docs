@@ -91,7 +91,7 @@ A removed connection no longer reaches the space (one that had no other space en
 
 ## What organizations and site administrators can see and limit
 
-In the administration, organization administrators open “Third-party apps and tokens” under “Configuration”, and site administrators open “Sign-in & security” > “Third-party apps and tokens”. An organization's administrators see only the connections and tokens bound to their organization. Site administrators see all of them on the server, including those of personal accounts.
+In “Administration”, open “Sign-in & security” > “Third-party apps and tokens”. An organization's administrators see only the connections and tokens bound to their organization. Site administrators see all of them on the server, including those of personal accounts.
 
 | | What they see |
 | --- | --- |
