@@ -60,8 +60,8 @@ here (`github-slugger`), because some links lead to one section.
 ## Publishing
 
 The home page and the documentation go live together, from one upload to Cloudflare (Workers static assets). The
-repository of the official site publishes both, by hand only; a push here publishes nothing. Its workflow builds `main` of
-this repository and then runs:
+repository of the official site publishes both: what is merged into `main` here is live within the hour. Its workflow
+builds `main` of this repository and then runs:
 
 ```sh
 node tools/join.mjs <dist of the official site> <folder to publish>
