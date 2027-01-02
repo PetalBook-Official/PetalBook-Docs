@@ -8,7 +8,7 @@ import { addressOf, site } from './addresses.mjs'
 
 const dist = 'dist' + site.base
 
-// The host shows 404.html, in both languages, for every address that does not exist. It has no address of its own.
+// The host shows 404.html, in every language, for every address that does not exist. It has no address of its own.
 for (const f of globSync(`${dist}/*/404`)) rmSync(f, { recursive: true })
 writeFileSync(`${dist}/404.html`, readFileSync(`${dist}/404.html`, 'utf8').replace(/<link rel="(?:canonical|alternate)"[^>]*>/g, ''))
 for (const f of globSync(`${dist}/sitemap-*.xml`)) writeFileSync(f, readFileSync(f, 'utf8').replace(/<url><loc>[^<]*\/404\/<\/loc>.*?<\/url>/g, ''))
@@ -26,7 +26,9 @@ const chooser = (name) => `<!DOCTYPE html>
   let chosen = null;
   try { chosen = localStorage.getItem('language'); } catch { /* storage is switched off */ }
   const main = (code) => code.toLowerCase().split('-')[0];
-  const find = (wanted) => codes.find((c) => c.toLowerCase() === wanted.toLowerCase()) ?? codes.find((c) => main(c) === main(wanted));
+  const script = (code) => { try { const l = new Intl.Locale(code).maximize(); return l.language + '-' + l.script; } catch { return code; } };
+  const find = (wanted) => codes.find((c) => c.toLowerCase() === wanted.toLowerCase())
+    ?? codes.find((c) => script(c) === script(wanted)) ?? codes.find((c) => main(c) === main(wanted));
   const to = codes.includes(chosen) ? chosen : (navigator.languages ?? []).map(find).find(Boolean) ?? codes[0];
   document.documentElement.className = 'going';
   location.replace('${site.base}/' + to + location.pathname.slice(${site.base.length}) + location.search + location.hash);
@@ -51,23 +53,29 @@ for (const name of ['index', ...names]) {
   writeFileSync(`${folder}/index.html`, chooser(name))
 }
 
-// Short and lower-case forms of the languages. The host tells capitals apart.
-writeFileSync('dist/_redirects', site.languages.flatMap(({ code }) => [code.toLowerCase(), code.split('-')[0]]
+// Short and lower-case forms of the languages; the short one is of the first language that has it. The host tells
+// capitals apart.
+const short = (code) => code.split('-')[0]
+writeFileSync('dist/_redirects', site.languages.flatMap(({ code }, i) => [code.toLowerCase(), ...site.languages.findIndex((l) => short(l.code) === short(code)) === i ? [short(code)] : []]
   .flatMap((form) => [`${site.base}/${form} ${site.base}/${code}/ 301`, `${site.base}/${form}/* ${site.base}/${code}/:splat 301`]))
   .sort((a, b) => a.includes('*') - b.includes('*')).join('\n') + '\n')
 
 const pages = globSync(`${dist}/**/*.html`).map((f) => readFileSync(f, 'utf8'))
 
-// The strings of the search are in the pages too, as attributes.
-const characters = [...new Set(pages.join('').replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))) + '“”‘’…—·、。，？！：；（）「」')]
-  .filter((c) => c.codePointAt(0) > 0x2e7f || '“”‘’…—·'.includes(c)).join('')
+// Traditional Chinese has a font of its own; the other pages need the Simplified one, if only for the names of the
+// languages. The strings of the search are in the pages too, as attributes.
+const marks = '“”‘’…—·、。，？！：；（）「」'
 const { resolve } = createRequire(import.meta.url)
 mkdirSync(`${dist}/fonts`, { recursive: true })
-for (const [weight, name] of [[400, '400Regular'], [500, '500Medium'], [600, '600SemiBold']]) {
-  const font = readFileSync(resolve(`@expo-google-fonts/noto-sans-sc/${name}/NotoSansSC_${name}.ttf`))
-  const cut = await subsetFont(font, characters, { targetFormat: 'woff2' })
-  writeFileSync(`${dist}/fonts/noto-sans-sc-${weight}.woff2`, cut)
-  console.log(`Noto Sans SC ${weight}: ${characters.length} characters, ${cut.length} bytes`)
+for (const [form, own] of [['SC', (page) => !page.includes('<html lang="zh-TW"')], ['TC', (page) => page.includes('<html lang="zh-TW"')]]) {
+  const text = pages.filter(own).join('').replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+  const characters = [...new Set(text + marks)].filter((c) => c.codePointAt(0) > 0x2e7f || marks.includes(c)).join('')
+  for (const [weight, name] of [[400, '400Regular'], [500, '500Medium'], [600, '600SemiBold']]) {
+    const font = readFileSync(resolve(`@expo-google-fonts/noto-sans-${form.toLowerCase()}/${name}/NotoSans${form}_${name}.ttf`))
+    const cut = await subsetFont(font, characters, { targetFormat: 'woff2' })
+    writeFileSync(`${dist}/fonts/noto-sans-${form.toLowerCase()}-${weight}.woff2`, cut)
+    console.log(`Noto Sans ${form} ${weight}: ${characters.length} characters, ${cut.length} bytes`)
+  }
 }
 
 // Only the scripts of this build may run. The search needs WebAssembly.

@@ -6,7 +6,6 @@ import OpenProduct from './OpenProduct.astro'
 import Search from './Search.astro'
 import SiteTitle from './SiteTitle.astro'
 import ThemeSelect from './ThemeSelect.astro'
-const zh = Astro.locals.starlightRoute.lang === 'zh-CN'
 const areas = areasOf(Astro.locals.starlightRoute)
 ---
 <div class="pb-bar">
@@ -14,6 +13,6 @@ const areas = areasOf(Astro.locals.starlightRoute)
   <div class="pb-find print:hidden"><Search /></div>
   <div class="pb-right print:hidden"><HomePage /><OpenProduct /><ThemeSelect /></div>
 </div>
-<nav class="pb-areas print:hidden" aria-label={zh ? '分类' : 'Areas'}>
+<nav class="pb-areas print:hidden" aria-label={Astro.locals.t('petalbook.areas')}>
   {areas.map((a) => <a href={a.sections[0].links[0].href} aria-current={a.isCurrent ? 'true' : undefined}>{a.label}</a>)}
 </nav>
