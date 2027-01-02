@@ -6,7 +6,7 @@ title: Use PetalBook without a connection
 
 Without a connection, the app still opens.
 
-You can read what is kept on your device and write in the spaces that are kept there. **What you wrote and has not been sent stays on the device, and is sent when the connection returns.** Keep the app open so that it can send.
+You can read and edit pages you opened before. In spaces that are kept on your device, you can also create and organize pages. **What you wrote and has not been sent stays on the device, and is sent when the connection returns.** Keep the app open so that it can send.
 
 This page is about the PetalBook app with an account. In a browser, only text that has not been sent yet is kept on the device. Pages are not kept for reading offline.
 
@@ -15,11 +15,11 @@ This page is about the PetalBook app with an account. In a browser, only text th
 | What | Without a connection |
 | --- | --- |
 | A space with “Keep on this device” on | You can read and search it, and edit it if you have permission to edit |
-| A page you opened before, in another space | You can read it, but usually not edit it |
+| A page you opened before, in another space | You can read it, and edit its text if you have permission to edit |
 | A page you never opened, in another space | It does not open |
 | A picture shown or an attachment opened before, in another space | It can usually be seen and opened, within the limits below |
 
-In a space that is not kept, a page you opened before can only be read without a connection. The exceptions are a page you were writing in when the connection dropped, and a page with text of yours that is not sent: if you have permission to edit, you can usually go on writing. Pages you deleted or moved on this device while connected also show that way in lists without a connection.
+In a space that is not kept, you can change the title, properties, and text of a page you opened before. You need a connection to add pictures or files, to move, delete, or share the page, to change its icon or cover, and to save a version. A few pages may still be read only, for example if what is on the device is incomplete. A single page that was shared with you does not open without a connection. Pages you deleted or moved on this device while connected also show that way in lists without a connection.
 
 Opened pages take at most 50 MB, and the least recently used go first. By default, a page that is not opened for 1 month is removed. You can change the time in [Storage on your device](device-storage.md). A page with text that is not sent is not subject to these two limits. While there is no connection, nothing is removed for its age. Pages and files of an organization that does not allow offline copies are not kept.
 
@@ -60,6 +60,7 @@ You need a connection to:
 Changes are sent by themselves when the connection returns and the app is open. You do not need to press anything.
 
 - In a kept space, if a page was changed both on your device and elsewhere, changes in different parts are combined. If both changed the same line or the same property, the page keeps the version on the server, your version is saved as a second page, and a message says so. Press “View changes”, compare them, and delete the one you do not need.
+- In a space that is not kept, changes that others made to the same page meanwhile are combined with yours where possible. If they cannot be combined, the app asks you to choose. See [Resolve an editing conflict](editor.md#resolve-an-editing-conflict).
 - A page that was deleted in one place and changed in the other is kept.
 - If a change cannot be sent, a message gives the reason. Press “View changes”. The change stays on your device.
 - If a message says that texts or files are “no longer in the space”, press “Save as files”. **They are deleted from the device 30 days after you save them or dismiss the message.**
@@ -85,7 +86,7 @@ Changes are sent by themselves when the connection returns and the app is open. 
 
 In a narrow list, for example on a phone, the signs in the list are icons only. A triangle with an exclamation mark means “Needs attention” or “Not accepted”. The other icons mean that the change will be sent.
 
-A page may show “This is the version from … on this device.” If “Updating…” follows, you can edit the page when the app has confirmed that it is current. If “You can edit it when the connection returns.” follows, wait for the connection.
+A page may show “This is the version from … on this device.” If “Updating…” follows, you can edit the page when the app has confirmed that it is current. If “You can edit it when the connection returns.” follows, wait for the connection. If nothing follows, you can edit the page.
 
 ## Sign out
 
