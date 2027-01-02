@@ -207,7 +207,7 @@ For a link you can also:
 
 ### Let people edit without signing in
 
-When a site administrator has turned on “Editing pages without signing in”, you can let people who have no account (guests) change the text of a page. It is off by default, and an organization can decide against it.
+When a site administrator has turned on “People may edit pages without signing in”, you can let people who have no account (guests) change the text of a page. It is off by default, and an organization can decide against it.
 
 1. Open “Share” and choose “Anyone with the link” under “General access”.
 2. Choose “Can edit” in the field beside it, and confirm.
@@ -224,6 +224,19 @@ Guests first see the page to read, and press “Edit” to change it. When many 
 People with an account who sign in and open the same link can edit too, under their own name.
 
 To stop this, choose “Can read” or a narrower access. It takes effect at once.
+
+### Turn on and limit editing by guests
+
+Site administrators find this in the administration under “Spaces” > “Settings”. Turn on “People may edit pages without signing in”. The limits that protect the server are in the group “Editing by guests”:
+
+| Setting | Default |
+|---|---|
+| “Most guests editing one page at once” | 20 |
+| “Most writes by guests in one space an hour” | 60 |
+| “Most guests editing at once on the whole site” | 200 |
+| “How long the record of guests’ edits is kept” | 30 days |
+
+Organization administrators can set the first two lower for their organization, or turn editing by guests off. When as many guests are editing as may, new ones can usually only read. Changes past the hourly number wait and are written later. How often and how much one guest or one network address can send is always limited.
 
 ### Texts from guests that were not written
 
