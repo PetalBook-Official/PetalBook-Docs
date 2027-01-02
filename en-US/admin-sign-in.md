@@ -6,11 +6,11 @@ title: Sign-in, addresses, and mail for an organization
 
 This page explains how an organization verifies its email domains, sets up single sign-on and provisioning, and uses its own address, captcha, and mail server.
 
-Organization administrators do this under “Administration” > “Settings”; site administrators can do it for any organization. The site decides which of these an organization may use. Changes to sign-in may ask you to verify your identity again.
+Organization administrators do this in “Administration”, under “Sign-in & security” and “Settings”; site administrators can do it for any organization. The site decides which of these an organization may use. Changes to sign-in may ask you to verify your identity again.
 
 ## Claim and verify an email domain
 
-1. Open “Settings” > “Sign-in”, enter the domain under “Claim a domain”, and press “Claim”.
+1. Open “Sign-in & security” > “Single sign-on and domains”, enter the domain under “Claim a domain”, and press “Claim”.
 2. Add the “TXT (recommended)” or “CNAME” record shown to the DNS of the domain. The code is shown only once and is valid for 7 days.
 3. Press “Check now”.
 
@@ -20,7 +20,7 @@ Only the exact domain counts; claim subdomains one by one. Verified domains are 
 
 The organization can use providers of its own, with OpenID Connect or SAML. Verify a domain first: a provider can be turned on only then, and only addresses on verified domains are trusted.
 
-1. Under “Settings” > “Sign-in”, find “Single sign-on” and press “Add a provider”.
+1. Under “Sign-in & security” > “Single sign-on and domains”, find “Single sign-on” and press “Add a provider”.
 2. Choose the kind, enter an identifier that starts with the organization's short name and a hyphen, and fill in the values from your identity provider.
 3. Register the callback address shown with your identity provider.
 4. Press “Test sign-in” and check what comes back. Nobody is signed in by a test.
@@ -39,8 +39,8 @@ To use it, sign in with the password, press “Use emergency access”, and conf
 
 Make at least one emergency account first.
 
-1. Open “Settings” > “Access”.
-2. Turn on “Single sign-on only” and save.
+1. Open “Sign-in & security” > “Settings”.
+2. In “Sign-in protection”, turn on “Single sign-on only” and save.
 
 **Note**: this applies to the organization's administrators too. The last emergency account cannot be removed while the setting is on. Test the provider before you turn it on.
 
@@ -48,7 +48,7 @@ Make at least one emergency account first.
 
 SCIM lets your identity provider, such as Microsoft Entra ID or Okta, add and remove people and groups. It is off by default.
 
-1. Open “Settings” > “Provisioning” and turn on “Allow SCIM provisioning”.
+1. Open “Sign-in & security” > “Provisioning”, turn on “Add and remove people from the identity provider’s list (SCIM)”, and save.
 2. Enter the “SCIM base URL” in your identity provider.
 3. Press “Create a token” and give it to the provider. It is shown only once. There can be at most 5 tokens.
 
@@ -64,11 +64,11 @@ The code is shown once and is valid for 7 days. The server operator may also giv
 
 ## Use your own captcha provider
 
-1. Open “Settings” > “Captcha” and turn on “Use this provider”.
+1. Open “Sign-in & security” > “Captcha” and turn on “Use this provider”.
 2. Choose the provider (Cloudflare Turnstile, Google reCAPTCHA v2, or hCaptcha) and enter the site key and secret.
 3. Save. To check the keys, press “Test”, solve the check, and press “Check” (at most 10 times an hour).
 
-It is used where only your organization asks for a captcha.
+It is used where only your organization asks for a captcha. Choose the forms under “Forms that ask for a captcha”, in “Sign-in protection” under “Sign-in & security” > “Settings”.
 
 ## Use your own mail server
 
@@ -78,6 +78,6 @@ The site must allow this; by default it does not.
 2. Enter the SMTP host, port (25, 465, 587, or 2525), encryption (STARTTLS or TLS), username, password, and sender address.
 3. Save, then press “Send a test message” (at most 10 an hour).
 
-Without a server of its own, the organization can use “Borrow the site's mail”. Messages for verifying addresses and resetting passwords always go through the site's mail.
+Without a server of its own, the organization uses the site's mail by default; “Use the site’s mail when it has none” turns this off. Messages for verifying addresses and resetting passwords always go through the site's mail.
 
 Related pages: [Manage an organization](admin-organization.md), [Your account](accounts.md), [Manage the site](admin-site.md).

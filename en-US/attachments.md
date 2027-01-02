@@ -138,7 +138,7 @@ A file that no page or draft refers to stays in the space until it is cleaned up
 **Note**: the cleanup looks only at the current pages and drafts, not at earlier versions. After it, earlier versions that used these files can no longer show them. A removal can be undone for 30 days. After that, the app cannot restore the files.
 
 1. Open “Space settings” (“Space settings…” on a Mac). To find it on a computer, press the name of the space at the top of the sidebar. On a phone, press “Me” in the bottom bar, then “⋯” beside the current space.
-2. Under “General” > “Problems”, press “See the problems”.
+2. Under “General”, press the “Problems” row.
 3. In the group “Attachments no page refers to”, press “Review and remove”. If the group is not there, there is nothing to clean up.
 4. Select the files, press “Preview”, check the list, press “Remove … files”, then confirm with “Remove”.
 
@@ -146,6 +146,6 @@ To restore files, press “Recently removed” on the “Problems” page, selec
 
 Whether a cleanup frees room depends on [where the attachments are kept](#where-attachments-are-kept). Files on the PetalBook server stop counting toward the disk limit when they are removed. Files in a Git repository usually stay in its history, so the usage does not go down. You can also clean up while a space is read-only because it is over a limit.
 
-To clean up automatically, those who manage the space can turn on “Clean up every day” under “Clean up attachments automatically” in “Space settings” > “General”. It is off by default. When it is on, unused attachments that have been in the space long enough (30 days by default) are removed, and the owners of the space are notified. These removals can also be undone for 30 days. If organization or site administrators have set this for everyone, you cannot change it here.
+To clean up automatically, those who manage the space can turn on “Clean up attachments automatically” in “Space settings” > “General”. It is off by default. When it is on, unused attachments that have been in the space long enough (30 days by default) are removed, and the owners of the space are notified. These removals can also be undone for 30 days. If organization or site administrators have set this for everyone, you cannot change it here.
 
 Related pages: [Spaces](spaces.md), [Edit a page](editor.md), [Use PetalBook without a connection](devices.md).

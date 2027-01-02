@@ -54,7 +54,7 @@ Press the save state icon (a cloud, a computer, or a triangle) at the top of the
 | “Offline.” | Connect to the internet. Unsent changes are kept on the device |
 | “Cannot save”, “The version is not saved yet”, or “PetalBook is not responding” | The app tries again by itself. You can also press “Try now” |
 | “Could not save” | Press “Try again”. If a reason follows, act on it |
-| “The header has a mistake and cannot be read.” | Correct the page header in [“Markdown source”](editor.md#switch-editing-modes), or press “Discard these changes” |
+| “The header has a mistake and cannot be read.” | Correct the page header in [“Markdown source”](editor.md#switch-editing-modes), or press “Discard changes” |
 | “This device has no room left” | Keep the page open. See [When your device is full](device-storage.md#when-your-device-is-full) |
 
 Keep the page open until it has saved. For other signs, see [What the signs mean](devices.md#what-the-signs-mean).

@@ -32,7 +32,7 @@ Not imported: other files that no page refers to, and hidden files and folders (
 
 - **Title**: the title in the property block at the top of the file, else a level-1 heading on the first line of the body, else the file name.
 - **Tags and other properties**: properties between the `---` lines at the top of the file, such as tags, are kept. A block that cannot be read stays in the body as it is.
-- **Links**: links between pages exported from PetalBook and imported together keep working. Other links to Markdown files stay as written and may break. To find broken links, press “See the problems” under “Space settings” > “General”.
+- **Links**: links between pages exported from PetalBook and imported together keep working. Other links to Markdown files stay as written and may break. To find broken links, press the “Problems” row under “Space settings” > “General”.
 
 ## Import from another note-taking app
 

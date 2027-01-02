@@ -8,7 +8,7 @@ This page explains how to recommend or require that people keep their notes and 
 
 Site administrators do this; an organization can only [set a rule for its own spaces](admin-organization.md#require-repositories-in-your-organization). Set up a platform under “Connections” first; see [Add Git services](admin-storage.md#add-git-services).
 
-Open “Administration” > “Storage & sync” > “Rules”, choose a level under “Where notes and attachments are stored”, set the grace period and “Platform” as needed, and save. “Requirement for repositories of one’s own” under “Settings” > “Storage” is the same setting, without the preview described below.
+Open “Administration” > “Storage & sync” > “Settings”. In “Own repositories”, open the line “Where notes and attachments are stored”, choose a level, set the grace period and “Platform” as needed, and save.
 
 ## The four levels
 
@@ -25,7 +25,7 @@ Under the last two levels, a space that is in a repository of its own cannot go 
 
 ## Attachments on their own
 
-By default, attachments have the same level and grace period as notes. Turn on “Set attachments separately” to choose another level under “Where attachments are stored” and to set “Grace period for attachments (days)”. Turning on the switch alone changes nothing for anyone.
+By default, attachments have the same level and grace period as notes. Turn on “Set attachments separately” to choose another level under “Where attachments are stored” and to set “Grace period for attachments”. Turning on the switch alone changes nothing for anyone.
 
 - Attachments meet the rule in a separate attachment repository. They also meet it inside the repository of a space whose notes are in a repository of their own or in the organization’s storage. Attachments on the PetalBook server, in the site’s bucket, or in the site storage organization do not.
 - A space without attachments is not asked for them.
@@ -41,13 +41,13 @@ When the choice cannot be saved, the reason stands beside the chosen level:
 | Message | What to do |
 | --- | --- |
 | “No platform is set up. Set one up under Connections first.” | [Add a Git service](admin-storage.md#add-git-services), or choose a platform that is set up |
-| “The storage places under Settings leave no repository of one’s own. Allow one first.” | Let “Where new spaces may sync” include “Their own remote” or “The organization's own storage” |
+| “The storage places under Storage & sync → Settings leave no repository of one’s own. Allow one first.” | Let “Where new spaces may sync” include “Their own remote” or “The organization's own storage” |
 | “Attachments are locked to the site’s bucket. …” or “Attachments are locked to stay with the notes. …” | Unlock “Where attachments go” |
 | “The site has no bucket, so attachments would have no unified place. Set up a bucket first.” | [Set up a bucket](admin-storage.md#keep-attachments-in-a-bucket), or raise the level for attachments |
 
 ## The grace period and the last day
 
-“Grace period (days)” is 30 by default, from 0 to 365. The days of a space count from the latest of: when it was made, when the rule started, and when it lost its repository. For attachments, also from when the space first had one. For an account made ahead of time, the days of its personal space count from the first sign-in. With 0 days, a new space must be connected when it is created, and its first attachment can be added only after that. The personal space of a new account is then read only until it is connected.
+“Grace period” is 30 days by default, from 0 to 365. The days of a space count from the latest of: when it was made, when the rule started, and when it lost its repository. For attachments, also from when the space first had one. For an account made ahead of time, the days of its personal space count from the first sign-in. With 0 days, a new space must be connected when it is created, and its first attachment can be added only after that. The personal space of a new account is then read only until it is connected.
 
 Changing the grace period moves all last days, except a later day given to one person or organization. Going from new spaces to all spaces, or changing the platform, starts the days again.
 
@@ -64,15 +64,15 @@ What members see is described in [When a repository of your own is required](git
 
 Only site administrators can do the following.
 
-- **More time for everyone**: raise “Grace period (days)”. Spaces whose new day is in the future can be written again. A lower number moves the days earlier.
+- **More time for everyone**: raise “Grace period”. Spaces whose new day is in the future can be written again. A lower number moves the days earlier.
 - **More time for one person or organization**: see [Who is not done](#who-is-not-done).
 - **Exempt one person**: under “Users” > “All users”, open the person, turn on “Remote exempt”, and save. The spaces they own are not asked.
 - **Exempt one space**: under “Spaces”, choose “Leave out of the remote requirement” in its menu. “Apply the remote requirement” undoes it. A single space cannot be given more time.
 - **End the rule for everyone**: choose one of the first two levels. Read-only spaces can be written again at once. If attachments are set separately, change their level too. If you later choose “New spaces use their own repository” again, the spaces that exist then stay as they are.
 
-“Rules” shows how many spaces are in their grace period, past their deadline, and exempt. In “Spaces”, you can filter for “Past their deadline for a remote”.
+When any space is in its grace period, past its deadline, or exempt, “Existing spaces” in the same place shows how many. In “Spaces”, you can filter for “Past their deadline for a remote”.
 
-“Spaces on their own storage are exempt” on “Rules” (on by default) is about another setting: the new spaces of an organization that has its own storage target are not bound by the site’s default or lock for “Where attachments go”. It does not free anyone from the levels above.
+“Spaces on their own storage are exempt”, in “Own repositories” under “Storage & sync” > “Settings” (on by default), is about another setting: the new spaces of an organization that has its own storage target are not bound by the site’s default or lock for “Where attachments go”. It does not free anyone from the levels above.
 
 ## Who is not done
 

@@ -125,7 +125,7 @@ In single-user mode, the copy and the database file `state.db` are in the state 
 ## Check a space for problems
 
 1. Open “Space settings” > “General”.
-2. Under “Problems”, press “See the problems”.
+2. Press the “Problems” row.
 
 The page lists files with missing or repeated ids, headers that cannot be read, broken links, missing attachments, and more. “Add an id” and “Remove these fields” fix two kinds; correct the others in the page.
 
