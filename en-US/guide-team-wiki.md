@@ -52,6 +52,6 @@ In the editor, add a link to another page or heading. Open “Show backlinks” 
 
 ## Check the Problems page regularly
 
-Open “General” in the space settings and press “See the problems”. It lists broken links, missing attachments, repeated titles, and similar faults. People who can edit can correct them.
+Open “General” in the space settings and press the “Problems” row. It lists broken links, missing attachments, repeated titles, and similar faults. People who can edit can correct them.
 
 Related pages: [Sharing and members](sharing.md), [Page types and templates](types-and-templates.md), [Keep personal notes](guide-personal-notes.md).

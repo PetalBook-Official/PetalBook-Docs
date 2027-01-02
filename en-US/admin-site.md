@@ -8,11 +8,29 @@ This page explains how site administrators set defaults, mail, and sign-in, mana
 
 Only site administrators can do this, under “Administration”, in the account menu at the bottom of the sidebar or under “Me” on a phone.
 
-## Set defaults and what lower levels can change
+## Set defaults and what organizations can change
 
-1. Open “Settings” and choose a tab: “Features”, “Limits”, “Access”, “Storage”, “People”, or “Records”.
-2. Change a value (a switch is on the line itself; for other values, open the line). In the open line, under “Can lower levels change it”, choose whether organizations and people may change it freely, only make it stricter, choose among listed values, or not change it.
-3. Press “Save N” (N is the number of changes).
+Each kind of setting is on the “Settings” tab of the page it belongs to:
+
+| Page | What its “Settings” tab holds |
+| --- | --- |
+| “Users” | Registration, limits for each person, default language, privacy and administrator access |
+| “Organizations” | Whether there can be several, what organizations may configure, limits for each organization |
+| “Spaces” | Sharing, publishing, the recycle bin, offline copies |
+| “Storage & sync” | Where content is stored, attachments, own repositories, server disk |
+| “Exports” | Who may export, how long exports are kept, and the room they take |
+| “Sign-in & security” | Ways to sign in, sign-in protection, PetalBook apps, third-party apps and tokens |
+| “Mail” | Whether organizations may use their own mail server or the site's, email reminders for to-dos |
+| “Daily text” | Sources that spaces may use, whether the site's interfaces may be used, the default text, languages |
+| “Links” | Terms of service, privacy policy, how to reach the administrators |
+| “Audit log” | What is recorded and how long it is kept |
+| “Reports”, “Feedback” | Word filter, time to close reports, whether feedback is accepted |
+| “Statistics”, “System status” | Usage counting, limits on requests and jobs |
+
+1. Open the page and choose its “Settings” tab.
+2. Change a value (a switch is on the line itself; for other values, open the line). Some settings are in groups; open the group first.
+3. For a setting that organizations also have, open the line and, under “Can organizations change it”, choose whether they may change it freely, only make it stricter, choose among listed values, or not change it. Where spaces or people change the setting, this reads “Can spaces change it”, “Can individuals change it”, or “Can spaces and individuals change it”.
+4. Press “Save N” (N is the number of changes).
 
 ## Set up mail
 
@@ -45,22 +63,23 @@ The server must be able to reach the push services. What passes through them is 
 
 Open “Sign-in & security”. You may be asked to verify your identity again.
 
-- **Sign-in**: the layout of the sign-in page, passkeys, captcha, lockout, and limits. By default the captcha is the built-in image and is not asked anywhere, and lockout is off.
 - **Providers**: press “Add a provider” for OpenID Connect, SAML, GitHub, or OAuth 2.0, then “Test sign-in” before enabling it.
 - **Third-party apps and tokens**: see the next section.
+- **Captcha service**: the kind of captcha. By default it is the built-in image.
+- **Settings**: the sign-in page mode, passkeys, which forms ask for a captcha, lockout after failed sign-ins, and limits. By default no form asks for a captcha, and lockout is off.
 
 ## Limit third-party apps and tokens
 
-Open “Sign-in & security” > “Third-party apps and tokens”. The settings and the ways to disconnect and revoke are the same as on [an organization's page](admin-organization.md#limit-and-disconnect-third-party-apps-and-tokens), but here they set the values for the whole site, and list every app connection and token on the server, personal ones and those of every organization.
+Open “Sign-in & security” > “Third-party apps and tokens”. Permissions and time limits are on the “Settings” tab of the same page, in the group “Third-party apps and tokens”. The settings and the ways to disconnect and revoke are the same as on [an organization's page](admin-organization.md#limit-and-disconnect-third-party-apps-and-tokens), but here they set the values for the whole site, and list every app connection and token on the server, personal ones and those of every organization.
 
 The levels narrow in turn: site, organization, space (a space limits only what apps do through MCP).
 
-- By default, a lower level can only be the same as the one above or stricter. To let organizations decide a permission or a time limit themselves, open that setting under “Settings” > “Features” and change “Can lower levels change it”. [Plans and organization rules](#set-plans-and-organization-rules) can also set a value for single organizations.
+- By default, an organization can only be the same as the site or stricter, and a space the same as its organization or stricter. To let organizations decide a permission or a time limit themselves, open that setting under “Sign-in & security” > “Settings” and change “Can organizations change it”. [Plans and organization rules](#set-plans-and-organization-rules) can also set a value for single organizations.
 - The app lists of the site and of an organization apply together: an app must not be in the “Not allowed” list of either, and must be in each list that is set to “Only listed”. An organization cannot admit an app that the site refuses.
 
 ## Manage accounts and requests to join
 
-“Who may create an account”, under “Settings” > “People”, is “Invitation only” by default; the other choices are “Open registration” and “Registration closed”.
+“Who may create an account”, under “Users” > “Settings”, is “Invitation only” by default; the other choices are “Open registration” and “Registration closed”.
 
 Under “Users”:
 
@@ -71,8 +90,8 @@ Under “Users”:
 
 ## Create and manage organizations
 
-1. Open “Organizations”, turn on “Allow organizations besides the default one”, and save. It is off by default.
-2. Press “New organization”, and enter the name and short name. To invite its first administrator, enter their name; the link is shown once and is not mailed.
+1. Open “Organizations” > “Settings”, turn on “Allow multiple organizations”, and save. It is off by default.
+2. On the “Organizations” tab, press “New organization”, and enter the name and short name. To invite its first administrator, enter their name; the link is shown once and is not mailed.
 3. Press the name of an organization to open its page, and rename, disable, or delete it on the “Danger zone” tab.
 
 While an organization is disabled, its people cannot sign in and its spaces cannot be opened; nothing is deleted. Only an empty organization can be deleted.
@@ -123,7 +142,7 @@ Open “Statistics”. Days are UTC days.
 - Under “Overview”, choose “Today”, “Last 7 days”, or “Last 30 days” to see the totals and the list of clients. The chart always shows the last 30 days.
 - Under “Version distribution”, choose a platform, a time, and a range of versions to see the share of each version.
 - A device is a sign-in. Someone who uses several platforms is counted once in the total.
-- The counts are kept for 13 months. To stop counting, turn off “Usage counting” under “Settings” > “Records”.
+- The counts are kept for 13 months. To stop counting, turn off “Usage counting” under “Statistics” > “Settings”.
 
 **“Public traffic”** shows how much the server sent for each public site, and how often its pages were opened. Openings are not visitors, and those by search engines count too. What GitHub Pages serves is not counted. Organization administrators can see the public traffic of their organization.
 
@@ -136,6 +155,6 @@ Open “System status”.
 - **Status**: what needs a look (such as failing mail or low storage), the queues, the scheduled work with its last and next run, and information about the server. The record of scheduled work starts again when the server restarts.
 - **Background jobs**: exports, moves, merges, and other jobs, with their state and why one did not finish. Jobs that ended are kept for 30 days. After a restart, exports, moves, repository connections, and purges from the recycle bin go on by themselves; an export is tried at most three times. A bulk action is marked as interrupted, and a restore from the recycle bin is undone.
 
-If registration is open or a space is public, the “Status” tab also warns about a missing contact address or terms of service.
+If registration is open or a space is public, the “Status” tab also warns about a missing contact address or terms of service. Both are set under “Links” > “Settings”.
 
 Related pages: [Manage storage](admin-storage.md), [Manage an organization](admin-organization.md), [Install a server](self-hosting.md).

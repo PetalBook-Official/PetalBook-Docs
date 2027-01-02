@@ -89,7 +89,7 @@ A page may show “This is the version from … on this device.” If “Updatin
 
 ## Sign out
 
-On a computer or tablet, open the account menu at the bottom of the sidebar. On a phone, press “Me” in the bottom bar. Then choose “Sign out”.
+On a computer or tablet, open the account menu at the bottom of the sidebar. On a phone, press “Me” in the bottom bar. Then choose “Sign out”. It is also at the bottom of the list in “Settings”.
 
 **In the app, signing out removes the kept spaces, and the opened pages and files, from the device.** In a browser there are none to remove. Of your account’s content, only items that were not sent, that you did not delete, and that belong to no kept space can stay on the device. Display settings of this device, such as the language and colors, stay too.
 
